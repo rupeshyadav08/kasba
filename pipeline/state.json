@@ -4482,12 +4482,25 @@
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64064": "2026-11-30",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64063": "2026-11-30",
     "https://nta.ac.in/Download/Notice/Notice_20261130122913.PDF": "2026-11-30",
-    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/vacancy_27112026.pdf": "2026-11-30"
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/vacancy_27112026.pdf": "2026-11-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343701": "2026-11-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343697": "2026-11-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343704": "2026-11-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343703": "2026-11-30"
   },
   "telegramOffset": 406796360,
   "deploy": {
     "last": "2026-11-30T07:34:04.748Z",
-    "pending": []
+    "pending": [
+      "mandsaur-cbn-seizes-8-4-kg-opium-and-338-kg-poppy-straw-five",
+      "csir-net-december-2026-6-969-candidates-can-change-exam-city",
+      "lucknow-two-prisoners-die-in-two-jails-within-a-week-nhrc",
+      "jodhpur-cbn-seizes-1-308-kg-of-chemicals-one-held",
+      "bhopal-tb-cases-rise-nhrc-asks-mp-govt-for-report-in-two",
+      "csir-net-december-2026-exam-city-slip-out-this-is-not-the",
+      "patna-dggi-uncovers-over-88-crore-gst-refund-fraud-in",
+      "niftee-2027-correction-window-open-fix-application-by-2"
+    ]
   },
   "sources": [
     "pib-hi",
