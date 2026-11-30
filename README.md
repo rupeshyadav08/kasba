@@ -4,7 +4,7 @@ Hindi-first news for small-town India: official updates explained simply, with "
 
 - Site: Astro static site on Cloudflare Pages, live at https://kasba.co.in
 - Content: Markdown files in `src/content/` (one file per story)
-- Pipeline: scheduled GitHub Actions job (`pipeline/`) that fetches official sources, drafts with an AI model (DeepSeek for now, set in `pipeline/config.json`), and waits for editor approval on Telegram
+- Pipeline: scheduled GitHub Actions job (`pipeline/`) that fetches official sources, drafts with an AI model (DeepSeek for now, set in `pipeline/config.json`), and publishes every story straight away (since 30 Nov 2026 there is no approval step); the editor gets a Remove button on Telegram
 
 Secrets (API keys, bot tokens) live only in GitHub Actions secrets, never in this repo.
 
@@ -29,7 +29,7 @@ Files marked `sample: true` exist only to show the layout and will be deleted be
 `.github/workflows/pipeline.yml` runs `node pipeline/run.mjs` three times a day (about 7:45, 13:15 and 19:15 India time), straight away when the editor taps Approve or Reject on Telegram (and on demand from the Actions tab, with a "draft only" option).
 
 Each run:
-1. Reads the editor's ✅ Approve / ❌ Reject taps from Telegram. Approved drafts become story files in `src/content/stories/` and are committed, which makes Cloudflare rebuild the site.
+1. Reads the editor's 🗑 Remove taps from Telegram (and ✅ Approve / ❌ Reject taps on drafts made before 30 Nov 2026; any such draft still waiting is published on the next run). Approved drafts become story files in `src/content/stories/` and are committed, which makes Cloudflare rebuild the site.
 2. Reads the feeds in `pipeline/sources.json`, skips links already in `pipeline/state.json`, opens each new notice, and asks the model (rules in `pipeline/lib/prompt.mjs`) for a Hindi and English draft. Drafts that fail the story checks are dropped; useful ones are saved in `pipeline/drafts/` and sent to Telegram.
 
 The job runs on GitHub's servers. PIB, CBSE and the Supreme Court site refuse any request whose User-Agent names a bot, so the pipeline sends Node's default User-Agent with a `From: admin@kasba.co.in` header. Scanned PDFs are read with OCR (tesseract, Hindi + English). RBI's PDF host shows any program a CAPTCHA, so RBI notices are read from the page itself. Sources marked `"india": true` (none today) would be read by `.github/workflows/pipeline-india.yml` on a self-hosted runner in India labelled `kasba-india` (Rupesh's Mac), with its own `pipeline/state-india.json`. `probe_urls` prints what the pipeline sees on given pages (`pipeline/probe.mjs`).
