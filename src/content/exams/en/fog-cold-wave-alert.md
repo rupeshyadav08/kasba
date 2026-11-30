@@ -8,10 +8,10 @@ official: [{"label": "India Meteorological Department (IMD)", "url": "https://ma
 steps: ["See your district's warning on mausam.imd.gov.in or the Mausam app.", "Yellow: be aware, orange: be prepared, red: take action (most severe).", "In dense fog, check your train or flight status before leaving; for trains call 139 or use NTES.", "Drive slowly with fog lights on; elderly people and children should stay warm in a cold wave."]
 faq: [{"q": "What do IMD's alert colours mean?", "a": "Yellow: watch the weather, orange: be prepared, red: take protective action at once."}, {"q": "Where can I see my district's alert?", "a": "District-wise warnings are on mausam.imd.gov.in and in the Mausam mobile app."}, {"q": "How do I check a train's status in fog?", "a": "Call 139 or check the latest timing on the railways' NTES app or website."}]
 order: 46
-updated: "2026-11-28"
-now: "IMD's press release of 28 November 2026 says dense fog is likely in the morning hours over Delhi-NCR, Haryana-Chandigarh and Punjab till 2 December. Dense fog is also likely in isolated pockets of Uttar Pradesh and Nagaland, Manipur, Mizoram & Tripura till 30 November, and in Himachal Pradesh till 3 December. No cold wave or cold day conditions are likely anywhere in the next 7 days."
-nowFacts: ["Dense morning fog over Delhi-NCR, Haryana-Chandigarh and Punjab till 2 December","Dense fog in isolated pockets of UP and Nagaland, Manipur, Mizoram & Tripura till 30 November","Dense fog likely in Himachal Pradesh till 3 December","Delhi max temperature 25-27°C on 29 November and 24-26°C on 30 November","No cold wave or cold day conditions anywhere in the next 7 days"]
-nowStory: "delhi-ncr-weather-dense-morning-fog-till-2-december-up-too"
+updated: "2026-11-30"
+now: "IMD's 30 November 2026 press release says dense fog will persist over East Uttar Pradesh (including Kanpur) and Odisha from 30 November to 1 December; Kanpur recorded visibility of 100 m on the morning of 30 November. Dense fog is likely over Delhi, Haryana and Chandigarh on 1 December, and over Himachal Pradesh till 3 December. Isolated heavy rain is likely over Tamil Nadu, Puducherry and Karaikal during 2-5 December, and over Kerala and Mahe on 4-5 December."
+nowFacts: ["Kanpur in East UP recorded visibility of 100 m on the morning of 30 November","Dense fog over East UP and Odisha from 30 November to 1 December","Dense fog over Delhi, Haryana and Chandigarh on 1 December","Dense fog likely in Himachal Pradesh till 3 December","Isolated heavy rain over Tamil Nadu, Puducherry and Karaikal during 2-5 December, and over Kerala and Mahe on 4-5 December"]
+nowStory: "imd-dense-fog-in-east-up-incl-kanpur-delhi-fog-on-1-december"
 ---
 
 From December to January, **dense fog** and **cold waves** are common in north India. The IMD issues district-wise **yellow, orange and red** warnings.
