@@ -1,8 +1,8 @@
 // Kasba news pipeline. One run does two things:
 //   1. applies the editor's Approve / Reject / Remove taps from Telegram (publishes approved stories)
-//   2. checks the official feeds for new notices and drafts the useful ones. Routine notices from
-//      sources marked "auto" are published straight away (the editor can remove them); anything
-//      sensitive, scanned, a court record or from other sources goes to the editor for approval
+//   2. checks the official feeds for new notices and drafts the useful ones. Every story is
+//      published straight away (since 30 Nov 2026 the editor wants no approval step); the editor
+//      gets a Remove button in Telegram. Old Approve buttons still work for drafts made before.
 // State (seen links, Telegram offset) and pending drafts are files in pipeline/, committed by the workflow.
 // With PIPELINE_MODE=india (the runner on a machine in India) it only drafts from the sources marked
 // "india" (sites that refuse GitHub's servers), keeps its own state file, and leaves Telegram taps
@@ -127,6 +127,30 @@ async function applyDecisions() {
     rmSync(draftPath(id));
   }
   done();
+}
+
+// Publishes a draft now and tells the editor, with a button to take it off the site.
+async function goLive(draft, urgent = false) {
+  const storyId = await publish(draft, config.author, { auto: true });
+  summary.published.push(storyId);
+  wentLive.push({ storyId, draft });
+  summary.autoPublished.push(storyId);
+  if (urgent) summary.urgentPublished.push(storyId);
+  await tg.send(`🤖 <b>अपने-आप प्रकाशित</b> (अगले अपडेट में साइट पर)\n${site}/story/${storyId}\n\n${draftMessage(draft.id, draft)}`, [
+    { text: '🗑 साइट से हटाएँ', callback_data: `u:${storyId}` },
+  ]);
+  return storyId;
+}
+
+// Drafts still waiting from when stories needed approval go live too, unless their last date passed.
+async function publishWaiting() {
+  const today = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10);
+  for (const id of draftIds()) {
+    const draft = JSON.parse(readFileSync(draftPath(id), 'utf8'));
+    rmSync(draftPath(id));
+    if (draft.story.deadline?.date && draft.story.deadline.date < today) { summary.skipped.push(`draft ${id}: deadline passed`); continue; }
+    await goLive(draft).catch((e) => summary.errors.push(`draft ${id}: ${e.message}`));
+  }
 }
 
 // Old drafts nobody acted on are dropped so the queue stays short.
@@ -261,26 +285,9 @@ async function draftNew() {
       const id = createHash('sha1').update(it.link).digest('hex').slice(0, 10);
       const draft = { id, createdAt: new Date().toISOString(), provider, model, ocr, source: { name: it.name, title: it.title, link: it.link }, story };
       if (dryRun) { console.log(JSON.stringify(draft, null, 2)); drafted++; continue; }
-      // Routine notices from trusted text sources go live at once; the editor gets a Remove button.
-      const auto = sources.find((s) => s.id === it.sourceId)?.auto && story.sensitive === false && !ocr && story.storyType !== 'record';
-      if (auto) {
-        const storyId = await publish(draft, config.author, { auto: true });
-        summary.published.push(storyId);
-        wentLive.push({ storyId, draft });
-        summary.autoPublished.push(storyId);
-        if (URGENT.test(`${it.title} ${story.en?.title ?? ''}`)) summary.urgentPublished.push(storyId);
-        await tg.send(`🤖 <b>अपने-आप प्रकाशित</b> (अगले अपडेट में साइट पर)\n${site}/story/${storyId}\n\n${draftMessage(id, draft)}`, [
-          { text: '🗑 साइट से हटाएँ', callback_data: `u:${storyId}` },
-        ]);
-        drafted++;
-        continue;
-      }
-      writeJson(`drafts/${id}.json`, draft);
-      await tg.send(draftMessage(id, draft), [
-        { text: '✅ Approve', callback_data: `a:${id}` },
-        { text: '❌ Reject', callback_data: `r:${id}` },
-      ]);
-      summary.drafted.push(id);
+      // Every story goes live at once (the editor said no approval is needed); the editor gets a
+      // Remove button in Telegram.
+      await goLive(draft, URGENT.test(`${it.title} ${story.en?.title ?? ''}`));
       drafted++;
     } catch (e) {
       summary.errors.push(`${it.link}: ${e.message}`);
@@ -321,6 +328,7 @@ try {
   if (!dryRun && !india) await applyDecisions();
   if (!dryRun && !india) await ensureWebhook();
   if (!india) expireDrafts();
+  if (!dryRun && !india) await publishWaiting();
   await draftNew();
   // Guide pages the new stories belong to get their "where things stand now" box rewritten.
   if (!dryRun && wentLive.length) {
