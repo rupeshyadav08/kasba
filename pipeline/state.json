@@ -4502,12 +4502,41 @@
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64072": "2026-11-30",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64071": "2026-11-30",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64070": "2026-11-30",
-    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0": "2026-11-30"
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0": "2026-11-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343945": "2026-11-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343947": "2026-11-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343955": "2026-11-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343885": "2026-11-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343879": "2026-11-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343878": "2026-11-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343849": "2026-11-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343898": "2026-11-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343952": "2026-11-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343846": "2026-11-30",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64085": "2026-11-30",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64084": "2026-11-30",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64083": "2026-11-30",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64082": "2026-11-30",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64081": "2026-11-30",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64080": "2026-11-30",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64079": "2026-11-30",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64078": "2026-11-30",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0": "2026-11-30",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13771&Mode=0": "2026-11-30",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13770&Mode=0": "2026-11-30",
+    "https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-respect-of-mr-anil-gurjar-in-the-matter-of-unregistered-investment-adviser-insight-research_105999.html": "2026-11-30",
+    "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-alleged-front-running-by-kanodia-stock-broking-private-limited_105997.html": "2026-11-30",
+    "https://nta.ac.in/Download/Notice/Notice_20261130173253.pdf": "2026-11-30"
   },
   "telegramOffset": 406796360,
   "deploy": {
     "last": "2026-11-30T11:50:43.149Z",
-    "pending": []
+    "pending": [
+      "nhai-bids-over-30-below-estimated-cost-to-face-mandatory",
+      "rbi-emirates-nbd-india-branches-to-merge-with-rbl-bank-from",
+      "sgb-2021-22-series-ii-12-469-per-unit-for-early-redemption",
+      "csir-ugc-net-december-2026-pwd-candidates-can-submit-scribe"
+    ]
   },
   "sources": [
     "pib-hi",
