@@ -4617,11 +4617,20 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344582": "2026-12-02",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344578": "2026-12-02",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344580": "2026-12-02",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64097": "2026-12-02"
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64097": "2026-12-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344654": "2026-12-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344623": "2026-12-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344632": "2026-12-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344591": "2026-12-02",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64101": "2026-12-02",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64100": "2026-12-02",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64099": "2026-12-02",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64098": "2026-12-02",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_02122026.pdf": "2026-12-02"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-01T19:34:04.045Z",
+    "last": "2026-12-02T07:32:54.430Z",
     "pending": []
   },
   "sources": [
