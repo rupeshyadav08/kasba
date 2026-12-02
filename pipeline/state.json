@@ -4626,11 +4626,31 @@
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64100": "2026-12-02",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64099": "2026-12-02",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64098": "2026-12-02",
-    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_02122026.pdf": "2026-12-02"
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_02122026.pdf": "2026-12-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344827": "2026-12-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344819": "2026-12-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344824": "2026-12-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344711": "2026-12-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344820": "2026-12-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344758": "2026-12-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344752": "2026-12-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344700": "2026-12-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344697": "2026-12-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344691": "2026-12-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344694": "2026-12-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344693": "2026-12-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344753": "2026-12-02",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64104": "2026-12-02",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64103": "2026-12-02",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64102": "2026-12-02",
+    "https://www.cbse.gov.in/cbsenew/documents/Circular_CCTV_Surveillance_Board_Examination_02122026.pdf": "2026-12-02",
+    "https://www.cbse.gov.in/cbsenew/documents/Display_NCB_Nasha_Mukt_Vidyalaya_02122026.pdf": "2026-12-02",
+    "https://nta.ac.in/Download/Notice/Notice_20261202151527.pdf": "2026-12-02",
+    "https://d1jmc0u14z2tmp.cloudfront.net/uploads/PressRelease/PR-Press-Release-DI-261128-182523-IMG-06b0ff9e429ce84-34104687.pdf": "2026-12-02"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-02T07:32:54.430Z",
+    "last": "2026-12-02T12:03:10.568Z",
     "pending": []
   },
   "sources": [
