@@ -8,10 +8,10 @@ official: [{"label": "India Meteorological Department (IMD)", "url": "https://ma
 steps: ["See your district's warning on mausam.imd.gov.in or the Mausam app.", "Yellow: be aware, orange: be prepared, red: take action (most severe).", "In dense fog, check your train or flight status before leaving; for trains call 139 or use NTES.", "Drive slowly with fog lights on; elderly people and children should stay warm in a cold wave."]
 faq: [{"q": "What do IMD's alert colours mean?", "a": "Yellow: watch the weather, orange: be prepared, red: take protective action at once."}, {"q": "Where can I see my district's alert?", "a": "District-wise warnings are on mausam.imd.gov.in and in the Mausam mobile app."}, {"q": "How do I check a train's status in fog?", "a": "Call 139 or check the latest timing on the railways' NTES app or website."}]
 order: 46
-updated: "2026-12-02"
-now: "IMD's press release dated 2 December 2026 says dense fog covered parts of West UP, with visibility in Moradabad falling to 50 metres on the morning of 2 December. Dense fog is likely over East and West UP through 2-3 December. Delhi-NCR may get light to moderate rain on 4-5 December, and Delhi will have partly cloudy skies from 2 to 5 December."
-nowFacts: ["Moradabad visibility 50 m on the morning of 2 December","Dense fog over East and West UP through 2-3 December","Light to moderate rain in Delhi-NCR on 4-5 December","Delhi partly cloudy 2-5 December, max 23-25°C and min 9-12°C","Above-normal minimum temperatures likely over most areas from December 2026 to February 2027"]
-nowStory: "dense-fog-in-up-moradabad-visibility-50-m-delhi-ncr-to-see"
+updated: "2026-12-03"
+now: "IMD's 3 December 2026 press release says dense fog is likely over west UP today, with visibility at 50 m in Moradabad and 100 m in Aligarh. Isolated to scattered rain is likely over west UP on 5-6 December, and rain is likely in Delhi on 4-5 December. Night temperatures over northwest India may fall by 2-4°C after 4 December."
+nowFacts: ["Dense fog over west UP on 3 December 2026, visibility 50-199 m","Visibility 50 m at Moradabad, 100 m at Aligarh","Isolated to scattered rain over west UP on 5-6 December","Rain likely in Delhi on 4-5 December","Night temperature over northwest India may fall 2-4°C after 4 December"]
+nowStory: "imd-dense-fog-in-west-up-today-rain-likely-on-dec-5-6"
 ---
 
 From December to January, **dense fog** and **cold waves** are common in north India. The IMD issues district-wise **yellow, orange and red** warnings.
