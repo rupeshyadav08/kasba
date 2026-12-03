@@ -4675,11 +4675,23 @@
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64105": "2026-12-03",
     "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/advisory-regarding-investment-in-unregulated-products-including-foreign-securities_106036.html": "2026-12-03",
     "https://nta.ac.in/Download/Notice/Notice_20261202191413.pdf": "2026-12-03",
-    "https://nta.ac.in/Download/Notice/Notice_20261202190130.pdf": "2026-12-03"
+    "https://nta.ac.in/Download/Notice/Notice_20261202190130.pdf": "2026-12-03",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345056": "2026-12-03",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345051": "2026-12-03",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345029": "2026-12-03",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345024": "2026-12-03",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345021": "2026-12-03",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345023": "2026-12-03",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345003": "2026-12-03",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345005": "2026-12-03",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64111": "2026-12-03",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64110": "2026-12-03",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64109": "2026-12-03",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64108": "2026-12-03"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-03T00:43:00.913Z",
+    "last": "2026-12-03T07:33:08.620Z",
     "pending": []
   },
   "sources": [
