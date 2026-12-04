@@ -8,10 +8,10 @@ official: [{"label": "India Meteorological Department (IMD)", "url": "https://ma
 steps: ["See your district's warning on mausam.imd.gov.in or the Mausam app.", "Yellow: be aware, orange: be prepared, red: take action (most severe).", "In dense fog, check your train or flight status before leaving; for trains call 139 or use NTES.", "Drive slowly with fog lights on; elderly people and children should stay warm in a cold wave."]
 faq: [{"q": "What do IMD's alert colours mean?", "a": "Yellow: watch the weather, orange: be prepared, red: take protective action at once."}, {"q": "Where can I see my district's alert?", "a": "District-wise warnings are on mausam.imd.gov.in and in the Mausam mobile app."}, {"q": "How do I check a train's status in fog?", "a": "Call 139 or check the latest timing on the railways' NTES app or website."}]
 order: 46
-updated: "2026-12-03"
-now: "IMD's 3 December 2026 press release says dense fog is likely over east and west UP and Punjab today, with visibility at 100 m in Amritsar, 50 m in Moradabad and 100 m in Aligarh. Delhi-NCR will see morning mist and shallow fog from 4 to 6 December. West UP may get isolated to scattered rain on 5-6 December, and night temperatures over northwest India may fall 2-4°C after 4 December."
-nowFacts: ["Dense fog over east UP, west UP and Punjab on 3 December 2026","Visibility 100 m at Amritsar, 50 m at Moradabad, 100 m at Aligarh","Delhi: morning mist and shallow fog from 4 to 6 December","Isolated to scattered rain over west UP on 5-6 December","Night temperature over northwest India may fall 2-4°C after 4 December"]
-nowStory: "imd-dense-fog-in-up-and-punjab-here-is-delhi-ncr-s-4-day"
+updated: "2026-12-04"
+now: "IMD's 4 December 2026 update says dense to very dense fog is over east and west UP and Punjab today, with fog over Haryana, Chandigarh and Delhi through 4-5 December. Delhi will see mist or shallow fog on the mornings of 5-6 December. Night temperatures over northwest India may fall 2-3°C during 5-7 December, and a fresh intense Western Disturbance will affect the region from 10 December."
+nowFacts: ["4 December 2026: dense fog over east and west UP","4 December 2026: very dense fog over Punjab","Fog over Haryana, Chandigarh and Delhi through 4-5 December","Mist/shallow fog in Delhi on mornings of 5-6 December","Night temperatures over northwest India may fall 2-3°C during 5-7 December"]
+nowStory: "imd-dense-fog-in-up-delhi-haryana-new-western-disturbance"
 ---
 
 From December to January, **dense fog** and **cold waves** are common in north India. The IMD issues district-wise **yellow, orange and red** warnings.
