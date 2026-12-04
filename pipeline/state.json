@@ -4783,12 +4783,40 @@
     "https://www.cbse.gov.in/cbsenew/documents/Online_Portal_Facilities_CWSN_04122026.pdf": "2026-12-04",
     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_tentative_04122026.pdf": "2026-12-04",
     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf": "2026-12-04",
-    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_03122026.pdf": "2026-12-04"
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_03122026.pdf": "2026-12-04",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345741": "2026-12-04",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345739": "2026-12-04",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345743": "2026-12-04",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64128": "2026-12-04",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64127": "2026-12-04",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64126": "2026-12-04",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64125": "2026-12-04",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0": "2026-12-04",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0": "2026-12-04",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7174-of-2026-filed-by-jyoti-purbey_106072.html": "2026-12-04",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7175-of-2026-filed-by-narendran-k_106070.html": "2026-12-04",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7173-of-2026-filed-by-amit-jain_106068.html": "2026-12-04",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7172-of-2026-filed-by-chander-mohan-mehra_106066.html": "2026-12-04",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7171-of-2026-filed-by-varun-chikhale_106064.html": "2026-12-04",
+    "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html": "2026-12-04",
+    "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html": "2026-12-04",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9330-of-2026-drawn-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106059.html": "2026-12-04",
+    "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_centrum.pdf": "2026-12-04",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-dated-december-03-2026-issued-under-rc-no-9329-of-2026-drawn-against-saket-jalan-pan-abspj5836a-in-the-matter-of-orange-rich-financials-and-its-proprietor-mr-saket-jalan_106057.html": "2026-12-04",
+    "https://www.bcci.tv/news/article/indias-squads-for-muthoot-fincorp-white-ball-series-against-sl-announced": "2026-12-04"
   },
   "telegramOffset": 406796360,
   "deploy": {
     "last": "2026-12-04T12:05:48.649Z",
-    "pending": []
+    "pending": [
+      "four-new-climate-friendly-wheat-varieties-developed-max",
+      "rbi-fixes-7-55-interest-rate-on-frb-2031-for-december-to",
+      "sgb-2021-22-series-viii-12-613-per-unit-for-early-redemption",
+      "rbi-nirmal-urban-cooperative-bank-nagpur-stops-withdrawals",
+      "sebi-court-convicts-four-season-farms-and-four-directors-in",
+      "sebi-vs-avadhut-sathe-trading-academy-special-court-takes",
+      "india-vs-sri-lanka-odi-and-t20i-squads-named-series-begins"
+    ]
   },
   "sources": [
     "pib-hi",
