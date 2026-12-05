@@ -4825,11 +4825,18 @@
     "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7173-of-2026-filed-by-amit-jain-_106078.html": "2026-12-04",
     "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7172-of-2026-filed-by-chander-mohan-mehra-_106076.html": "2026-12-04",
     "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7171-of-2026-filed-by-varun-chikhale-_106074.html": "2026-12-04",
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345886": "2026-12-04"
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345886": "2026-12-04",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345905": "2026-12-05",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345902": "2026-12-05",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345901": "2026-12-05",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345909": "2026-12-05",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345908": "2026-12-05",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345942": "2026-12-05",
+    "https://nta.ac.in/Download/Notice/Notice_20261205124428.pdf": "2026-12-05"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-04T16:29:02.287Z",
+    "last": "2026-12-05T07:32:50.999Z",
     "pending": []
   },
   "sources": [
