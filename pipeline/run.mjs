@@ -341,7 +341,11 @@ function deployDue() {
   // The India runner (trending news) builds at most every config.indiaDeployEveryMinutes, so both
   // runners together stay under Cloudflare's 500 builds a month.
   const every = india ? config.indiaDeployEveryMinutes : config.deployEveryMinutes;
-  if (!summary.removed.length && !urgent && !(d.pending.length && waited >= every)) return [];
+  // The last run of the night (about 11:30 pm India time) puts everything waiting live, so
+  // evening stories do not wait until morning.
+  const now = new Date();
+  const lastRun = now.getUTCHours() * 60 + now.getUTCMinutes() >= 17 * 60 + 20;
+  if (!summary.removed.length && !urgent && !(d.pending.length && (waited >= every || lastRun))) return [];
   const ids = d.pending;
   d.pending = [];
   d.last = new Date().toISOString();
