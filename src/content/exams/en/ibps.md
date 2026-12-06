@@ -8,7 +8,10 @@ official: [{"label": "Institute of Banking Personnel Selection (IBPS)", "url": "
 steps: ["Open the official site ibps.in.", "On the home page, open the link for your recruitment (CRP PO/MT, CRP Clerks/CSA or CRP RRBs).", "Log in with your registration number and password or date of birth.", "Download your admit card, score card or result."]
 faq: [{"q": "Which recruitment does IBPS handle?", "a": "Probationary Officers (PO), clerks and specialist officers for public sector banks, and officers and office assistants for regional rural banks (RRBs)."}, {"q": "Does IBPS recruit for SBI?", "a": "No. State Bank of India (SBI) holds its own recruitment."}, {"q": "How many stages does an IBPS exam have?", "a": "Usually a preliminary and a main exam; officer posts such as PO also have an interview. The notification gives the exact rules."}]
 order: 31
-updated: "2026-11-16"
+updated: "2026-12-06"
+now: "The IBPS Clerk Prelims result is expected soon, but no official date has been confirmed yet. The prelims were held on 10 and 11 October 2026, and the mains exam is on 27 December 2026. The result will be released as a PDF on ibps.in."
+nowFacts: ["Prelims: 10-11 October 2026 (already held)","No official confirmation of the result date","Result as a PDF on ibps.in","Mains: 27 December 2026","Those who clear prelims are eligible for mains"]
+nowStory: "ibps-clerk-prelims-result-2026-result-soon-mains-on-27"
 ---
 
 The **Institute of Banking Personnel Selection (IBPS)** holds common recruitment exams (CRP) for public sector banks and regional rural banks: PO, clerk, specialist officer and RRB.
