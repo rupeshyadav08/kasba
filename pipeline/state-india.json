@@ -360,7 +360,13 @@
     "https://www.hindustantimes.com/entertainment/bollywood/maatrubhumi-box-office-collection-day-3-salman-khan-film-shows-little-growth-crosses-20-crore-in-first-weekend-101796560309305.html": "2026-12-06",
     "https://www.pinkvilla.com/entertainment/south/makkal-kaavalan-twitter-review-9-tweets-to-read-before-watching-k-manikandans-action-drama-film-1406828": "2026-12-06",
     "https://www.pinkvilla.com/entertainment/south/vrushakarma-review-naga-chaitanyas-film-impressively-blends-mystery-and-supernatural-but-fumbles-with-ai-visual-slops-1406827": "2026-12-06",
-    "https://www.pinkvilla.com/entertainment/box-office/avengers-doomsday-box-office-marvel-blockbuster-advance-sales-soar-to-rs-85-crore-in-india-selling-15-lakh-tickets-1406826": "2026-12-06"
+    "https://www.pinkvilla.com/entertainment/box-office/avengers-doomsday-box-office-marvel-blockbuster-advance-sales-soar-to-rs-85-crore-in-india-selling-15-lakh-tickets-1406826": "2026-12-06",
+    "https://www.manoramaonline.com/sports/football/2026/12/05/malappuram-fc-vs-forca-kochi-semi-final-forca-kochi-fc-reaches-super-league-kerala-final.html": "2026-12-06",
+    "https://www.billboard.com/music/pop/lisa-christmas-came-early-holiday-single-stream-1236394835/": "2026-12-06",
+    "https://www.jagran.com/cricket/match-report-brd-vs-ap-final-live-score-syed-mushtaq-ali-trophy-elite-2026-baroda-vs-andhra-smat-cricket-match-latest-updates-lb-30000865.html": "2026-12-06",
+    "https://www.manoramaonline.com/global-malayali/gulf/2026/11/29/oman-researchers-water-and-stone-ancient-desert-life.html": "2026-12-06",
+    "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib": "2026-12-06",
+    "https://www.goodreturns.in/news/punjab-state-lottery-result-today-live-6-12-2026-punjab-dear-50-ranger-sunday-lottery-winners-list-1551821.html": "2026-12-06"
   },
   "telegramOffset": 0,
   "sources": [
@@ -378,6 +384,12 @@
   ],
   "deploy": {
     "last": "2026-12-06T15:03:16.431Z",
-    "pending": []
+    "pending": [
+      "super-league-kerala-forca-kochi-reach-final-malappuram-fc",
+      "lisa-releases-christmas-single-christmas-came-early",
+      "syed-mushtaq-ali-trophy-final-baroda-beat-andhra-by-7",
+      "oman-and-singapore-sign-agreements-on-digital-economy-and",
+      "ryan-cornelius-and-charles-ridley-freed-after-18-years-in"
+    ]
   }
 }
