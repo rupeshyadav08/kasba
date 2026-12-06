@@ -253,6 +253,17 @@ async function draftNew() {
         for (const r of it.reports) {
           try { const { text: t } = await noticeText(r.url, { article: true }); if (t.length > 800) { read.push(`Report ${read.length + 1}: ${r.source}, "${r.title}" (${r.url})\n${t.slice(0, 5000)}`); used.push(r); } else misses.push(`${r.source}: ${t.length} chars`); } catch (e) { misses.push(`${r.source}: ${e.message.slice(0, 80)}`); }
         }
+        // Every report blocked: fall back to the headlines Google Trends itself lists for the search
+        // (Google News search refuses bots in robots.txt). Needs 3 headlines from 2 outlets, and the
+        // story says it is built from headlines only.
+        if (!read.length) {
+          const heads = it.reports.map((r) => ({ ...r, date: it.date ? new Date(it.date).toISOString().slice(0, 10) : '' }));
+          if (heads.length >= 3 && new Set(heads.map((h) => h.source)).size >= 2) {
+            read.push(`HEADLINES ONLY (the full reports could not be read):\n${heads.map((h, i) => `${i + 1}. ${h.source}${h.date ? ` (${h.date})` : ''}: "${h.title}"`).join('\n')}`);
+            const seenOutlet = new Set();
+            for (const h of heads) if (!seenOutlet.has(h.source) && seenOutlet.size < 5) { seenOutlet.add(h.source); used.push({ source: h.source, url: h.url, title: h.title }); }
+          }
+        }
         text = read.length >= 1 ? `People in India are searching Google for: "${it.title}" (${it.traffic} searches).\n\n${read.join('\n\n')}` : '';
         if (!read.length) summary.skipped.push(`${it.sourceId}: "${it.title}": reports not readable (${misses.join('; ')})`);
         // Only the reports actually read are credited, and the first of them is the story's source.
@@ -281,6 +292,8 @@ async function draftNew() {
       // A date in the file name (Reminder_21102026.pdf) is more reliable than one read by OCR.
       if (ocr && dateFromLink(it.link)) story.sourceDate = dateFromLink(it.link);
       story.sourceDate ??= dateFromLink(it.link);
+      // A trending search is news of today: its date is the trend's own.
+      if (it.kind === 'trend' && it.date) story.sourceDate ??= new Date(it.date).toISOString().slice(0, 10);
       const ageDays = story.sourceDate ? (Date.now() - Date.parse(story.sourceDate)) / 86400e3 : NaN;
       if (it.sourceId !== 'editor' && !(ageDays <= config.maxNoticeAgeDays)) {
         summary.skipped.push(`${it.sourceId}: ${story.sourceDate ? `notice is from ${story.sourceDate}` : 'notice has no date'} (${it.link})`);
