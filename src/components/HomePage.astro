@@ -29,7 +29,7 @@ const timeFmt = new Intl.DateTimeFormat(lang === 'hi' ? 'hi-IN' : 'en-IN', { day
 const L = t[lang];
 const deadlines = (await upcomingDeadlines(lang)).slice(0, 4);
 const p = lang === 'hi' ? '' : '/en';
-const home = new URL(lang === 'hi' ? '/' : '/en', Astro.site).toString();
+const home = new URL(lang === 'hi' ? '/hi' : '/', Astro.site).toString();
 const title = lang === 'hi' ? 'कस्बा (Kasba): सरकारी योजना, नौकरी, परीक्षा और किसान की ख़बरें आसान हिंदी में' : 'Kasba: government schemes, jobs, exams and farming news in plain language';
 const jsonLd = [
   { '@context': 'https://schema.org', ...org },
@@ -46,7 +46,7 @@ const jsonLd = [
   },
 ];
 ---
-<Base lang={lang} title={title} description={L.homeDescription} altPath={lang === 'hi' ? '/en' : '/'} jsonLd={jsonLd}>
+<Base lang={lang} title={title} description={L.homeDescription} altPath={lang === 'hi' ? '/' : '/hi'} jsonLd={jsonLd}>
   <main class="home">
     <h1 class="visually-hidden">{title}</h1>
     <section class="top" aria-label={L.topStories}>

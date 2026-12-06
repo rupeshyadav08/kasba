@@ -146,6 +146,8 @@ export const t = {
 export const sectionOrder = ['schemes', 'jobs-exams', 'farming', 'money', 'weather', 'health', 'sports', 'nation'] as const;
 export type Section = (typeof sectionOrder)[number];
 export const secColor = (c: string) => `--sec: var(--c-${c})`;
+// English is the main language since Dec 2026: its home is /, the Hindi home is /hi.
+export const homePath = (lang: Lang) => (lang === 'hi' ? '/hi' : '/');
 export const sectionPath = (lang: Lang, c: string) => (lang === 'hi' ? `/section/${c}` : `/en/section/${c}`);
 
 export const storyPath = (lang: Lang, slug: string) =>

@@ -2,7 +2,7 @@
 // Latest headlines for one district from local papers, loaded in the browser from
 // /api/headlines/<district> (functions/api/headlines). Kasba shows the headline and links
 // to the paper; the box stays hidden if there are none or the page is opened offline.
-// Without a district it uses the one the reader picked on this phone (see LocalStrip).
+// Without a district it uses the one the reader picked on this phone (the old district picker; kept for readers who picked one).
 import { t, type Lang } from '../lib/i18n';
 interface Props { lang: Lang; district?: string; limit?: number; heading?: boolean }
 const { lang, district = '', limit = 8, heading = true } = Astro.props;

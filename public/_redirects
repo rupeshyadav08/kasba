@@ -1,6 +1,10 @@
+# English became the main language in Dec 2026: the English home moved from /en to /, the Hindi home to /hi.
+/en / 301
+/en/ / 301
+
 # The briefing page only repeated the home page's latest stories, so it was removed (Nov 2026).
 /briefing / 301
-/en/briefing /en 301
+/en/briefing / 301
 
 # Duplicate stories removed on 24 Nov 2026: each address goes to the one story kept for that news.
 /story/nta-duplicate-scorecard-no-police-report-needed-now-fee-can /story/nta-duplicate-scorecard-2026-no-police-report-needed-now-fee 301

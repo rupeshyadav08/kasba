@@ -22,7 +22,7 @@ const jsonLd = [
   {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: t[lang].home, item: abs(lang === 'hi' ? '/' : '/en') },
+      { '@type': 'ListItem', position: 1, name: t[lang].home, item: abs(lang === 'hi' ? '/hi' : '/') },
       { '@type': 'ListItem', position: 2, name, item: abs(sectionPath(lang, category)) },
     ],
   },
