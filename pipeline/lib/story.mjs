@@ -16,7 +16,7 @@ const isDate = (s) => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s) && 
 export function check(d) {
   const p = [];
   if (!categories.includes(d.category)) p.push(`category "${d.category}"`);
-  if (d.storyType != null && !['notice', 'record'].includes(d.storyType)) p.push(`storyType "${d.storyType}"`);
+  if (d.storyType != null && !['notice', 'record', 'report'].includes(d.storyType)) p.push(`storyType "${d.storyType}"`);
   if (d.state != null && !states.includes(d.state)) p.push(`state "${d.state}"`);
   const slugs = districtSlugs();
   for (const s of d.districts ?? []) if (!slugs.includes(s)) p.push(`district "${s}"`);

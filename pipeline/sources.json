@@ -220,27 +220,5 @@
     "auto": true,
     "max": 4,
     "india": true
-  },
-  {
-    "id": "news18-movies",
-    "name": "News18",
-    "type": "rss",
-    "kind": "report",
-    "lang": "en",
-    "url": "https://www.news18.com/rss/movies.xml",
-    "auto": true,
-    "max": 4,
-    "india": true
-  },
-  {
-    "id": "ndtv-entertainment",
-    "name": "NDTV",
-    "type": "rss",
-    "kind": "report",
-    "lang": "en",
-    "url": "https://feeds.feedburner.com/ndtvmovies-latest",
-    "auto": true,
-    "max": 4,
-    "india": true
   }
 ]
