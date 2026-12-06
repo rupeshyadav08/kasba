@@ -9,9 +9,9 @@
 // to the main run.
 import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
-import { dateFromLink, devanagariShare, get, noticeText, parsePage, parseRss } from './lib/feeds.mjs';
+import { dateFromLink, devanagariShare, get, noticeText, parsePage, parseRss, parseTrends } from './lib/feeds.mjs';
 import { complete, parseJson } from './lib/llm.mjs';
-import { systemPrompt, userPrompt } from './lib/prompt.mjs';
+import { reportPrompt, systemPrompt, userPrompt } from './lib/prompt.mjs';
 import { check, districtSlugs, publish, similarStories, unpublish } from './lib/story.mjs';
 import { refreshGuides } from './lib/guides.mjs';
 import * as tg from './lib/telegram.mjs';
@@ -169,9 +169,9 @@ async function newItems() {
   for (const src of sources) {
     try {
       const body = await get(src.url);
-      const feed = src.type === 'page' ? parsePage(body, src.url, src.linkPattern) : parseRss(body);
+      const feed = src.type === 'page' ? parsePage(body, src.url, src.linkPattern) : src.type === 'trends' ? parseTrends(body) : parseRss(body);
       if (feed.some((it) => state.seen[it.link])) knownSources.add(src.id);
-      for (const it of feed) if (!state.seen[it.link]) items.push({ ...it, name: src.name, sourceId: src.id, lang: src.lang, kind: src.kind, via: src.via, feedText: src.feedText });
+      for (const it of feed.slice(0, src.max ?? Infinity)) if (!state.seen[it.link]) items.push({ ...it, name: src.name, sourceId: src.id, lang: src.lang, kind: src.kind, via: src.via, feedText: src.feedText });
     } catch (e) {
       summary.errors.push(`${src.id}: ${e.message}`);
     }
@@ -238,6 +238,7 @@ async function draftNew() {
   const provider = config.provider;
   const model = config.models[provider];
   const system = systemPrompt(districtSlugs());
+  const reportSystem = reportPrompt(districtSlugs());
   let drafted = 0;
   for (const it of items) {
     if (drafted >= config.maxDraftsPerRun) break;
@@ -245,10 +246,21 @@ async function draftNew() {
     try {
       let text = it.description;
       let ocr = false;
-      // feedText: the feed's description is the notice (UPPSC's notice pages hold no text).
-      if (!it.feedText) try {
+      // A trending search: read the news reports Google links for it (sites whose robots.txt says no
+      // are skipped); the story credits each report it uses.
+      if (it.kind === 'trend') {
+        const read = [], misses = [], used = [];
+        for (const r of it.reports) {
+          try { const { text: t } = await noticeText(r.url, { article: true }); if (t.length > 800) { read.push(`Report ${read.length + 1}: ${r.source}, "${r.title}" (${r.url})\n${t.slice(0, 5000)}`); used.push(r); } else misses.push(`${r.source}: ${t.length} chars`); } catch (e) { misses.push(`${r.source}: ${e.message.slice(0, 80)}`); }
+        }
+        text = read.length >= 1 ? `People in India are searching Google for: "${it.title}" (${it.traffic} searches).\n\n${read.join('\n\n')}` : '';
+        if (!read.length) summary.skipped.push(`${it.sourceId}: "${it.title}": reports not readable (${misses.join('; ')})`);
+        // Only the reports actually read are credited, and the first of them is the story's source.
+        it.outlets = used.map((r) => ({ name: r.source, url: r.url }));
+        if (used[0]) it.reports = [used[0], ...it.reports.filter((r) => r !== used[0])];
+      } else if (!it.feedText) try {
         // Boards that refuse GitHub's servers are read through the Kasba watcher (src.via).
-        const notice = await noticeText(it.via ? `${it.via}${encodeURIComponent(it.link)}` : it.link, { hindi: it.lang === 'hi' });
+        const notice = await noticeText(it.via ? `${it.via}${encodeURIComponent(it.link)}` : it.link, { hindi: it.lang === 'hi', article: it.kind === 'report' });
         // RBI answers foreign servers with a CAPTCHA page; the feed's own description is then the better text.
         if (!/captcha/i.test(notice.text) || notice.text.length > 5 * text.length) ({ text, ocr } = notice);
         text = text.slice(0, 12000);
@@ -260,8 +272,9 @@ async function draftNew() {
         if (it.sourceId === 'editor' && !dryRun) await tg.send(`इस लिंक से सूचना का पाठ नहीं पढ़ पाया: ${tg.esc(it.link)}`);
         continue;
       }
-      const { text: reply } = await complete({ provider, model, system, user: userPrompt({ ...it, text }) });
+      const { text: reply } = await complete({ provider, model, system: it.kind === 'trend' || it.kind === 'report' ? reportSystem : system, user: userPrompt({ ...it, text }) });
       const story = parseJson(reply);
+      if (story.relevant && (it.kind === 'trend' || it.kind === 'report')) story.storyType = 'report';
       if (!story.relevant && it.sourceId !== 'editor') { summary.skipped.push(`${it.sourceId}: not relevant, ${story.reason ?? 'no reason given'} (${it.link})`); continue; }
       if (!story.relevant) { await tg.send(`AI के हिसाब से यह आम पाठकों के काम की सूचना नहीं है: ${tg.esc(story.reason ?? '')}`); continue; }
       // Listing pages also link to old, undated documents; only recent notices are news.
@@ -283,7 +296,7 @@ async function draftNew() {
       const repeat = it.sourceId === 'editor' ? null : await duplicateOf(story, provider, model).catch(() => null);
       if (repeat) { summary.skipped.push(`${it.sourceId}: same news as ${repeat} (${it.link})`); continue; }
       const id = createHash('sha1').update(it.link).digest('hex').slice(0, 10);
-      const draft = { id, createdAt: new Date().toISOString(), provider, model, ocr, source: { name: it.name, title: it.title, link: it.link }, story };
+      const draft = { id, createdAt: new Date().toISOString(), provider, model, ocr, source: { name: it.outlets?.[0]?.name ?? it.name, title: it.reports?.[0]?.title ?? it.title, link: it.outlets?.[0]?.url ?? it.link }, ...(it.outlets ? { outlets: it.outlets } : {}), story };
       if (dryRun) { console.log(JSON.stringify(draft, null, 2)); drafted++; continue; }
       // Every story goes live at once (the editor said no approval is needed); the editor gets a
       // Remove button in Telegram.
@@ -311,7 +324,10 @@ function deployDue() {
   // A run started by the result watcher (workers/watcher) puts its stories live at once: results
   // and admit cards are read most in their first hour.
   const urgent = process.env.URGENT === 'true' && summary.published.length;
-  if (!summary.removed.length && !urgent && !(d.pending.length && waited >= config.deployEveryMinutes)) return [];
+  // The India runner (trending news) builds at most every config.indiaDeployEveryMinutes, so both
+  // runners together stay under Cloudflare's 500 builds a month.
+  const every = india ? config.indiaDeployEveryMinutes : config.deployEveryMinutes;
+  if (!summary.removed.length && !urgent && !(d.pending.length && waited >= every)) return [];
   const ids = d.pending;
   d.pending = [];
   d.last = new Date().toISOString();
@@ -338,7 +354,7 @@ try {
 } finally {
   // The India runner queues its stories for the main pipeline's next deploy, except results,
   // admit cards and answer keys, which go live at once (readers search for them in the first hour).
-  const live = dryRun ? [] : india ? summary.urgentPublished : deployDue();
+  const live = dryRun ? [] : india && summary.urgentPublished.length ? summary.urgentPublished : deployDue();
   const deploy = live.length > 0 || summary.removed.length > 0;
   if (!dryRun) writeJson(stateFile, state);
   console.log(JSON.stringify(summary, null, 2));

@@ -27,8 +27,10 @@ const stories = defineCollection({
       date: z.coerce.date(),
     }),
     // "record": a "what the record says" story from a court judgment or other official record.
-    storyType: z.enum(['notice', 'record']).default('notice'),
-    category: z.enum(['schemes', 'jobs-exams', 'farming', 'money', 'weather', 'health', 'sports', 'nation']),
+    // "report": written from other outlets' news reports on a trending search (credited in `outlets`).
+    storyType: z.enum(['notice', 'record', 'report']).default('notice'),
+    outlets: z.array(z.object({ name: z.string(), url: z.url() })).default([]),
+    category: z.enum(['schemes', 'jobs-exams', 'farming', 'money', 'weather', 'health', 'sports', 'entertainment', 'tech', 'nation']),
     // A state code (up, bihar, mp, delhi); districts use the slugs in src/lib/places.ts.
     state: z.enum(stateCodes).optional(),
     districts: z.array(z.enum(districtSlugs as [string, ...string[]])).default([]),

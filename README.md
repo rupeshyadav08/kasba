@@ -4,6 +4,7 @@ Hindi-first news for small-town India: official updates explained simply, with "
 
 - Site: Astro static site on Cloudflare Pages, live at https://kasba.co.in
 - Content: Markdown files in `src/content/` (one file per story)
+- Trending news (Dec 2026): the India runner reads Google Trends India (`trends-in`, the news reports Google links for each trending search) and the Hindustan Times entertainment feed. These `kind: trend` / `kind: report` items use `reportPrompt` in `pipeline/lib/prompt.mjs`: every fact credited to its outlet, no copied text, no own film rating; stories get `storyType: report` and an `outlets` list. Sites whose robots.txt says no, or that refuse servers (Koimoi, Indian Express, NDTV, The Hindu feed, News18), are not used.
 - Pipeline: scheduled GitHub Actions job (`pipeline/`) that fetches official sources, drafts with an AI model (DeepSeek for now, set in `pipeline/config.json`), and publishes every story straight away (since 30 Nov 2026 there is no approval step); the editor gets a Remove button on Telegram
 
 Secrets (API keys, bot tokens) live only in GitHub Actions secrets, never in this repo.

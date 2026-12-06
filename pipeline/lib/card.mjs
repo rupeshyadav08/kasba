@@ -16,7 +16,7 @@ process.env.FONTCONFIG_FILE = conf;
 const sections = {
   schemes: ['योजनाएँ', '#0b6e4f'], 'jobs-exams': ['नौकरी-परीक्षा', '#1f4e9c'], farming: ['खेती', '#7a5200'],
   money: ['पैसा', '#5b2c83'], weather: ['मौसम', '#00677f'], health: ['सेहत', '#a4262c'],
-  sports: ['खेल', '#b3410e'], nation: ['देश', '#3d434a'],
+  sports: ['खेल', '#b3410e'], entertainment: ['मनोरंजन', '#9c1f5c'], tech: ['टेक', '#0f5c75'], nation: ['देश', '#3d434a'],
 };
 const states = { up: 'उत्तर प्रदेश', bihar: 'बिहार', mp: 'मध्य प्रदेश', delhi: 'दिल्ली' };
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
