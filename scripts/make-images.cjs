@@ -15,6 +15,8 @@ const sections = {
   weather: ['मौसम', 'Weather', '#00677f'],
   health: ['सेहत', 'Health', '#a4262c'],
   sports: ['खेल', 'Sports', '#b3410e'],
+  entertainment: ['मनोरंजन', 'Entertainment', '#9c1f5c'],
+  tech: ['टेक', 'Tech', '#0f5c75'],
   nation: ['देश', 'Nation', '#3d434a'],
   up: ['उत्तर प्रदेश', 'Uttar Pradesh', '#22305a'],
   bihar: ['बिहार', 'Bihar', '#22305a'],

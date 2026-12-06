@@ -64,7 +64,7 @@ const jsonLd = [
     isBasedOn: {
       '@type': 'CreativeWork', name: d.source.title, url: d.source.url,
       datePublished: d.source.date.toISOString().slice(0, 10),
-      publisher: { '@type': 'GovernmentOrganization', name: d.source.name },
+      publisher: { '@type': d.storyType === 'report' ? 'NewsMediaOrganization' : 'GovernmentOrganization', name: d.source.name },
     },
     ...(places.length && { contentLocation: places }),
     // Voice assistants read these parts aloud.
@@ -183,8 +183,10 @@ const jsonLd = [
     )}
 
     <section class="source" aria-label={L.source}>
-      <p><strong>{L.source}:</strong> {d.source.name}, "{d.source.title}", {dateFmt(d.lang, d.source.date)}. <a href={d.source.url} rel="noopener">{L.viewSource}</a></p>
-      <p>{d.autoPublished ? L.aiNoteAuto : <>{L.checked}: {dateFmt(d.lang, d.updated ?? d.published)}. {L.aiNote}</>} <a href="mailto:admin@kasba.co.in">{L.reportError}</a></p>
+      {d.storyType === 'report' && d.outlets.length
+        ? <p><strong>{L.basedOnReports}:</strong> {d.outlets.map((o, i) => <>{i > 0 && ', '}<a href={o.url} rel="noopener nofollow">{o.name}</a></>)}.</p>
+        : <p><strong>{L.source}:</strong> {d.source.name}, "{d.source.title}", {dateFmt(d.lang, d.source.date)}. <a href={d.source.url} rel="noopener">{L.viewSource}</a></p>}
+      <p>{d.storyType === 'report' ? L.aiNoteReport : d.autoPublished ? L.aiNoteAuto : <>{L.checked}: {dateFmt(d.lang, d.updated ?? d.published)}. {L.aiNote}</>} <a href="mailto:admin@kasba.co.in">{L.reportError}</a></p>
     </section>
   </main>
   <aside class="info" aria-label={L.source}>

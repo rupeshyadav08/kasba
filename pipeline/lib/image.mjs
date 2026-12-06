@@ -9,7 +9,7 @@ const root = new URL('../../', import.meta.url);
 const topics = {
   schemes: 'indian village women', 'jobs-exams': 'indian students exam', farming: 'indian farmer field',
   money: 'indian rupee notes', weather: 'monsoon clouds india', health: 'indian hospital doctor',
-  sports: 'india sports stadium', nation: 'india gate delhi',
+  sports: 'india sports stadium', entertainment: 'cinema theatre india', tech: 'smartphone hand', nation: 'india gate delhi',
 };
 const generic = new Set(['india', 'indian', 'the', 'of', 'and', 'in', 'a', 'for', 'with', 'on', 'at', 'to']);
 const indiaTags = /\b(india|indian|delhi|mumbai|kolkata|varanasi|rajasthan|kerala|hindu|hindi|bihar|uttar pradesh|lucknow|agra|jaipur|sari|saree|rupee)\b/i;

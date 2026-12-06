@@ -8,6 +8,8 @@ export const categories = {
   weather: { hi: 'मौसम', en: 'Weather' },
   health: { hi: 'सेहत', en: 'Health' },
   sports: { hi: 'खेल', en: 'Sports' },
+  entertainment: { hi: 'मनोरंजन', en: 'Entertainment' },
+  tech: { hi: 'टेक', en: 'Tech' },
   nation: { hi: 'देश', en: 'Nation' },
 } as const;
 
@@ -20,6 +22,8 @@ export const sectionAbout = {
   weather: { hi: 'मौसम और आपदा की चेतावनी: बारिश, लू, ठंड, चक्रवात और प्रदूषण पर आधिकारिक अलर्ट और बचाव के उपाय।', en: 'Weather and disaster alerts: rain, heat, cold, cyclones and pollution, with official advice on staying safe.' },
   health: { hi: 'सेहत की ख़बरें: सरकारी अस्पताल, मुफ़्त इलाज की योजनाएँ, दवाओं के दाम और टीकाकरण। आधिकारिक सूचना से, आसान हिंदी में।', en: 'Health news: government hospitals, free treatment schemes, medicine prices and vaccination, from official notices.' },
   sports: { hi: 'खेल की ख़बरें: क्रिकेट (टीम इंडिया, BCCI, ICC), ट्रायल, चयन, खेलो इंडिया, छात्रवृत्ति और भारतीय खिलाड़ियों के नतीजे। आधिकारिक सूचना से।', en: 'Sports news: cricket (Team India, BCCI, ICC), trials, selections, Khelo India, scholarships and results of Indian players, from official notices.' },
+  entertainment: { hi: 'फ़िल्में, वेब सीरीज़ और OTT: box office collection, रिलीज़ की तारीख़ें, समीक्षकों की राय और सितारों से जुड़ी ख़बरें।', en: 'Movies, web series and OTT: box office collections, release dates, what critics say and celebrity news.' },
+  tech: { hi: 'फ़ोन, ऐप और गैजेट की ख़बरें: नए फ़ोन, software update, दाम और काम की टेक जानकारी।', en: 'Phones, apps and gadgets: launches, software updates, prices and useful tech news.' },
   nation: { hi: 'देश की वे ख़बरें जो आपकी रोज़ की ज़िंदगी पर असर डालती हैं: रेल, दस्तावेज़, नए नियम और सरकारी फ़ैसले, आसान हिंदी में।', en: 'National news that touches daily life: railways, documents, new rules and government decisions, in plain language.' },
 } as const;
 
@@ -31,6 +35,8 @@ export const t = {
     faq: 'सवाल-जवाब',
     source: 'स्रोत',
     viewSource: 'मूल सूचना देखें',
+    basedOnReports: 'इन ख़बरों के आधार पर',
+    aiNoteReport: 'यह ख़बर ऊपर दी गई मीडिया रिपोर्टों के आधार पर AI की मदद से लिखी गई और अपने-आप छपी; हर आँकड़ा उसी रिपोर्ट का है जिसका नाम लिखा है। संपादक इसे छपने के बाद जाँचते हैं।',
     latest: 'ताज़ा',
     latestNews: 'ताज़ा ख़बरें',
     homeDescription: 'सरकारी योजनाएँ, भर्ती और परीक्षा की तारीख़ें, रिज़ल्ट, किसान और पैसे की ख़बरें: सीधे आधिकारिक स्रोत से, आसान हिंदी में, "आपके लिए इसका मतलब" के साथ। उत्तर प्रदेश, बिहार, मध्य प्रदेश और दिल्ली पर ख़ास नज़र।',
@@ -89,6 +95,8 @@ export const t = {
     faq: 'Questions and answers',
     source: 'Source',
     viewSource: 'Read the original notice',
+    basedOnReports: 'Based on reports from',
+    aiNoteReport: 'This story was written with AI from the news reports listed above and published automatically; each figure is credited to the outlet that reported it. An editor reviews it after publishing.',
     latest: 'Latest',
     latestNews: 'Latest news',
     homeDescription: 'Government schemes, job and exam dates, results, farming and money news from official sources, in plain language, with what each one means for you. Focused on Uttar Pradesh, Bihar, Madhya Pradesh and Delhi.',
@@ -143,7 +151,7 @@ export const t = {
 } as const;
 
 // Order of sections in the navigation and on the homepage.
-export const sectionOrder = ['schemes', 'jobs-exams', 'farming', 'money', 'weather', 'health', 'sports', 'nation'] as const;
+export const sectionOrder = ['schemes', 'jobs-exams', 'farming', 'money', 'weather', 'health', 'sports', 'entertainment', 'tech', 'nation'] as const;
 export type Section = (typeof sectionOrder)[number];
 export const secColor = (c: string) => `--sec: var(--c-${c})`;
 // English is the main language since Dec 2026: its home is /, the Hindi home is /hi.

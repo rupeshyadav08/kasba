@@ -45,7 +45,7 @@ export async function get(url, timeoutMs = 20000) {
 // Several sites wrap the real notice: RBI pages only link the PDF, SEBI shows it in a
 // viewer iframe, PIB puts it in one content block. Scanned PDFs are read with OCR, and so are
 // PDFs from a Hindi source (hindi: true) whose text layer is an old non-Unicode font.
-export async function noticeText(url, { hindi = false } = {}) {
+export async function noticeText(url, { hindi = false, article = false } = {}) {
   if (!(await allowed(url))) throw new Error(`robots.txt disallows ${url}`);
   const res = await fetchOk(url, 30000);
   const isPdf = /\.pdf($|\?)/i.test(url) || (res.headers.get('content-type') ?? '').includes('pdf');
@@ -53,7 +53,15 @@ export async function noticeText(url, { hindi = false } = {}) {
   const html = await res.text();
   const inner = innerPdf(html, res.url || url);
   if (inner) return pdfText(Buffer.from(await (await fetchOk(inner, 30000)).arrayBuffer()), hindi);
-  return { text: mainText(html), ocr: false };
+  return { text: article ? articleText(html) : mainText(html), ocr: false };
+}
+
+// The story on a news site, without menus, related links and comments: its paragraphs.
+export function articleText(html) {
+  const body = html.replace(/<(script|style|nav|header|footer|aside|form)\b[\s\S]*?<\/\1>/gi, ' ');
+  const scope = [...body.matchAll(/<article\b[\s\S]*?<\/article>/gi)].map((m) => m[0]).sort((a, b) => b.length - a.length)[0] ?? body;
+  const paras = [...scope.matchAll(/<(p|h2|h3|li)\b[^>]*>([\s\S]*?)<\/\1>/gi)].map((m) => htmlToText(m[2]).replace(/\s+/g, ' ').trim()).filter((t) => t.length > 40);
+  return paras.length >= 3 ? paras.join('\n') : htmlToText(scope);
 }
 
 // The notice itself, without the site's menus: PIB keeps it in one content block, RBI in the
@@ -117,6 +125,24 @@ export function parseRss(xml) {
     const raw = tag(block, 'pubDate') || tag(block, 'dc:date');
     const date = raw && !Number.isNaN(Date.parse(raw)) ? new Date(raw) : null;
     return { title: tag(block, 'title'), link: tag(block, 'link').trim(), description: htmlToText(tag(block, 'description')), date };
+  }).filter((i) => i.title && i.link);
+}
+
+// Google Trends "trending now" feed (trends.google.com/trending/rss?geo=IN): each item is a search
+// people are making right now, with the 3 news reports Google links for it. The item's link is the
+// first report (so a trend is checked once per set of reports); `reports` carries all three.
+export function parseTrends(xml) {
+  return [...xml.matchAll(/<item[\s>][\s\S]*?<\/item>/gi)].map(([block]) => {
+    const raw = tag(block, 'pubDate');
+    const reports = [...block.matchAll(/<ht:news_item>([\s\S]*?)<\/ht:news_item>/gi)].map(([, b]) => ({
+      title: tag(b, 'ht:news_item_title'), url: tag(b, 'ht:news_item_url'),
+      source: tag(b, 'ht:news_item_source').replace(/^https?:\/\/(www\.)?([^/]+).*$/, '$2'),
+    })).filter((r) => /^https?:\/\//.test(r.url));
+    return {
+      title: tag(block, 'title'), link: reports[0]?.url ?? '', description: '', reports,
+      traffic: tag(block, 'ht:approx_traffic'),
+      date: raw && !Number.isNaN(Date.parse(raw)) ? new Date(raw) : null,
+    };
   }).filter((i) => i.title && i.link);
 }
 
