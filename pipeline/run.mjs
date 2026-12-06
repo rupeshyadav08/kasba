@@ -246,15 +246,15 @@ async function draftNew() {
     try {
       let text = it.description;
       let ocr = false;
-      // A trending search: read the news reports Google links for it; at least two must be readable,
-      // so no story rests on one outlet's word.
+      // A trending search: read the news reports Google links for it (sites whose robots.txt says no
+      // are skipped); the story credits each report it uses.
       if (it.kind === 'trend') {
         const read = [], misses = [];
         for (const r of it.reports) {
-          try { const { text: t } = await noticeText(r.url, { article: true }); if (t.length > 300) read.push(`Report ${read.length + 1}: ${r.source}, "${r.title}" (${r.url})\n${t.slice(0, 5000)}`); else misses.push(`${r.source}: ${t.length} chars`); } catch (e) { misses.push(`${r.source}: ${e.message.slice(0, 80)}`); }
+          try { const { text: t } = await noticeText(r.url, { article: true }); if (t.length > 800) read.push(`Report ${read.length + 1}: ${r.source}, "${r.title}" (${r.url})\n${t.slice(0, 5000)}`); else misses.push(`${r.source}: ${t.length} chars`); } catch (e) { misses.push(`${r.source}: ${e.message.slice(0, 80)}`); }
         }
-        text = read.length >= 2 ? `People in India are searching Google for: "${it.title}" (${it.traffic} searches).\n\n${read.join('\n\n')}` : '';
-        if (read.length < 2) summary.skipped.push(`${it.sourceId}: "${it.title}": reports not readable (${misses.join('; ')})`);
+        text = read.length >= 1 ? `People in India are searching Google for: "${it.title}" (${it.traffic} searches).\n\n${read.join('\n\n')}` : '';
+        if (!read.length) summary.skipped.push(`${it.sourceId}: "${it.title}": reports not readable (${misses.join('; ')})`);
         it.outlets = it.reports.map((r) => ({ name: r.source, url: r.url }));
       } else if (!it.feedText) try {
         // Boards that refuse GitHub's servers are read through the Kasba watcher (src.via).

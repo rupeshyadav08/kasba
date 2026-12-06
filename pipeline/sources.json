@@ -211,25 +211,36 @@
     "india": true
   },
   {
-    "id": "koimoi-box-office",
-    "name": "Koimoi",
+    "id": "ie-entertainment",
+    "name": "The Indian Express",
     "type": "rss",
     "kind": "report",
     "lang": "en",
-    "url": "https://www.koimoi.com/category/box-office/feed/",
+    "url": "https://indianexpress.com/section/entertainment/feed/",
     "auto": true,
     "max": 4,
     "india": true
   },
   {
-    "id": "koimoi-reviews",
-    "name": "Koimoi",
+    "id": "hindu-movies",
+    "name": "The Hindu",
     "type": "rss",
     "kind": "report",
     "lang": "en",
-    "url": "https://www.koimoi.com/category/reviews/feed/",
+    "url": "https://www.thehindu.com/entertainment/movies/feeder/default.rss",
     "auto": true,
-    "max": 3,
+    "max": 4,
+    "india": true
+  },
+  {
+    "id": "ht-entertainment",
+    "name": "Hindustan Times",
+    "type": "rss",
+    "kind": "report",
+    "lang": "en",
+    "url": "https://www.hindustantimes.com/feeds/rss/entertainment/rssfeed.xml",
+    "auto": true,
+    "max": 4,
     "india": true
   }
 ]
