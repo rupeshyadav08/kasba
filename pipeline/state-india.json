@@ -342,7 +342,25 @@
     "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_exam.pdf": "2026-12-04",
     "https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2005-12-2026.pdf": "2026-12-05",
     "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/driver_1.pdf": "2026-12-05",
-    "https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2006-12-2026.pdf": "2026-12-06"
+    "https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2006-12-2026.pdf": "2026-12-06",
+    "https://www.managingmadrid.com/116318/athletic-bilbao-vs-real-madrid-2026-la-liga-live-online-stream": "2026-12-06",
+    "https://indianexpress.com/article/sports/cricket/rohit-sharma-advice-harmanpreet-kaur-captaincy-india-adjust-10994042/": "2026-12-06",
+    "https://as.com/futbol/nico-laporte-y-simon-tres-mundialistas-al-asalto-del-madrid-f202612-n/": "2026-12-06",
+    "https://as.com/futbol/primera/canales-no-busco-acercarme-al-peio-del-racing-quiero-crear-el-peio-del-athletic-f202612-n/": "2026-12-06",
+    "https://telugu.economictimes.com/news/general/how-to-earn-rs-3000-per-day-5-best-low-investment-business-and-online-freelancing-ideas/articleshow/136494459.cms": "2026-12-06",
+    "https://khelnow.com/football/indian-football-slk-calicut-fc-vs-thiruvananthapuram-kombans-live": "2026-12-06",
+    "https://www.formula1.com/en/latest/article/they-surprised-me-hadjar-wary-of-mclarens-pace-in-abu-dhabi-as-red-bull-eye-p3-finish-in-standings.7Mj3vLDcAb4igz8sGHjG4U": "2026-12-06",
+    "https://www.hindustantimes.com/entertainment/tamil-cinema/makkal-kaavalan-star-manikandan-reacts-to-cbfc-decision-over-removal-of-the-name-ambedkar-in-the-film-says-makers-tried-their-best-before-release-101796556716773.html": "2026-12-06",
+    "https://www.pinkvilla.com/entertainment/box-office/ramayana-box-office-collection-ranbir-kapoor-and-yash-starrer-collects-rs-6-crore-on-5th-saturday-nets-rs-1021-crore-in-31-days-1406825": "2026-12-06",
+    "https://www.bbc.co.uk/sport/formula1/live/cvgk81wl307t": "2026-12-06",
+    "https://www.cricinfo.com/cricket-videos/ipl-2027-duration-of-the-ipl-is-one-of-the-factors-faf-du-plessis-on-jansen-s-retirement-1565772": "2026-12-06",
+    "https://www.formula1.com/en/latest/article/im-really-happy-with-the-turnaround-antonelli-praises-mercedes-after-securing-front-row-start-in-abu-dhabi-qualifying.4Bu7oohEdnIKeUEOF1yXeC": "2026-12-06",
+    "https://www.hindustantimes.com/entertainment/bollywood/dr-shriram-nene-says-he-and-madhuri-dixit-came-from-humble-means-and-worked-really-hard-their-kids-see-how-they-earned-the-success-101796565765040.html": "2026-12-06",
+    "https://www.hindustantimes.com/entertainment/bollywood/r-madhavan-recalls-team-being-nervous-absolutely-unsure-before-dhurandhars-release-thanks-audience-for-films-smooth-journey-and-success-101796559248824.html": "2026-12-06",
+    "https://www.hindustantimes.com/entertainment/bollywood/maatrubhumi-box-office-collection-day-3-salman-khan-film-shows-little-growth-crosses-20-crore-in-first-weekend-101796560309305.html": "2026-12-06",
+    "https://www.pinkvilla.com/entertainment/south/makkal-kaavalan-twitter-review-9-tweets-to-read-before-watching-k-manikandans-action-drama-film-1406828": "2026-12-06",
+    "https://www.pinkvilla.com/entertainment/south/vrushakarma-review-naga-chaitanyas-film-impressively-blends-mystery-and-supernatural-but-fumbles-with-ai-visual-slops-1406827": "2026-12-06",
+    "https://www.pinkvilla.com/entertainment/box-office/avengers-doomsday-box-office-marvel-blockbuster-advance-sales-soar-to-rs-85-crore-in-india-selling-15-lakh-tickets-1406826": "2026-12-06"
   },
   "telegramOffset": 0,
   "sources": [
@@ -353,6 +371,13 @@
     "up-police",
     "bihar-police",
     "mp-board",
-    "imd-press"
-  ]
+    "imd-press",
+    "trends-in",
+    "ht-entertainment",
+    "pinkvilla"
+  ],
+  "deploy": {
+    "last": "2026-12-06T15:03:16.431Z",
+    "pending": []
+  }
 }
