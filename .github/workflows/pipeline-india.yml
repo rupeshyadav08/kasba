@@ -63,7 +63,7 @@ jobs:
           git add -A pipeline/state-india.json pipeline/drafts src/content/stories src/content/exams public/img/s
           git diff --cached --quiet && exit 0
           if [ "${{ steps.pipeline.outputs.deploy }}" = "true" ]; then
-            git commit -m "Put ${{ steps.pipeline.outputs.live }} urgent stories live (India runner)"
+            git commit -m "Put ${{ steps.pipeline.outputs.live }} stories live (India runner)"
           else
             git commit -m "[skip ci] Pipeline state (India runner)"
           fi

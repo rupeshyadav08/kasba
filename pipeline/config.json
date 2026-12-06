@@ -11,6 +11,7 @@
   "draftExpiryDays": 3,
   "maxNoticeAgeDays": 21,
   "deployEveryMinutes": 110,
+  "indiaDeployEveryMinutes": 180,
   "firstRunPerSource": 3,
   "author": { "hi": "कस्बा डेस्क", "en": "Kasba Desk" }
 }

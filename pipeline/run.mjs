@@ -324,7 +324,10 @@ function deployDue() {
   // A run started by the result watcher (workers/watcher) puts its stories live at once: results
   // and admit cards are read most in their first hour.
   const urgent = process.env.URGENT === 'true' && summary.published.length;
-  if (!summary.removed.length && !urgent && !(d.pending.length && waited >= config.deployEveryMinutes)) return [];
+  // The India runner (trending news) builds at most every config.indiaDeployEveryMinutes, so both
+  // runners together stay under Cloudflare's 500 builds a month.
+  const every = india ? config.indiaDeployEveryMinutes : config.deployEveryMinutes;
+  if (!summary.removed.length && !urgent && !(d.pending.length && waited >= every)) return [];
   const ids = d.pending;
   d.pending = [];
   d.last = new Date().toISOString();
@@ -351,7 +354,7 @@ try {
 } finally {
   // The India runner queues its stories for the main pipeline's next deploy, except results,
   // admit cards and answer keys, which go live at once (readers search for them in the first hour).
-  const live = dryRun ? [] : india ? summary.urgentPublished : deployDue();
+  const live = dryRun ? [] : india && summary.urgentPublished.length ? summary.urgentPublished : deployDue();
   const deploy = live.length > 0 || summary.removed.length > 0;
   if (!dryRun) writeJson(stateFile, state);
   console.log(JSON.stringify(summary, null, 2));
