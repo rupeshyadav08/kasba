@@ -211,34 +211,34 @@
     "india": true
   },
   {
-    "id": "ie-entertainment",
-    "name": "The Indian Express",
-    "type": "rss",
-    "kind": "report",
-    "lang": "en",
-    "url": "https://indianexpress.com/section/entertainment/feed/",
-    "auto": true,
-    "max": 4,
-    "india": true
-  },
-  {
-    "id": "hindu-movies",
-    "name": "The Hindu",
-    "type": "rss",
-    "kind": "report",
-    "lang": "en",
-    "url": "https://www.thehindu.com/entertainment/movies/feeder/default.rss",
-    "auto": true,
-    "max": 4,
-    "india": true
-  },
-  {
     "id": "ht-entertainment",
     "name": "Hindustan Times",
     "type": "rss",
     "kind": "report",
     "lang": "en",
     "url": "https://www.hindustantimes.com/feeds/rss/entertainment/rssfeed.xml",
+    "auto": true,
+    "max": 4,
+    "india": true
+  },
+  {
+    "id": "news18-movies",
+    "name": "News18",
+    "type": "rss",
+    "kind": "report",
+    "lang": "en",
+    "url": "https://www.news18.com/rss/movies.xml",
+    "auto": true,
+    "max": 4,
+    "india": true
+  },
+  {
+    "id": "ndtv-entertainment",
+    "name": "NDTV",
+    "type": "rss",
+    "kind": "report",
+    "lang": "en",
+    "url": "https://feeds.feedburner.com/ndtvmovies-latest",
     "auto": true,
     "max": 4,
     "india": true

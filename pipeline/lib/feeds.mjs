@@ -58,10 +58,14 @@ export async function noticeText(url, { hindi = false, article = false } = {}) {
 
 // The story on a news site, without menus, related links and comments: its paragraphs.
 export function articleText(html) {
-  const body = html.replace(/<(script|style|nav|header|footer|aside|form)\b[\s\S]*?<\/\1>/gi, ' ');
-  const scope = [...body.matchAll(/<article\b[\s\S]*?<\/article>/gi)].map((m) => m[0]).sort((a, b) => b.length - a.length)[0] ?? body;
-  const paras = [...scope.matchAll(/<(p|h2|h3|li)\b[^>]*>([\s\S]*?)<\/\1>/gi)].map((m) => htmlToText(m[2]).replace(/\s+/g, ' ').trim()).filter((t) => t.length > 40);
-  return paras.length >= 3 ? paras.join('\n') : htmlToText(scope);
+  const body = html.replace(/<(script|style|nav|header|footer|aside|form|figure)\b[\s\S]*?<\/\1>/gi, ' ');
+  const paras = (scope) => [...scope.matchAll(/<(p|h2|h3|li)\b[^>]*>([\s\S]*?)<\/\1>/gi)]
+    .map((m) => htmlToText(m[2]).replace(/\s+/g, ' ').trim()).filter((t) => t.length > 40);
+  // The story is the <article> (or the whole page) holding the most paragraph text; sites also
+  // wrap author bios and related cards in <article>.
+  const best = [body, ...[...body.matchAll(/<article\b[\s\S]*?<\/article>/gi)].map((m) => m[0])]
+    .map(paras).sort((a, b) => b.join('').length - a.join('').length)[0];
+  return best.length >= 3 ? [...new Set(best)].join('\n') : htmlToText(body);
 }
 
 // The notice itself, without the site's menus: PIB keeps it in one content block, RBI in the
