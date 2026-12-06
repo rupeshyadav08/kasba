@@ -249,13 +249,15 @@ async function draftNew() {
       // A trending search: read the news reports Google links for it (sites whose robots.txt says no
       // are skipped); the story credits each report it uses.
       if (it.kind === 'trend') {
-        const read = [], misses = [];
+        const read = [], misses = [], used = [];
         for (const r of it.reports) {
-          try { const { text: t } = await noticeText(r.url, { article: true }); if (t.length > 800) read.push(`Report ${read.length + 1}: ${r.source}, "${r.title}" (${r.url})\n${t.slice(0, 5000)}`); else misses.push(`${r.source}: ${t.length} chars`); } catch (e) { misses.push(`${r.source}: ${e.message.slice(0, 80)}`); }
+          try { const { text: t } = await noticeText(r.url, { article: true }); if (t.length > 800) { read.push(`Report ${read.length + 1}: ${r.source}, "${r.title}" (${r.url})\n${t.slice(0, 5000)}`); used.push(r); } else misses.push(`${r.source}: ${t.length} chars`); } catch (e) { misses.push(`${r.source}: ${e.message.slice(0, 80)}`); }
         }
         text = read.length >= 1 ? `People in India are searching Google for: "${it.title}" (${it.traffic} searches).\n\n${read.join('\n\n')}` : '';
         if (!read.length) summary.skipped.push(`${it.sourceId}: "${it.title}": reports not readable (${misses.join('; ')})`);
-        it.outlets = it.reports.map((r) => ({ name: r.source, url: r.url }));
+        // Only the reports actually read are credited, and the first of them is the story's source.
+        it.outlets = used.map((r) => ({ name: r.source, url: r.url }));
+        if (used[0]) it.reports = [used[0], ...it.reports.filter((r) => r !== used[0])];
       } else if (!it.feedText) try {
         // Boards that refuse GitHub's servers are read through the Kasba watcher (src.via).
         const notice = await noticeText(it.via ? `${it.via}${encodeURIComponent(it.link)}` : it.link, { hindi: it.lang === 'hi', article: it.kind === 'report' });
@@ -294,7 +296,7 @@ async function draftNew() {
       const repeat = it.sourceId === 'editor' ? null : await duplicateOf(story, provider, model).catch(() => null);
       if (repeat) { summary.skipped.push(`${it.sourceId}: same news as ${repeat} (${it.link})`); continue; }
       const id = createHash('sha1').update(it.link).digest('hex').slice(0, 10);
-      const draft = { id, createdAt: new Date().toISOString(), provider, model, ocr, source: { name: it.outlets?.[0]?.name ?? it.name, title: it.reports?.[0]?.title ?? it.title, link: it.link }, ...(it.outlets ? { outlets: it.outlets } : {}), story };
+      const draft = { id, createdAt: new Date().toISOString(), provider, model, ocr, source: { name: it.outlets?.[0]?.name ?? it.name, title: it.reports?.[0]?.title ?? it.title, link: it.outlets?.[0]?.url ?? it.link }, ...(it.outlets ? { outlets: it.outlets } : {}), story };
       if (dryRun) { console.log(JSON.stringify(draft, null, 2)); drafted++; continue; }
       // Every story goes live at once (the editor said no approval is needed); the editor gets a
       // Remove button in Telegram.
