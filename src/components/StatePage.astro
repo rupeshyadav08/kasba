@@ -3,7 +3,6 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import StoryCard from './StoryCard.astro';
 import DistrictGrid from './DistrictGrid.astro';
-import LocalStrip from './LocalStrip.astro';
 import { t, type Lang } from '../lib/i18n';
 import { districtBySlug, districtsOf, stateByCode, statePath } from '../lib/places';
 interface Props { lang: Lang; code: string }

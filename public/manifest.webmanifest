@@ -1,8 +1,8 @@
 {
-  "name": "कस्बा: छोटे शहरों की बड़ी ख़बरें",
-  "short_name": "कस्बा",
-  "description": "आधिकारिक सूचनाओं से, आसान हिंदी में: आपके लिए इसका मतलब।",
-  "lang": "hi",
+  "name": "Kasba: news that matters, from official sources",
+  "short_name": "Kasba",
+  "description": "Government schemes, jobs, exams, results and more from official sources, in plain English and Hindi.",
+  "lang": "en",
   "start_url": "/?source=app",
   "scope": "/",
   "display": "standalone",
