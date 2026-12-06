@@ -207,7 +207,8 @@
     "lang": "en",
     "url": "https://trends.google.com/trending/rss?geo=IN",
     "auto": true,
-    "max": 10
+    "max": 10,
+    "india": true
   },
   {
     "id": "koimoi-box-office",
@@ -217,7 +218,8 @@
     "lang": "en",
     "url": "https://www.koimoi.com/category/box-office/feed/",
     "auto": true,
-    "max": 4
+    "max": 4,
+    "india": true
   },
   {
     "id": "koimoi-reviews",
@@ -227,6 +229,7 @@
     "lang": "en",
     "url": "https://www.koimoi.com/category/reviews/feed/",
     "auto": true,
-    "max": 3
+    "max": 3,
+    "india": true
   }
 ]
