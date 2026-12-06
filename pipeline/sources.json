@@ -220,5 +220,16 @@
     "auto": true,
     "max": 4,
     "india": true
+  },
+  {
+    "id": "pinkvilla",
+    "name": "Pinkvilla",
+    "type": "rss",
+    "kind": "report",
+    "lang": "en",
+    "url": "https://www.pinkvilla.com/rss.xml",
+    "auto": true,
+    "max": 4,
+    "india": true
   }
 ]
