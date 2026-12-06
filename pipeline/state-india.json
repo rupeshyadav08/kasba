@@ -385,7 +385,25 @@
     "https://www.hindustantimes.com/entertainment/bollywood/shraddha-kapoor-says-best-compliment-she-received-for-eetha-is-that-the-film-feels-like-the-real-start-for-her-career-calls-it-shraddha-20-101796570193124.html": "2026-12-06",
     "https://www.cricbuzz.com/live-cricket-scores/175390/dcp-vs-dv-21st-match-ilt20-026": "2026-12-06",
     "https://sports.yahoo.com/college-sports/articles/roberto-zerbi-names-tottenham-prodigies-181400387.html": "2026-12-06",
-    "https://www.marca.com/futbol/laliga-ea-sports/athletic-r-madrid/2026/12/06/01_0101_20261206_174_186-directo.html": "2026-12-06"
+    "https://www.marca.com/futbol/laliga-ea-sports/athletic-r-madrid/2026/12/06/01_0101_20261206_174_186-directo.html": "2026-12-06",
+    "https://www.hindustantimes.com/sports/football/premier-league-release-full-958-page-guilty-verdict-for-manchester-city-101796564499594.html": "2026-12-06",
+    "https://www.bundesliga.com/en/bundesliga/videos/watch/schalke-fans-ready-for-the-revierderby-fHsOyj2D": "2026-12-06",
+    "https://www.sabah.com.tr/trend/galeri/magazin/11-yil-onceki-hali-gorenleri-soke-etti-masterchef-muhammedin-degisimi-olay-oldu": "2026-12-06",
+    "https://www.marca.com/radio/2026/12/06/gonzalez-fuertes-tchouameni-bien-expulsado-dura-entrada-produce-torsion-tobillo.html": "2026-12-06",
+    "https://beinsports.com.tr/haber/ali-habesoglu-ilk-kez-11de-basladi-golunu-atti": "2026-12-06",
+    "https://www.telegraphindia.com/entertainment/ibrahim-ali-khan-opens-up-about-hearing-deficiency-in-koffee-with-karan-debut/cid/2193030": "2026-12-06",
+    "https://www.hindustantimes.com/entertainment/bollywood/ranveer-singh-gives-rashmika-mandanna-a-hug-bonds-with-singer-j-balvin-at-f1-abu-dhabi-grand-prix-101796573790082.html": "2026-12-06",
+    "https://www.hindustantimes.com/sports/football/key-takeaways-from-the-full-958-page-guilty-verdict-for-manchester-city-from-dummy-invoices-to-roberto-mancinis-name-being-mentioned-325-times-101796571574690.html": "2026-12-06",
+    "https://www.hindustantimes.com/sports/football/barcelonas-pedri-out-of-champions-league-clash-against-manchester-city-101796569656730.html": "2026-12-06",
+    "https://www.hindustantimes.com/sports/football/kerala-blasters-overcome-churchill-fightback-to-extend-unbeaten-run-to-four-matches-101796568418388.html": "2026-12-06",
+    "https://www.hindustantimes.com/business/settle-it-indoors-nirmala-sitharaman-urges-parsi-elders-to-help-resolve-tata-sons-noel-tata-chandrasekaran-row-101796526311204.html": "2026-12-06",
+    "https://www.hindustantimes.com/business/rbi-goes-for-steep-rate-hike-as-inflation-bites-101796434330420.html": "2026-12-06",
+    "https://www.livemint.com/market/stock-market-news/stock-market-changes-from-december-7-closing-auction-timings-derivatives-trading-and-f-o-settlement-explained-11796571856762.html": "2026-12-06",
+    "https://www.livemint.com/market/emergingmarket-investors-are-getting-less-afraid-of-the-dollar-11796568344259.html": "2026-12-06",
+    "https://www.livemint.com/market/stock-market-news/top-stocks-to-buy-kkunal-parar-of-choice-broking-recommends-three-shares-for-next-week-target-stop-loss-11796557969947.html": "2026-12-06",
+    "https://www.livemint.com/money/personal-finance/planning-an-international-holiday-this-december-6-things-to-check-before-buying-travel-insurance-for-your-trip-11796576156478.html": "2026-12-06",
+    "https://www.livemint.com/money/personal-finance/rising-gold-prices-fuel-fake-gold-loan-frauds-in-karnataka-bank-appraisers-under-scanner-11796574612995.html": "2026-12-06",
+    "https://www.livemint.com/money/personal-finance/want-to-invest-in-us-stocks-through-mutual-funds-9-international-fund-schemes-reopen-for-fresh-investments-in-india-11796570166775.html": "2026-12-06"
   },
   "telegramOffset": 0,
   "sources": [
@@ -399,7 +417,11 @@
     "imd-press",
     "trends-in",
     "ht-entertainment",
-    "pinkvilla"
+    "pinkvilla",
+    "ht-football",
+    "ht-business",
+    "mint-markets",
+    "mint-money"
   ],
   "deploy": {
     "last": "2026-12-06T15:03:16.431Z",
@@ -418,7 +440,17 @@
       "manchester-united-fans-protest-at-training-ground-block-team",
       "shraddha-kapoor-says-best-compliment-for-eetha-is-that-it",
       "luca-williams-barnett-de-zerbi-keeps-door-open-for-18-year",
-      "tchouameni-sent-off-with-red-card-against-athletic-club"
+      "tchouameni-sent-off-with-red-card-against-athletic-club",
+      "aure-lien-tchouame-ni-sent-off-real-madrid-star-sees-red",
+      "manchester-city-guilty-verdict-958-page-document-public",
+      "pedri-out-of-champions-league-clash-against-manchester-city",
+      "kerala-blasters-beat-churchill-brothers-4-1-unbeaten-run-now",
+      "tata-sons-feud-sitharaman-asks-parsi-community-corporate",
+      "stock-market-rules-change-from-december-7-closing-auction",
+      "emerging-market-investors-stay-put-despite-dollar-rally-citi",
+      "travel-insurance-6-things-to-check-before-buying-a-policy",
+      "karnataka-fake-gold-loan-fraud-bank-appraisers-under",
+      "nine-international-mutual-fund-schemes-reopen-with-25-000"
     ]
   }
 }
