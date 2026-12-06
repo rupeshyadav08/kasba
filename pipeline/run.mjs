@@ -293,7 +293,8 @@ async function draftNew() {
       if (ocr && dateFromLink(it.link)) story.sourceDate = dateFromLink(it.link);
       story.sourceDate ??= dateFromLink(it.link);
       // A trending search is news of today: its date is the trend's own.
-      if (it.kind === 'trend' && it.date) story.sourceDate ??= new Date(it.date).toISOString().slice(0, 10);
+      // A news report's date is its feed item's date.
+      if ((it.kind === 'trend' || it.kind === 'report') && it.date) story.sourceDate ??= new Date(it.date).toISOString().slice(0, 10);
       const ageDays = story.sourceDate ? (Date.now() - Date.parse(story.sourceDate)) / 86400e3 : NaN;
       if (it.sourceId !== 'editor' && !(ageDays <= config.maxNoticeAgeDays)) {
         summary.skipped.push(`${it.sourceId}: ${story.sourceDate ? `notice is from ${story.sourceDate}` : 'notice has no date'} (${it.link})`);
