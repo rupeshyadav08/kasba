@@ -851,5 +851,9 @@
       "mutual-funds-hdfc-nippon-and-bandhan-schemes-lead-5-year",
       "rbi-repo-rate-hiked-to-6-bank-of-baroda-icici-bank-and"
     ]
+  },
+  "daily": {
+    "date": "2026-12-07",
+    "count": 291
   }
 }
