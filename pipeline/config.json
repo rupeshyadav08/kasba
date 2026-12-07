@@ -12,6 +12,7 @@
   "maxNoticeAgeDays": 21,
   "deployEveryMinutes": 110,
   "indiaDeployEveryMinutes": 180,
+  "indiaMaxStoriesPerDay": 100,
   "firstRunPerSource": 3,
   "author": { "hi": "कस्बा डेस्क", "en": "Kasba Desk" }
 }
