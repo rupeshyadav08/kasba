@@ -3,6 +3,8 @@ lang: en
 storyId: dsssb-exam-schedule-2026-exams-on-15-december-in-three
 title: "DSSSB Exam Schedule 2026: Exams on 15 December in three shifts, e-admit card released"
 summary: "DSSSB issued an exam schedule on 23 November 2026, according to which exams will be held on 15 December 2026 in three shifts. It covers candidates who applied for Technical Assistant (Hindi), Assistant Archivist Grade-1 and Electrical Overseer Sub Inspector posts."
+searchTitle: "DSSSB exam 15 December 2026: posts, shifts, admit card"
+searchDescription: "DSSSB holds exams on 15 December 2026 in three shifts and the e-admit card is out. Which posts are covered and the shift timings."
 meaning: "If you applied for these posts, you need to download your e-admit card for the 15 December 2026 exam. Keep an eye on messages on your registered mobile number and on the DSSSB website. If no message arrives on your phone, it does not give you any right to an extension of the download date or a re-examination."
 keyFacts:
   - "Exam date: 15 December 2026"

@@ -3,6 +3,8 @@ lang: en
 storyId: saras-shakti-food-festival-2026-at-delhi-s-sunder-nursery
 title: "Saras Shakti Food Festival 2026 at Delhi's Sunder Nursery: open till 8 December"
 summary: "Union Rural Development Minister Shivraj Singh Chouhan inaugurated the Saras Shakti Food Festival 2026 at Sunder Nursery in New Delhi on 23 November 2026. The festival runs from 21 November to 8 December 2026, with more than 500 women entrepreneurs from across the country showcasing their traditional dishes and products."
+searchTitle: "Saras food festival Sunder Nursery: timings, last day"
+searchDescription: "Saras Shakti Food Festival 2026 at Delhi's Sunder Nursery is open daily 11:30 am to 9:30 pm till 8 December. 90+ food stalls from across India."
 meaning: "If you live in Delhi-NCR, you can visit Sunder Nursery any day till 8 December 2026 between 11:30 am and 9:30 pm to see the festival and try dishes from different states, including Bihar's litti-chokha. For readers in other states, the notice gives nothing to apply for or join directly."
 keyFacts:
   - "Festival runs 21 November to 8 December 2026 at Sunder Nursery, New Delhi"

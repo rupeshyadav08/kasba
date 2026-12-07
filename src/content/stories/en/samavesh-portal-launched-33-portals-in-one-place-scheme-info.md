@@ -3,8 +3,8 @@ lang: en
 storyId: samavesh-portal-launched-33-portals-in-one-place-scheme-info
 title: "Samavesh portal launched: 33 portals in one place, scheme info in 22 languages"
 summary: "The Ministry of Social Justice and Empowerment launched the 'Samavesh' portal and a new e-Anudaan portal on 25 November 2026. Citizens can now find the ministry's schemes in one place and get help from a chatbot in 22 Indian languages."
-searchTitle: "Samavesh portal: 33 portals in one place, 22 languages"
-searchDescription: "All Social Justice Ministry scheme information now on one portal. The AI chatbot 'Samajik Sahayak' answers questions in 22 Indian languages."
+searchTitle: "Samavesh portal: what it is and how to use it"
+searchDescription: "Samavesh brings 33 Social Justice Ministry portals together, with scheme info and a chatbot in 22 languages. Website link and what you can do there."
 meaning: "If you look for information on schemes like senior citizen welfare, National Overseas Scholarship, the Sambal helpline, PM-AJAY, SMILE or transgender welfare, it will now be on one website. You can ask the chatbot in your own language which scheme applies to you. The notice gives the portal address, so you can check it there."
 keyFacts:
   - "The 'Samavesh' portal was launched on 25 November 2026"
