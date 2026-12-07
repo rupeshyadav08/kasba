@@ -808,7 +808,19 @@
     "https://variety.com/2026/film/news/road-house-2-release-date-jake-gyllenhaal-1236966411/": "2026-12-07",
     "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html": "2026-12-07",
     "https://www.espn.in/football/team-stats/_/gameId/401937010/league/fifa.world.u17": "2026-12-07",
-    "https://www.livemint.com/money/personal-finance/nfo-alert-icici-prudential-mutual-fund-launches-sector-rotation-long-short-sif-check-minimum-investment-closing-date-11796653827133.html": "2026-12-07"
+    "https://www.livemint.com/money/personal-finance/nfo-alert-icici-prudential-mutual-fund-launches-sector-rotation-long-short-sif-check-minimum-investment-closing-date-11796653827133.html": "2026-12-07",
+    "https://www.olympics.com/en/news/ipl-2027-captains-list-cricket-indian-premier-league": "2026-12-07",
+    "https://www.goal.com/en-in/news/al-ittihad-hoodoo-haunts-vitoria-will-the-al-nassr-story-repeat-itself-at-al-wasl/bltfa46753e1510e2ad": "2026-12-07",
+    "https://www.asianetnews.com/local-news/dispute-over-failure-to-vacate-after-contract-expiry-restaurant-vandalized-in-perumbavoor-articleshow-xdcsgx8": "2026-12-07",
+    "https://cwibc.co.id/en/al-qadsiah-host-al-shamal-december-7": "2026-12-07",
+    "https://www.cricinfo.com/story/najmul-hossain-shanto-back-in-bangladesh-squad-for-sa-t20is-1565972": "2026-12-07",
+    "https://www.hindustantimes.com/entertainment/bollywood/sharvari-reacts-to-comments-about-having-it-easy-in-the-industry-because-her-maternal-grandfather-was-cm-says-she-cant-respond-to-every-opinion-101796657367802.html": "2026-12-07",
+    "https://www.hindustantimes.com/htcity/cinema/youtuber-sourav-joshi-apologises-after-backlash-for-grandfather-in-pool-prank-says-he-will-continue-vlogging-101796655063434.html": "2026-12-07",
+    "https://www.pinkvilla.com/entertainment/south/6-south-ott-releases-this-week-arjun-das-starrer-john-doe-to-moulis-dnk-and-aaram-1406846": "2026-12-07",
+    "https://www.pinkvilla.com/entertainment/south/vettuvam-teaser-arya-sobhita-dhulipala-and-dinesh-embark-on-ultimate-battle-for-a-throne-in-post-apocalyptic-world-1406845": "2026-12-07",
+    "https://www.livemint.com/market/stock-market-news/nvidia-stock-plunges-9-as-sec-filing-delay-scrutiny-over-huang-mount-what-should-investors-watch-now-11796654663989.html": "2026-12-07",
+    "https://www.livemint.com/money/personal-finance/top-mutual-funds-to-invest-in-hdfc-icici-prudential-and-nippon-india-schemes-stand-out-for-consistent-5-year-returns-11796657142425.html": "2026-12-07",
+    "https://www.livemint.com/money/personal-finance/bank-lending-rates-rise-after-rbi-repo-rate-hike-check-revised-rates-of-bank-of-baroda-icici-bank-and-others-11796656729996.html": "2026-12-07"
   },
   "telegramOffset": 0,
   "sources": [
@@ -830,6 +842,14 @@
   ],
   "deploy": {
     "last": "2026-12-07T15:32:57.846Z",
-    "pending": []
+    "pending": [
+      "kieron-pollard-rohit-sharma-backs-mi-head-coach-appointment",
+      "perumbavoor-restaurant-vandalised-over-lease-dispute-14",
+      "sharvari-on-nana-was-cm-comments-can-t-respond-to-every",
+      "south-ott-releases-this-week-john-doe-to-dnk-and-aaram-6",
+      "nvidia-shares-fall-9-after-sec-filing-delay-over-reporting",
+      "mutual-funds-hdfc-nippon-and-bandhan-schemes-lead-5-year",
+      "rbi-repo-rate-hiked-to-6-bank-of-baroda-icici-bank-and"
+    ]
   }
 }
