@@ -240,8 +240,16 @@ async function draftNew() {
   const system = systemPrompt(districtSlugs());
   const reportSystem = reportPrompt(districtSlugs());
   let drafted = 0;
+  // A daily cap on stories keeps the model bill inside the budget and keeps Kasba from looking like
+  // a mass rewrite site. The day is India's day.
+  const today = new Date(Date.now() + 330 * 60e3).toISOString().slice(0, 10);
+  const enDir = here('../src/content/stories/en/');
+  const publishedToday = readdirSync(enDir).filter((f) => readFileSync(new URL(f, enDir), 'utf8').includes(`\npublished: ${today}`)).length;
+  state.daily = { date: today, count: publishedToday };
+  const dayCap = india ? config.indiaMaxStoriesPerDay : Infinity;
   for (const it of items) {
     if (drafted >= config.maxDraftsPerRun) break;
+    if (state.daily.count >= dayCap && it.sourceId !== 'editor') { summary.skipped.push(`daily cap of ${dayCap} stories reached`); break; }
     state.seen[it.link] = new Date().toISOString().slice(0, 10);
     try {
       let text = it.description;
@@ -316,6 +324,7 @@ async function draftNew() {
       // Remove button in Telegram.
       await goLive(draft, URGENT.test(`${it.title} ${story.en?.title ?? ''}`));
       drafted++;
+      state.daily.count++;
     } catch (e) {
       summary.errors.push(`${it.link}: ${e.message}`);
       // A provider error (no balance, bad key) would repeat for every item; stop and tell the editor once.
