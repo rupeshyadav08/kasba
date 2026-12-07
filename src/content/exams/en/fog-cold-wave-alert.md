@@ -9,9 +9,9 @@ steps: ["See your district's warning on mausam.imd.gov.in or the Mausam app.", "
 faq: [{"q": "What do IMD's alert colours mean?", "a": "Yellow: watch the weather, orange: be prepared, red: take protective action at once."}, {"q": "Where can I see my district's alert?", "a": "District-wise warnings are on mausam.imd.gov.in and in the Mausam mobile app."}, {"q": "How do I check a train's status in fog?", "a": "Call 139 or check the latest timing on the railways' NTES app or website."}]
 order: 46
 updated: "2026-12-07"
-now: "The IMD says dense fog will cover Punjab, Uttar Pradesh, Nagaland, Manipur, Mizoram, Tripura and Odisha today, 7 December 2026. Minimum temperatures over the plains of northwest India may fall 2-4°C till 9 December, and an active Western Disturbance will affect the region from 10 December 2026. Heavy rainfall is likely over Tamil Nadu, Puducherry and Karaikal for the next three days."
-nowFacts: ["7 December 2026: dense fog over Punjab, UP, Nagaland, Manipur, Mizoram, Tripura and Odisha","Minimum temperatures over northwest India plains may fall 2-4°C till 9 December","Active Western Disturbance from 10 December 2026","Heavy rainfall over Tamil Nadu, Puducherry and Karaikal for the next three days","Low pressure area over southeast Bay of Bengal; fishermen advised to stay away for two days"]
-nowStory: "delhi-weather-foggy-cold-morning-as-imd-forecasts-dense-fog"
+now: "The IMD says dense fog will cover Punjab, Uttar Pradesh, Nagaland, Manipur, Mizoram, Tripura and Odisha today, 7 December 2026. In Punjab, dense fog will persist in several districts till 8 December, weather will stay clear on 9 December, and a fresh western disturbance may bring rain on 10-11 December. Minimum temperatures over the plains of northwest India may fall 2-4°C till 9 December."
+nowFacts: ["7 December 2026: dense fog over Punjab, UP, Nagaland, Manipur, Mizoram, Tripura and Odisha","Punjab: dense fog till 8 December in Fazilka, Firozpur, Faridkot, Muktsar, Bathinda, Ludhiana, Jalandhar, Amritsar, Gurdaspur and other districts","No warning across Punjab on 9 December, clear weather expected","10-11 December 2026: fresh western disturbance may bring clouds and rain in parts of Punjab","Minimum temperatures over northwest India plains may fall 2-4°C till 9 December"]
+nowStory: "punjab-weather-dense-fog-in-several-districts-from-6-8"
 ---
 
 From December to January, **dense fog** and **cold waves** are common in north India. The IMD issues district-wise **yellow, orange and red** warnings.
