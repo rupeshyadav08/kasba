@@ -3,8 +3,7 @@ name: Deploy site (direct upload)
 # Builds the site on the India runner and uploads it straight to Cloudflare Pages, so new stories
 # go live within about 30 minutes. Direct uploads do not use Cloudflare's 500 Git builds a month.
 # Uses the CLOUDFLARE_API_TOKEN secret (shared with the watcher Worker), which needs the permission
-# Account > Cloudflare Pages > Edit. Scheduled runs only happen when the repository variable
-# DIRECT_DEPLOY is 'true'; a build takes about 5.5 minutes on the India runner.
+# Account > Cloudflare Pages > Edit. A build takes about 5.5 minutes on the India runner.
 
 on:
   schedule:
@@ -22,7 +21,6 @@ concurrency:
 
 jobs:
   deploy:
-    if: github.event_name == 'workflow_dispatch' || vars.DIRECT_DEPLOY == 'true'
     runs-on: [self-hosted, kasba-india]
     timeout-minutes: 25
     env:
@@ -63,13 +61,12 @@ jobs:
           echo ${{ steps.check.outputs.sha }} > ~/.kasba-last-deploy
 
       # Stories that just went live are posted to the public Telegram channel, if one is set
-      # (repository variable TELEGRAM_CHANNEL, with the bot as a channel admin).
+      # (telegramChannel in pipeline/config.json, with the bot as a channel admin).
       - name: Post to Telegram channel
-        if: steps.check.outputs.new == 'true' && env.CLOUDFLARE_API_TOKEN != '' && vars.TELEGRAM_CHANNEL != ''
+        if: steps.check.outputs.new == 'true' && env.CLOUDFLARE_API_TOKEN != ''
         continue-on-error: true
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL }}
         run: |
           git fetch --quiet --depth=500 origin main || true
           node pipeline/channel.mjs "$(cat ~/.kasba-prev-deploy 2>/dev/null)" ${{ steps.check.outputs.sha }}

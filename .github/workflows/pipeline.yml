@@ -86,7 +86,7 @@ jobs:
           git add -A pipeline/state.json pipeline/drafts pipeline/inbox src/content/stories src/content/exams public/img/s
           git diff --cached --quiet && exit 0
           if [ "${{ steps.pipeline.outputs.deploy }}" = "true" ]; then
-            git commit -m "Put ${{ steps.pipeline.outputs.live }} stories live"
+            git commit -m "[skip ci] Put ${{ steps.pipeline.outputs.live }} stories live (deploy.yml uploads them)"
           elif [ "${{ steps.pipeline.outputs.published }}" != "" ] && [ "${{ steps.pipeline.outputs.published }}" != "0" ]; then
             git commit -m "[skip ci] Queue ${{ steps.pipeline.outputs.published }} stories for the next deploy"
           else
