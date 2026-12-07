@@ -1,0 +1,75 @@
+name: Deploy site (direct upload)
+
+# Builds the site on the India runner and uploads it straight to Cloudflare Pages, so new stories
+# go live within about 30 minutes. Direct uploads do not use Cloudflare's 500 Git builds a month.
+# Uses the CLOUDFLARE_API_TOKEN secret (shared with the watcher Worker), which needs the permission
+# Account > Cloudflare Pages > Edit. Scheduled runs only happen when the repository variable
+# DIRECT_DEPLOY is 'true'; a build takes about 5.5 minutes on the India runner.
+
+on:
+  schedule:
+    - cron: '22,52 0-17 * * *' # every 30 minutes, about 5:50 am to 11:50 pm India time
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Build and upload even if nothing changed'
+        type: boolean
+        default: false
+
+concurrency:
+  group: site-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.event_name == 'workflow_dispatch' || vars.DIRECT_DEPLOY == 'true'
+    runs-on: [self-hosted, kasba-india]
+    timeout-minutes: 25
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: 964a8b32063b5c257c315bea393fcc3d
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 200
+
+      # The last uploaded commit is kept on the runner; nothing new means nothing to do.
+      - name: Anything new?
+        id: check
+        run: |
+          last=$(cat ~/.kasba-last-deploy 2>/dev/null || true)
+          now=$(git rev-parse HEAD)
+          echo "sha=$now" >> "$GITHUB_OUTPUT"
+          if [ "$last" = "$now" ] && [ "${{ inputs.force }}" != "true" ]; then echo "new=false" >> "$GITHUB_OUTPUT"; echo "Nothing new since $last"; else echo "new=true" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Install packages
+        if: steps.check.outputs.new == 'true'
+        run: npm ci --no-audit --no-fund --prefer-offline
+
+      - name: Build
+        if: steps.check.outputs.new == 'true'
+        run: |
+          start=$(date +%s)
+          NODE_OPTIONS=--max-old-space-size=1536 npx astro build
+          echo "Build took $(( $(date +%s) - start )) seconds, $(find dist -name '*.html' | wc -l) pages"
+
+      - name: Upload to Cloudflare Pages
+        if: steps.check.outputs.new == 'true' && env.CLOUDFLARE_API_TOKEN != ''
+        # Run from the repository root so wrangler also uploads the Pages Functions in functions/.
+        run: |
+          npx --yes wrangler@3.114.0 pages deploy dist --project-name kasba --branch main --commit-hash ${{ steps.check.outputs.sha }} --commit-dirty=true
+          cp ~/.kasba-last-deploy ~/.kasba-prev-deploy 2>/dev/null || true
+          echo ${{ steps.check.outputs.sha }} > ~/.kasba-last-deploy
+
+      # Stories that just went live are posted to the public Telegram channel, if one is set
+      # (repository variable TELEGRAM_CHANNEL, with the bot as a channel admin).
+      - name: Post to Telegram channel
+        if: steps.check.outputs.new == 'true' && env.CLOUDFLARE_API_TOKEN != '' && vars.TELEGRAM_CHANNEL != ''
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL }}
+        run: |
+          git fetch --quiet --depth=500 origin main || true
+          node pipeline/channel.mjs "$(cat ~/.kasba-prev-deploy 2>/dev/null)" ${{ steps.check.outputs.sha }}
