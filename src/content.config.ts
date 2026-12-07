@@ -97,4 +97,20 @@ const exams = defineCollection({
   }),
 });
 
-export const collections = { stories, pages, glossary, exams };
+// Live pages for running topics (markets, box office, gold): a timeline of the Kasba stories that
+// match, from the last `hours` before each build (see src/lib/live.ts).
+const live = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/live' }),
+  schema: z.object({
+    lang: z.enum(['hi', 'en']),
+    liveId: z.string(), // shared by the Hindi and English page, used in the URL
+    title: z.string(),
+    short: z.string().max(220),
+    match: z.array(z.string()).min(1), // words in a story's title or summary (case-insensitive)
+    hours: z.number().default(48),
+    order: z.number().default(50),
+    searchTitle: z.string().max(70).optional(),
+  }),
+});
+
+export const collections = { stories, pages, glossary, exams, live };

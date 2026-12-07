@@ -1,0 +1,15 @@
+---
+import { getCollection } from 'astro:content';
+import LivePage from '../../components/LivePage.astro';
+import { livePath } from '../../lib/live';
+
+export async function getStaticPaths() {
+  const all = await getCollection('live');
+  return all.filter((p) => p.data.lang === 'hi').map((page) => {
+    const twin = all.find((o) => o.data.liveId === page.data.liveId && o.data.lang !== 'hi');
+    return { params: { id: page.data.liveId }, props: { page, altPath: twin ? livePath(twin.data.lang, twin.data.liveId) : undefined } };
+  });
+}
+const { page, altPath } = Astro.props;
+---
+<LivePage page={page} altPath={altPath} />
