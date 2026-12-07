@@ -1,5 +1,5 @@
-// Posts stories that just went live to Kasba's public Telegram channel (TELEGRAM_CHANNEL, such as
-// @kasbanews). Run by the deploy workflow after an upload: node pipeline/channel.mjs <from> <to>
+// Posts stories that just went live to Kasba's public Telegram channel (telegramChannel in
+// pipeline/config.json, such as @kasbanews). Run by the deploy workflow after an upload: node pipeline/channel.mjs <from> <to>
 // lists English stories added between the two commits. At most `max` posts per deploy, newest
 // first, so the channel never floods.
 import { execFileSync } from 'node:child_process';
@@ -7,7 +7,8 @@ import { readFileSync } from 'node:fs';
 import { sendTo } from './lib/telegram.mjs';
 
 const [from, to] = process.argv.slice(2);
-const channel = process.env.TELEGRAM_CHANNEL;
+const config = JSON.parse(readFileSync(new URL('./config.json', import.meta.url), 'utf8'));
+const channel = process.env.TELEGRAM_CHANNEL || config.telegramChannel;
 const max = 6;
 if (!channel || !from || !to) { console.log('No channel or no previous deploy: nothing posted.'); process.exit(0); }
 
