@@ -430,7 +430,15 @@
     "https://www.livemint.com/market/gold-gains-as-traders-mull-fed-rate-path-after-weak-jobs-data-11796591450205.html": "2026-12-06",
     "https://www.livemint.com/market/stock-market-news/us-markets-week-ahead-federal-reserve-rate-decision-november-inflation-data-broadcom-results-to-drive-wall-street-11796582618269.html": "2026-12-06",
     "https://www.livemint.com/money/personal-finance/advance-tax-payment-due-on-december-15-who-needs-to-pay-how-much-is-due-and-how-to-calculate-your-tax-liability-11796579105059.html": "2026-12-06",
-    "https://www.livemint.com/money/personal-finance/bank-of-maharashtra-hikes-fd-interest-rates-by-up-to-125-bps-super-senior-citizens-to-get-76-11796575622622.html": "2026-12-06"
+    "https://www.livemint.com/money/personal-finance/bank-of-maharashtra-hikes-fd-interest-rates-by-up-to-125-bps-super-senior-citizens-to-get-76-11796575622622.html": "2026-12-06",
+    "https://www.bbc.com/hindi/articles/c9y7rj7v67lmo": "2026-12-07",
+    "https://inshorts.com/en/news/dense-to-very-dense-fog-warning-issued-for-11-states-uts-1796574891068": "2026-12-07",
+    "https://ktla.com/news/california/socal-man-disability-lawsuit-in-n-out/": "2026-12-07",
+    "https://www.espn.in/nba/preview/_/gameId/401937096": "2026-12-07",
+    "https://onefootball.com/fr/news/la-totale-lom-en-piste-face-a-nice-43908697": "2026-12-07",
+    "https://www.livemint.com/market/offshore-yuan-traders-boost-hedges-as-rally-faces-reversal-risk-11796600482977.html": "2026-12-07",
+    "https://www.livemint.com/market/us-stocks-step-toward-era-of-endless-trade-11796600122019.html": "2026-12-07",
+    "https://www.livemint.com/market/oil-steady-after-two-day-drop-as-middle-east-hostilities-persist-11796599817453.html": "2026-12-07"
   },
   "telegramOffset": 0,
   "sources": [
@@ -452,6 +460,11 @@
   ],
   "deploy": {
     "last": "2026-12-06T22:59:52.789Z",
-    "pending": []
+    "pending": [
+      "rohit-pawar-resigns-party-posts-over-delimitation-bill",
+      "delhi-weather-foggy-cold-morning-as-imd-forecasts-dense-fog",
+      "us-stocks-begin-23-hour-trading-from-monday-first-session-in",
+      "oil-steady-near-92-brent-as-middle-east-hostilities-persist"
+    ]
   }
 }
