@@ -9,9 +9,9 @@ steps: ["Open the official site uppsc.up.nic.in.", "In Notifications or Results,
 faq: [{"q": "Which exams does UPPSC hold?", "a": "PCS (Combined State/Upper Subordinate Services), Review Officer/Assistant Review Officer (RO/ARO) and many other state posts."}, {"q": "How many stages does UPPSC PCS have?", "a": "Three: the preliminary exam, the main exam and the interview."}, {"q": "Where do I check a UPPSC result?", "a": "On uppsc.up.nic.in. Results come as a PDF list."}]
 order: 24
 updated: "2026-12-07"
-now: "UPPSC held the PCS Preliminary Examination 2026 on 6 December 2026. The official answer key will be released on the UPPSC website; until then, an unofficial key and paper analysis are available. You need at least 66 marks out of 200 (33%) to clear CSAT."
-nowFacts: ["Exam date: 6 December 2026","GS Paper 1: 9:30 am to 11:30 am","CSAT: 2:30 pm to 4:30 pm","Minimum 33% in CSAT (66 marks out of 200) required","One-third marks deducted for each wrong answer"]
-nowStory: "uppsc-pcs-prelims-2026-answer-key-and-paper-analysis"
+now: "Of 8,79,234 registered candidates, only 3,28,240 (37.33%) took the PCS Prelims 2026. The Allahabad High Court is hearing the UPPSC's appeal against orders cancelling the PCS 2024 and 2025 exams; the next hearing is in four weeks. The official answer key will be released on the UPPSC website; until then, an unofficial key and paper analysis are available."
+nowFacts: ["PCS Prelims 2026: 8,79,234 registered, 3,28,240 (37.33%) attended, 5,50,994 absent","In PCS Prelims 2025, 42.50% of 6,26,387 registered candidates had attended","The High Court cancelled the PCS-2025 prelims result on 27 November and the PCS 2024 recruitment on 30 November","The next hearing is in four weeks","Minimum 33% in CSAT (66 marks out of 200) required"]
+nowStory: "up-pcs-prelims-2026-37-33-candidates-attended-hc-hearing"
 ---
 
 The **Uttar Pradesh Public Service Commission (UPPSC)**, Prayagraj, handles the state's main recruitment: PCS, RO/ARO and other posts. PCS has three stages: preliminary, main and interview.
