@@ -3,6 +3,8 @@ lang: en
 storyId: ncg-vishwas-launched-cancer-videos-in-hindi-screening
 title: "NCG Vishwas launched: cancer videos in Hindi, screening records to link with ABHA"
 summary: "Union Health Secretary Punya Salila Srivastava launched 'NCG Vishwas', a patient education initiative, at the National Cancer Grid annual meeting 2026 in Mumbai on 21 November 2026. It offers videos on breast, cervical and oral cancer in Hindi, Marathi, Tamil and English, and the focus is on linking screening records to ABHA IDs."
+searchTitle: "NCG Vishwas: National Cancer Grid's new initiative"
+searchDescription: "National Cancer Grid launched 'NCG Vishwas' to give cancer patients correct information: videos in Hindi, and screening records linked to ABHA."
 meaning: "This gives ordinary readers reliable cancer information in their own language, shared through NCG hospitals and health partners. People above 30 can get oral, breast and cervical cancer screening at Ayushman Arogya Mandirs; linking the screening record to an ABHA ID helps keep one health history across hospitals. No new form or deadline is announced for the public."
 keyFacts:
   - "NCG Vishwas launched in Mumbai on 21 November 2026"

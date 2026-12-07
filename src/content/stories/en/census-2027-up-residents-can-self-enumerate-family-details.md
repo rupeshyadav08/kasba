@@ -3,6 +3,8 @@ lang: en
 storyId: census-2027-up-residents-can-self-enumerate-family-details
 title: "Census 2027: UP residents can self-enumerate family details on se.census.gov.in till 30 November"
 summary: "The Ministry of Home Affairs has started self-enumeration for the second phase of Census 2027 from 16 November 2026 in the non-snow-bound areas of Goa, Uttar Pradesh, Punjab and Uttarakhand. Households in these states can submit their details online till 30 November 2026."
+searchTitle: "Census 2027 UP: how to self-enumerate online"
+searchDescription: "Households in UP can fill Census 2027 family details themselves on se.census.gov.in. Who can do it and the steps."
 meaning: "If you live in a non-snow-bound area of Uttar Pradesh, Goa, Punjab or Uttarakhand, you can fill in your household's details online yourself. Log in at se.census.gov.in with your mobile number by 30 November 2026. Households that do not self-enumerate will be visited by enumerators between 1 December 2026 and 4 January 2027."
 keyFacts:
   - "Self-enumeration began on 16 November 2026; last date to submit details online is 30 November 2026"

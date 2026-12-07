@@ -3,6 +3,8 @@ lang: hi
 storyId: ssc-chsl-2026-tier-i-check-exam-city-map-scribe-otr-by-28
 title: "SSC CHSL 2026 Tier-I: exam city देखें, 28 नवंबर तक Scribe OTR मैप करें"
 summary: "SSC ने 23 नवंबर 2026 को बताया कि CHSL 2026 Tier-I परीक्षा 3 से 31 दिसंबर 2026 तक होगी और उम्मीदवार अपनी exam city अब वेबसाइट पर देख सकते हैं। यह उन उम्मीदवारों के लिए है जो इस परीक्षा में बैठ रहे हैं, खासकर own scribe लेने वालों को 28 नवंबर तक scribe OTR मैप करना है।"
+searchTitle: "SSC CHSL 2026 exam city: Tier-I 3 से 31 दिसंबर"
+searchDescription: "SSC CHSL 2026 Tier-I परीक्षा 3 से 31 दिसंबर तक है। अपनी exam city कैसे देखें और Scribe वाले उम्मीदवार क्या करें।"
 meaning: "अगर आपने SSC CHSL 2026 Tier-I के लिए आवेदन किया है, तो ssc.gov.in पर login करके अपनी परीक्षा शहर की जानकारी देख लें। Admission Certificate परीक्षा से दो-तीन दिन पहले मिलेगा, इसलिए उसे भी उसी login से डाउनलोड करना होगा। जिन्हें own scribe चाहिए, उन्हें 28 नवंबर 2026 रात 11 बजे तक scribe का OTR मैप करना ज़रूरी है, वरना scribe entry pass नहीं बनेगा।"
 keyFacts:
   - "CHSL 2026 Tier-I (CBE) परीक्षा 03.12.2026 से 31.12.2026 तक होगी।"
