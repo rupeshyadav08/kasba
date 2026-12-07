@@ -1,0 +1,73 @@
+---
+// A live page: the Kasba stories on one running topic (markets, box office, gold) from the last
+// hours before this build, as a timeline. The site rebuilds several times a day, so it stays fresh.
+import type { CollectionEntry } from 'astro:content';
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { org } from '../lib/site';
+import { storyPath } from '../lib/i18n';
+import { livePath, liveUpdates } from '../lib/live';
+interface Props { page: CollectionEntry<'live'>; altPath?: string }
+const { page, altPath } = Astro.props;
+const d = page.data;
+const lang = d.lang;
+const hi = lang === 'hi';
+const { Content } = await render(page);
+const built = new Date();
+const updates = await liveUpdates(page, built.getTime());
+const url = new URL(livePath(lang, d.liveId), Astro.site).toString();
+const time = new Intl.DateTimeFormat(hi ? 'hi-IN' : 'en-IN', { hour: 'numeric', minute: '2-digit', timeZone: 'Asia/Kolkata' });
+const day = new Intl.DateTimeFormat(hi ? 'hi-IN' : 'en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
+const since = new Date(built.getTime() - d.hours * 3600e3);
+const jsonLd = [{
+  '@context': 'https://schema.org', '@type': 'LiveBlogPosting', headline: d.title, description: d.short, url, inLanguage: lang,
+  coverageStartTime: since.toISOString(), coverageEndTime: new Date(built.getTime() + 24 * 3600e3).toISOString(),
+  dateModified: (updates[0]?.data.published ?? built).toISOString(), publisher: org, author: org,
+  liveBlogUpdate: updates.slice(0, 20).map((s) => ({
+    '@type': 'BlogPosting', headline: s.data.title, datePublished: s.data.published.toISOString(),
+    url: new URL(storyPath(lang, s.data.storyId), Astro.site).toString(), articleBody: s.data.summary,
+  })),
+}];
+---
+<Base lang={lang} title={d.searchTitle ?? `${d.title} | Kasba`} description={d.short} altPath={altPath} jsonLd={jsonLd}>
+  <main class="wrap lpage">
+    <p class="badge"><span class="dot" aria-hidden="true"></span>{hi ? 'लाइव' : 'Live'}</p>
+    <h1 class="serif">{d.title}</h1>
+    <p class="lede">{d.short}</p>
+    <p class="muted">{hi ? `पिछले ${d.hours} घंटों की ख़बरें, नई सबसे ऊपर। आख़िरी अपडेट` : `Stories from the last ${d.hours} hours, newest first. Last updated`} <time datetime={built.toISOString()}>{day.format(built)}, {time.format(built)}</time>.</p>
+    {updates.length
+      ? <ol class="timeline">{updates.map((s) => (
+          <li>
+            <time datetime={s.data.published.toISOString()}>{time.format(s.data.published)}<span>{day.format(s.data.published)}</span></time>
+            <div>
+              <h2><a href={storyPath(lang, s.data.storyId)}>{s.data.title}</a></h2>
+              <p>{s.data.summary}</p>
+            </div>
+          </li>
+        ))}</ol>
+      : <p class="muted">{hi ? 'अभी कोई नई ख़बर नहीं। नई ख़बर आते ही यहाँ जुड़ जाएगी।' : 'No new story yet. New stories appear here as soon as they are published.'}</p>}
+    <section class="about"><Content /></section>
+    <p class="muted small">{hi ? 'कस्बा किसी शेयर, सोने या फ़िल्म में पैसा लगाने की सलाह नहीं देता। आँकड़े ख़बर के समय के हैं और बदलते रहते हैं।' : 'Kasba does not advise buying or selling shares, gold or anything else. Figures are as of each story and change.'}</p>
+  </main>
+</Base>
+<style>
+  .lpage { padding-top: 1.5rem; display: flex; flex-direction: column; gap: 1rem; max-width: 46rem; }
+  .badge { margin: 0; display: inline-flex; align-items: center; gap: 0.4rem; font-family: var(--sans); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.85rem; color: var(--text); }
+  .dot { width: 0.6rem; height: 0.6rem; border-radius: 50%; background: #c8102e; animation: pulse 1.6s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: 0.3; } }
+  @media (prefers-reduced-motion: reduce) { .dot { animation: none; } }
+  h1 { margin: 0; font-size: 2rem; line-height: 1.2; }
+  .lede { margin: 0; font-size: 1.1rem; font-weight: 600; line-height: 1.6; }
+  .muted { margin: 0; color: var(--muted); }
+  .small { font-size: 0.875rem; }
+  .timeline { list-style: none; margin: 0.5rem 0 0; padding: 0; border-left: 2px solid var(--line); }
+  .timeline li { position: relative; display: grid; grid-template-columns: 5.2rem minmax(0, 1fr); gap: 0.75rem; padding: 0 0 1.25rem 1rem; }
+  .timeline li::before { content: ''; position: absolute; left: -0.4rem; top: 0.35rem; width: 0.7rem; height: 0.7rem; border-radius: 50%; background: #c8102e; }
+  .timeline time { font-family: var(--sans); font-weight: 700; font-size: 0.95rem; display: grid; }
+  .timeline time span { font-weight: 400; color: var(--muted); font-size: 0.8rem; }
+  .timeline h2 { margin: 0; font-size: 1.1rem; line-height: 1.4; }
+  .timeline h2 a:hover { color: var(--accent); }
+  .timeline p { margin: 0.3rem 0 0; line-height: 1.6; color: var(--text-soft); }
+  .about :global(p) { margin: 0 0 0.75rem; line-height: 1.8; }
+  @media (max-width: 30rem) { .timeline li { grid-template-columns: minmax(0, 1fr); gap: 0.25rem; } .timeline time { display: flex; gap: 0.5rem; } }
+</style>

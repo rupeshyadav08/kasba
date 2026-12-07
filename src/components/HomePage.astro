@@ -6,6 +6,7 @@ import SectionBlock from './SectionBlock.astro';
 import LocalHeadlines from './LocalHeadlines.astro';
 import { upcomingDeadlines } from '../lib/deadlines';
 import { examPath } from '../lib/exams';
+import { activeLive, livePath } from '../lib/live';
 import { categories, dateFmt, secColor, sectionOrder, storyPath, t, type Lang } from '../lib/i18n';
 import { org } from '../lib/site';
 interface Props { lang: Lang }
@@ -26,6 +27,8 @@ const inSection = (sec: string) => {
 const guides = (await getCollection('exams', ({ data }) => data.lang === lang)).sort((a, b) => a.data.order - b.data.order);
 const chip = (name: string) => name.split(/[:(]/)[0].trim();
 const timeFmt = new Intl.DateTimeFormat(lang === 'hi' ? 'hi-IN' : 'en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
+// Live pages with stories in their window, shown as a strip under the top stories.
+const live = await activeLive(lang);
 const L = t[lang];
 const deadlines = (await upcomingDeadlines(lang)).slice(0, 4);
 const p = lang === 'hi' ? '' : '/en';
@@ -72,6 +75,13 @@ const jsonLd = [
       <section class="trio" aria-label={L.topStories}>
         {trio.map((s) => <StoryCard story={s} size="tall" />)}
       </section>
+    )}
+
+    {live.length > 0 && (
+      <nav class="live" aria-label={lang === 'hi' ? 'लाइव अपडेट' : 'Live updates'}>
+        <span class="live-tag"><span class="live-dot" aria-hidden="true"></span>{lang === 'hi' ? 'लाइव' : 'Live'}</span>
+        <ul>{live.map(({ page, count }) => <li><a href={livePath(lang, page.data.liveId)}>{page.data.title.split(':')[0]} <span>{count}</span></a></li>)}</ul>
+      </nav>
     )}
 
     {deadlines.length > 0 && (
@@ -147,6 +157,15 @@ const jsonLd = [
   .when { margin-top: auto; font-family: var(--sans); font-size: 0.82rem; color: var(--muted); }
   .tile:hover .what { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 
+  .live { display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; padding: 0 0.25rem; }
+  .live-tag { display: inline-flex; align-items: center; gap: 0.4rem; font-family: var(--sans); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.85rem; }
+  .live-dot { width: 0.6rem; height: 0.6rem; border-radius: 50%; background: #c8102e; animation: livepulse 1.6s ease-in-out infinite; }
+  @keyframes livepulse { 50% { opacity: 0.3; } }
+  @media (prefers-reduced-motion: reduce) { .live-dot { animation: none; } }
+  .live ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .live li a { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0 1rem; border-radius: 999px; background: var(--card); font-family: var(--sans); font-size: 0.98rem; }
+  .live li a span { font-size: 0.8rem; font-weight: 700; color: #c8102e; }
+  .live li a:hover { background: var(--text); color: var(--bg); }
   .guides { display: grid; gap: 0.8rem; }
   .guides header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; padding: 0 0.25rem; }
   .guides h2 { margin: 0; font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.15; }
