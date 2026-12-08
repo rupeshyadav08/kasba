@@ -234,7 +234,11 @@ async function draftNew() {
     started.push(...fresh);
   }
   // Links the editor sent come first; they skip the "seen" check because the editor asked.
-  items = [...manual, ...items].slice(0, config.maxItemsCheckedPerRun);
+  // Exam, job and result items go first: readers click them far more than general trending news
+  // (Search Console, 8 Dec: 0.9% against 0.3%), so they should not be the ones the caps cut.
+  const EXAM = /\b(exam|result|answer key|admit card|cut-?off|recruitment|vacanc|notification|merit list|syllabus|counselling|scholarship|board|uppsc|upsssc|ssc|upsc|nta|neet|jee|cuet|ctet|ibps|sbi po|rrb|bpsc|police|bharti|naukri)\b|परीक्षा|रिजल्ट|परिणाम|भर्ती|एडमिट कार्ड|आंसर की/i;
+  const examFirst = (list) => [...list.filter((i) => EXAM.test(i.title)), ...list.filter((i) => !EXAM.test(i.title))];
+  items = [...manual, ...examFirst(items)].slice(0, config.maxItemsCheckedPerRun);
   const provider = config.provider;
   const model = config.models[provider];
   const system = systemPrompt(districtSlugs());
@@ -245,11 +249,18 @@ async function draftNew() {
   const today = new Date(Date.now() + 330 * 60e3).toISOString().slice(0, 10);
   const enDir = here('../src/content/stories/en/');
   const publishedToday = readdirSync(enDir).filter((f) => readFileSync(new URL(f, enDir), 'utf8').includes(`\npublished: ${today}`)).length;
-  state.daily = { date: today, count: publishedToday };
-  const dayCap = india ? config.indiaMaxStoriesPerDay : Infinity;
+  const reportsToday = readdirSync(enDir).filter((f) => { const t = readFileSync(new URL(f, enDir), 'utf8'); return t.includes(`\npublished: ${today}`) && t.includes('\nstoryType: report'); }).length;
+  state.daily = { date: today, count: publishedToday, reports: reportsToday };
+  // A dry run tests sources, so it ignores the daily caps.
+  const dayCap = india && !dryRun ? config.indiaMaxStoriesPerDay : Infinity;
+  // News-report and trending stories have their own, lower cap, so official notices and exam news
+  // always have room within the daily total. Exam and job reports are not counted against it.
+  const reportCap = dryRun ? Infinity : config.maxReportStoriesPerDay ?? Infinity;
   for (const it of items) {
     if (drafted >= config.maxDraftsPerRun) break;
     if (state.daily.count >= dayCap && it.sourceId !== 'editor') { summary.skipped.push(`daily cap of ${dayCap} stories reached`); break; }
+    const isReport = it.kind === 'trend' || it.kind === 'report';
+    if (isReport && !EXAM.test(it.title) && state.daily.reports >= reportCap) { summary.skipped.push(`${it.sourceId}: daily cap of ${reportCap} news-report stories reached (${it.title})`); continue; }
     state.seen[it.link] = new Date().toISOString().slice(0, 10);
     try {
       let text = it.description;
@@ -325,6 +336,7 @@ async function draftNew() {
       await goLive(draft, URGENT.test(`${it.title} ${story.en?.title ?? ''}`));
       drafted++;
       state.daily.count++;
+      if (it.kind === 'trend' || it.kind === 'report') state.daily.reports++;
     } catch (e) {
       summary.errors.push(`${it.link}: ${e.message}`);
       // A provider error (no balance, bad key) would repeat for every item; stop and tell the editor once.
