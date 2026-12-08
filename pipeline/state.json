@@ -4988,14 +4988,36 @@
     "https://www.cbse.gov.in/cbsenew/documents/Open_House_Affiliation_Meeting_08122026.pdf": "2026-12-08",
     "https://nta.ac.in/Download/Notice/Notice_20261208150038.pdf": "2026-12-08",
     "https://nta.ac.in/Download/Notice/Notice_20261208114953.pdf": "2026-12-08",
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347161": "2026-12-08"
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347161": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347182": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347280": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347269": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347245": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347258": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347277": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347265": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347252": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347234": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347212": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347218": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347207": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347202": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347203": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347193": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347254": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347240": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347233": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347248": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347201": "2026-12-08",
+    "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html": "2026-12-08",
+    "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html": "2026-12-08",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-8963-of-2025-dated-december-01-2025-issued-to-nitin-kumar-garg-defaulter-pan-aixpg1991k-in-the-matter-of-suspected-insider-trading-activity-of-certain-enti-_106145.html": "2026-12-08",
+    "https://nta.ac.in/Download/Notice/Notice_20261208203717.pdf": "2026-12-08"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-08T13:29:20.081Z",
-    "pending": [
-      "nhrc-opens-free-legal-aid-centre-at-its-delhi-office-for"
-    ]
+    "last": "2026-12-08T19:51:05.768Z",
+    "pending": []
   },
   "sources": [
     "pib-hi",
@@ -5013,7 +5035,8 @@
     "cag"
   ],
   "daily": {
-    "date": "2026-12-08",
-    "count": 112
+    "date": "2026-12-09",
+    "count": 3,
+    "reports": 0
   }
 }
