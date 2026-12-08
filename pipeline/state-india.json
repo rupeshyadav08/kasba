@@ -985,7 +985,10 @@
     "https://www.indiatv.in/paisa/my-profit/1000-new-trains-to-run-across-the-country-soon-railways-make-big-plan-to-eliminate-waiting-lists-for-train-passengers-2026-12-08-1258636": "2026-12-08",
     "https://m.economictimes.com/news/new-updates/rbi-planning-plastic-notes-from-april-2027-governor-sanjay-malhotra-confirms-2027-28-rollout-target/articleshow/136523742.cms": "2026-12-08",
     "https://www.thehindu.com/news/national/west-bengal/ed-arrests-mamata-trinamool-mp-nadimul-haque-in-alleged-financial-irregularity-case/article71788243.ece": "2026-12-08",
-    "https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/survey-to-remove-meat-shops-around-airport-new-attempt-by-birds-to-prevent-planes-from-crashing/4396994": "2026-12-08"
+    "https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/survey-to-remove-meat-shops-around-airport-new-attempt-by-birds-to-prevent-planes-from-crashing/4396994": "2026-12-08",
+    "https://www.hindustantimes.com/education/competitive-exams/bseb-stet-answer-key-2026-released-at-stetqrs-cbrt-co-in-direct-link-to-download-here-101796724996538.html": "2026-12-08",
+    "https://www.hindustantimes.com/education/news/telangana-aims-to-be-hub-of-global-higher-education-cm-reddy-101796724465117.html": "2026-12-08",
+    "https://www.hindustantimes.com/education/news/cbse-to-introduce-monthly-open-house-meeting-for-redressal-of-affiliation-related-matters-101796722336795.html": "2026-12-08"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1003,7 +1006,8 @@
     "ht-football",
     "ht-business",
     "mint-markets",
-    "mint-money"
+    "mint-money",
+    "ht-education"
   ],
   "deploy": {
     "last": "2026-12-08T07:31:57.780Z",
@@ -1011,6 +1015,7 @@
   },
   "daily": {
     "date": "2026-12-08",
-    "count": 112
+    "count": 112,
+    "reports": 98
   }
 }
