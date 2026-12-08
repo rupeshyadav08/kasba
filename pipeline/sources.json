@@ -211,6 +211,17 @@
     "india": true
   },
   {
+    "id": "ht-education",
+    "name": "Hindustan Times",
+    "type": "rss",
+    "kind": "report",
+    "lang": "en",
+    "url": "https://www.hindustantimes.com/feeds/rss/education/rssfeed.xml",
+    "auto": true,
+    "max": 6,
+    "india": true
+  },
+  {
     "id": "ht-entertainment",
     "name": "Hindustan Times",
     "type": "rss",
