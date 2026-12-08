@@ -840,7 +840,16 @@
     "https://www.livemint.com/market/stock-market-news/monomark-engineering-ipo-allotment-status-check-allotment-online-on-bigshare-bse-and-nse-heres-a-step-by-step-guide-11796662984038.html": "2026-12-07",
     "https://www.livemint.com/money/hdfc-bank-icici-to-stop-sms-alerts-for-payments-up-to-rs-500-from-january-2027-what-customers-need-to-know-11796666015139.html": "2026-12-07",
     "https://www.livemint.com/money/personal-finance/bitcoin-tax-case-student-faces-11-28-lakh-income-tax-addition-on-48-594-profit-what-itat-ruled-in-his-favour-11796664718968.html": "2026-12-07",
-    "https://www.livemint.com/money/amazon-told-to-pay-12-499-to-hyderabad-man-after-taking-nine-months-to-refund-cancelled-sofa-order-11796663932997.html": "2026-12-07"
+    "https://www.livemint.com/money/amazon-told-to-pay-12-499-to-hyderabad-man-after-taking-nine-months-to-refund-cancelled-sofa-order-11796663932997.html": "2026-12-07",
+    "https://www.bbc.com/sport/football/live/cxvg212md2g8t": "2026-12-08",
+    "https://www.ndtv.com/india-news/india-us-trade-deal-ahead-of-pm-modis-florida-visit-us-ambassadors-good-things-hint-ndtv-indian-of-the-year-12431302": "2026-12-08",
+    "https://www.nbcnewyork.com/brooklyn/have-you-seen-him-cops-hunt-man-accused-of-punching-baby-in-face-at-nyc-mall/6580425/": "2026-12-08",
+    "https://www.ndtv.com/entertainment/pathaan-to-ramayana-how-rs-1-300-crore-dhurandhar-became-bollywoods-benchmark-12421314": "2026-12-08",
+    "https://www.365scores.com/es/news/resultado-en-vivo-sevilla-vs-malaga/": "2026-12-08",
+    "https://www.acffiorentina.com/news/vanoli-dopo-il-cagliari": "2026-12-08",
+    "https://www.telegraphindia.com/entertainment/mahhi-vij-uditi-singh-eliminated-in-double-eviction-two-weeks-before-finale/cid/2193119": "2026-12-08",
+    "https://www.bedfordgazette.com/ap/sports/agate/the-ap-top-25/article_33296dd3-80dd-5a2e-9f9b-b8e134befbbc.html": "2026-12-08",
+    "https://www.livemint.com/market/japans-trillion-dollar-homecoming-trade-unravels-in-six-weeks-11796683682360.html": "2026-12-08"
   },
   "telegramOffset": 0,
   "sources": [
@@ -862,10 +871,14 @@
   ],
   "deploy": {
     "last": "2026-12-07T21:51:23.493Z",
-    "pending": []
+    "pending": [
+      "sevilla-vs-ma-laga-sevilla-win-6-1-vargas-scores-twice",
+      "dhurandhar-and-dhurandhar-the-revenge-to-re-release-on-19",
+      "bigg-boss-20-mahhi-vij-uditi-singh-evicted-in-double"
+    ]
   },
   "daily": {
     "date": "2026-12-08",
-    "count": 10
+    "count": 13
   }
 }
