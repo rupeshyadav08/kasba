@@ -936,7 +936,20 @@
     "https://www.hindustantimes.com/entertainment/bollywood/sara-ali-khan-remembers-sushant-singh-rajput-as-kedarnath-completes-8-years-says-so-much-of-what-i-am-today-is-because-of-him-101796699967129.html": "2026-12-08",
     "https://www.hindustantimes.com/entertainment/hollywood/nathan-fielder-lands-time-entertainer-of-the-year-title-after-his-elizabeth-holmes-documentary-you-can-see-everything-becomes-119-million-hit-101796698748170.html": "2026-12-08",
     "https://www.hindustantimes.com/entertainment/bollywood/actor-jugal-hansraj-set-to-release-final-book-in-his-young-adult-fantasy-fiction-trilogy-101796700015131.html": "2026-12-08",
-    "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-8-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11796692646059.html": "2026-12-08"
+    "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-8-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11796692646059.html": "2026-12-08",
+    "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-8-december-us-fed-policy-oil-prices-12432099": "2026-12-08",
+    "https://www.cnbctv18.com/market/adani-power-share-price-block-deal-13650-crore-large-foreign-fund-likely-seller-exclusive-buyer-shareholding-20050263.htm": "2026-12-08",
+    "https://www.business-standard.com/markets/news/demand-moderation-cost-inflation-weigh-on-bosch-s-near-term-growth-outlook-126120700902_1.html": "2026-12-08",
+    "https://univest.in/blogs/vedanta-power-shares-down-11-percent-in-6-months-should-you-buy-anil-agarwal-stock-december-2026": "2026-12-08",
+    "https://tamil.abplive.com/jobs/tnpsc-recruitment-2026-notification-for-1-166-vacancies-here-are-the-full-details-281298": "2026-12-08",
+    "https://www.business-standard.com/finance/news/bajaj-finance-raises-fy27-aum-growth-guidance-to-26-28-on-rising-demand-126120700982_1.html": "2026-12-08",
+    "https://www.ndtv.com/business-news/stock-market-this-defence-stock-bags-rs-440-crore-drdo-order-do-you-own-12427380": "2026-12-08",
+    "https://legal.economictimes.indiatimes.com/news/corporate-business/spicejet-auditors-disclaim-fy26-results-flag-going-concern-risks/136518266": "2026-12-08",
+    "https://auto.economictimes.indiatimes.com/news/commercial-vehicle/ashok-leyland-to-hike-prices-of-medium-heavy-and-light-cvs-by-up-to-2-5-from-january/136517758": "2026-12-08",
+    "https://www.hindustantimes.com/business/sensex-nifty-open-flat-indian-stock-market-today-shared-us-fed-reserve-decision-oil-prices-rbi-repo-rate-101796701576465.html": "2026-12-08",
+    "https://www.livemint.com/market/stock-market-news/data-patterns-skyrockets-13-today-as-rs-15-000-crore-fighter-jet-project-sparks-rally-in-defence-stock-should-you-buy-11796703057123.html": "2026-12-08",
+    "https://www.livemint.com/market/stock-market-news/gold-silver-prices-today-8-december-2026-mcx-gold-silver-rates-in-india-shine-amid-25-bps-us-feds-rate-hike-buzz-11796700877857.html": "2026-12-08",
+    "https://www.livemint.com/money/personal-finance/budget-2027-should-india-allow-joint-itr-filing-to-make-taxes-fairer-for-single-income-families-11796699265699.html": "2026-12-08"
   },
   "telegramOffset": 0,
   "sources": [
@@ -958,10 +971,20 @@
   ],
   "deploy": {
     "last": "2026-12-08T04:04:48.036Z",
-    "pending": []
+    "pending": [
+      "bosch-share-price-stock-at-record-high-23-december-is-split",
+      "vedanta-power-share-price-35-91-down-11-in-six-months",
+      "tnpsc-recruitment-2026-notification-out-for-1-166-vacancies",
+      "spicejet-auditor-flags-going-concern-doubt-as-airline-posts",
+      "ashok-leyland-to-raise-cv-prices-by-up-to-2-5-from-january",
+      "sensex-opens-flat-at-84-354-nifty-50-slips-hindustan-times",
+      "data-patterns-shares-jump-13-after-amca-fighter-jet",
+      "gold-back-above-1-30-000-silver-near-1-61-000-on-mcx",
+      "budget-2027-should-married-couples-be-allowed-to-file-joint"
+    ]
   },
   "daily": {
     "date": "2026-12-08",
-    "count": 64
+    "count": 73
   }
 }
