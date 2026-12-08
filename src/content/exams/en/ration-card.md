@@ -9,9 +9,9 @@ steps: ["Open your state food department's portal or the Mera Ration app.", "Fin
 faq: [{"q": "How is ration card e-KYC done?", "a": "With an Aadhaar thumbprint on the ration shop's e-PoS machine. In many states it can also be done by face authentication on an app."}, {"q": "What is One Nation One Ration Card?", "a": "It lets you collect your ration from any ration shop in the country. It is most useful for people working in another state."}, {"q": "How do I add a new name to a ration card?", "a": "Apply on the state food department's portal or through a Common Service Centre (CSC). The papers needed differ a little from state to state."}]
 order: 52
 updated: "2026-12-08"
-now: "Karnataka has extended the ration card e-KYC deadline to 15 December 2026. e-KYC can now be done from home through an app. Four new food items have been added to the free kit in four regions including Mahe."
-nowFacts: ["Karnataka: e-KYC last date 15 December 2026","e-KYC can be done from home via an app","Four new items added to the free kit in four regions including Mahe","Tamil Nadu: AAY and PHH cards may lose eligibility if households have certain facilities"]
-nowStory: "ration-card-karnataka-extends-e-kyc-deadline-to-15-december"
+now: "In Tamil Nadu, ration shops are being turned into multi-goods stores selling groceries, vegetables and Aavin milk products; in the first phase, three shops per district have been chosen. Anyone can buy from these shops, not only ration card holders. In Karnataka, the ration card e-KYC deadline is 15 December 2026 and e-KYC can be done from home through an app."
+nowFacts: ["Tamil Nadu: in the first phase, three ration shops per district will sell groceries, vegetables and Aavin milk products","Anyone can buy from these shops, not only ration card holders","Products from self-help groups and cooperative marketing societies will also be sold","Karnataka: e-KYC last date 15 December 2026","e-KYC can be done from home via an app"]
+nowStory: "tamil-nadu-ration-shops-to-become-supermarkets-to-sell-aavin"
 ---
 
 A ration card is the document for getting subsidised or free grain under the **National Food Security Act (NFSA)**. State food departments issue it, so applications and corrections go through the state portal.
