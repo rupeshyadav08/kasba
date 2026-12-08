@@ -4956,11 +4956,42 @@
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-arvind-shukla-defaulter-pan-iszps7481g-in-the-matter-of-superior-finlease-ltd-under-recovery-certificate-no-9278-of-2026-_106117.html": "2026-12-07",
     "https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-cum-show-cause-notice-in-the-matter-of-spice-islands-industries-limited_106115.html": "2026-12-07",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346841": "2026-12-08",
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346840": "2026-12-08"
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346840": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347142": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347118": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347144": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347141": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347089": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347034": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347056": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347048": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347038": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347030": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347017": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346985": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346960": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346933": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346907": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346956": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346911": "2026-12-08",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346919": "2026-12-08",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64151": "2026-12-08",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150": "2026-12-08",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64149": "2026-12-08",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64148": "2026-12-08",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64147": "2026-12-08",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64146": "2026-12-08",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64145": "2026-12-08",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0": "2026-12-08",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-number-9333-of-2026-dated-december-08-2026-issued-to-madhukar-dubey-its-proprietorship-firm-viz-alliance-traders-n-v-sales-corporation-a-one-furniture-mag-_106143.html": "2026-12-08",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-trafiksol-its-technologies-limited_106138.html": "2026-12-08",
+    "https://www.cbse.gov.in/cbsenew/documents/Open_House_Affiliation_Meeting_08122026.pdf": "2026-12-08",
+    "https://nta.ac.in/Download/Notice/Notice_20261208150038.pdf": "2026-12-08",
+    "https://nta.ac.in/Download/Notice/Notice_20261208114953.pdf": "2026-12-08"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-07T21:05:03.572Z",
+    "last": "2026-12-08T13:29:20.081Z",
     "pending": []
   },
   "sources": [
@@ -4980,6 +5011,6 @@
   ],
   "daily": {
     "date": "2026-12-08",
-    "count": 45
+    "count": 111
   }
 }
