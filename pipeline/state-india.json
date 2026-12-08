@@ -864,7 +864,18 @@
     "https://www.bbc.com/news/articles/cqvg20m43ld3o": "2026-12-08",
     "https://www.nakkheeran.in/24-by-7-news/i-will-not-participate-in-public-events-after-january-8-letter-from-justice-gr-swaminathan-12874049": "2026-12-08",
     "https://www.hindustantimes.com/entertainment/bollywood/how-salman-khan-body-doubles-fill-in-for-him-when-he-is-not-on-set-maatrubhumi-director-apoorva-lakhia-explains-the-process-ht-exclusive-101796642684812.html": "2026-12-08",
-    "https://www.hindustantimes.com/entertainment/bollywood/esha-deol-says-sister-ahana-shies-away-from-the-limelight-works-as-a-counselor-for-mental-health-and-addiction-101796645838377.html": "2026-12-08"
+    "https://www.hindustantimes.com/entertainment/bollywood/esha-deol-says-sister-ahana-shies-away-from-the-limelight-works-as-a-counselor-for-mental-health-and-addiction-101796645838377.html": "2026-12-08",
+    "https://www.cricbuzz.com/cricket-news/141185/no-concern-over-perth-reception-say-hazlewood-and-green-cricbuzzcom": "2026-12-08",
+    "https://ntvtelugu.com/international-news/pakistan-police-officers-refuse-balochistan-posting-12-officials-defy-transfer-orders-1042670.html": "2026-12-08",
+    "https://kannada.asianetnews.com/karnataka-districts/hd-kumaraswamy-belagavi-rally-north-karnataka-tour-new-guarantees/articleshow-fv55raz": "2026-12-08",
+    "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/07/dallas-cowboys-vs-seattle-seahawks-where-to-watch-the-monday-night-football-and-what-time-is-dallas-game-today.html": "2026-12-08",
+    "https://www.espn.in/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return": "2026-12-08",
+    "https://www.indiatv.in/sports/cricket/ben-mayes-19-years-old-player-scored-175-powers-england-lions-to-thrilling-series-win-vs-south-africa-2026-12-07-1258550": "2026-12-08",
+    "https://www.dinamani.com/tamilnadu/2026/Dec/07/the-government-will-bear-electricity-tariff-hike-minister-nirmalkumar": "2026-12-08",
+    "https://www.dinamani.com/sports/cricket/2026/Dec/07/my-dream-is-to-win-the-world-cup-for-india-shahbaz-ahmed-2": "2026-12-08",
+    "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-8-december-11796691702965.html": "2026-12-08",
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-8-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796690047013.html": "2026-12-08",
+    "https://www.livemint.com/market/sebi-weighs-shifting-aif-oversight-from-funds-to-fund-managers-11796634770479.html": "2026-12-08"
   },
   "telegramOffset": 0,
   "sources": [
@@ -886,10 +897,17 @@
   ],
   "deploy": {
     "last": "2026-12-08T01:03:04.370Z",
-    "pending": []
+    "pending": [
+      "pakistan-12-police-officers-skip-balochistan-posting",
+      "stephen-curry-return-set-to-play-for-warriors-vs-pelicans",
+      "ben-mayes-hits-175-as-england-lions-win-series-vs-south",
+      "tamil-nadu-power-tariff-up-3-48-but-consumers-won-t-pay-more",
+      "shahbaz-ahmed-back-in-india-team-after-3-years-says-2027",
+      "sebi-aif-rules-oversight-may-shift-from-funds-to-fund"
+    ]
   },
   "daily": {
     "date": "2026-12-08",
-    "count": 21
+    "count": 27
   }
 }
