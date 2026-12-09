@@ -1102,7 +1102,9 @@
     "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/notice_no_394.pdf": "2026-12-09",
     "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/395.pdf": "2026-12-09",
     "https://www.hindustantimes.com/education/board-exams/hp-board-exam-datesheet-2027-hpbose-10th-12th-timetable-released-check-exam-schedule-here-101796812393752.html": "2026-12-09",
-    "https://www.adda247.com/teaching-jobs-exam/ctet-admit-card-2026-out/": "2026-12-09"
+    "https://www.adda247.com/teaching-jobs-exam/ctet-admit-card-2026-out/": "2026-12-09",
+    "https://telecom.economictimes.indiatimes.com/news/industry/hfcl-board-approves-demerger-to-sharpen-business-focus-drive-efficiency/136594030": "2026-12-09",
+    "https://www.edexlive.com/exams/ctet-admit-card-december-2026-login-forgot-application-number-password-recovery": "2026-12-09"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1124,12 +1126,12 @@
     "ht-education"
   ],
   "deploy": {
-    "last": "2026-12-09T13:01:29.574Z",
+    "last": "2026-12-09T17:32:10.350Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-09",
-    "count": 86,
-    "reports": 66
+    "count": 88,
+    "reports": 68
   }
 }
