@@ -9,9 +9,9 @@ steps: ["Open the official site upsc.gov.in.", "In \"What's New\" or the Examina
 faq: [{"q": "How many stages does the Civil Services exam have?", "a": "Three: the Preliminary exam, the Main exam and the Personality Test (interview)."}, {"q": "Who can take the Civil Services exam?", "a": "Graduates of a recognised university. Age limits and the number of attempts are given in the notification."}, {"q": "Where is the UPSC result published?", "a": "On upsc.gov.in as a PDF list. PIB also issues a release for the final result."}]
 order: 23
 updated: "2026-12-09"
-now: "The UPSC released the IES/ISS Examination 2026 result on 8 December 2026 — 48 candidates have been recommended against 50 notified posts. Candidates with provisional results must submit their documents within three months. Applications under Advertisement No. 14/2026 can be submitted online until 18 December 2026."
-nowFacts: ["IES/ISS 2026 result out on 8 December 2026","16 posts in IES and 34 in ISS — 50 posts notified in total","15 candidates recommended in IES and 33 in ISS","Provisional candidates must submit documents within three months","Last date to apply: 18 December 2026 — https://upsconline.nic.in"]
-nowStory: "upsc-ies-iss-2026-result-out-48-candidates-recommended-50"
+now: "ESIC has invited applications for 871 Insurance Medical Officer posts — eligibility is selection in UPSC CMSE-2025 and age up to 35 years. Apply at esic.gov.in by 1 February 2027. The UPSC IES/ISS Examination 2026 result was released on 8 December 2026; provisional candidates must submit documents within three months."
+nowFacts: ["ESIC IMO: 871 posts, last date to apply 1 February 2027","ESIC eligibility: name on UPSC CMSE-2025 Pratibha Setu list, maximum age 35 years","ESIC apply at: esic.gov.in","IES/ISS 2026 result out on 8 December 2026","Provisional candidates must submit documents within three months"]
+nowStory: "esic-insurance-medical-officer-recruitment-871-posts-apply"
 ---
 
 The **Union Public Service Commission (UPSC)** holds the Civil Services Examination every year to recruit for the IAS, IPS, IFS and other central services. It has three stages: prelims, mains and interview.
