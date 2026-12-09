@@ -5063,14 +5063,15 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347678": "2026-12-09",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347650": "2026-12-09",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347679": "2026-12-09",
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347652": "2026-12-09"
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347652": "2026-12-09",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347718": "2026-12-09",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347705": "2026-12-09",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347684": "2026-12-09"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-09T13:07:07.151Z",
-    "pending": [
-      "nhrc-seeks-report-on-42-alleged-student-deaths-in-karnataka"
-    ]
+    "last": "2026-12-09T15:03:32.034Z",
+    "pending": []
   },
   "sources": [
     "pib-hi",
@@ -5089,7 +5090,7 @@
   ],
   "daily": {
     "date": "2026-12-09",
-    "count": 85,
+    "count": 86,
     "reports": 66
   }
 }
