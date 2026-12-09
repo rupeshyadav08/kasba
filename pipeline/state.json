@@ -5057,12 +5057,20 @@
     "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207176%20of%202026%20filed%20by%20Amit%20Jain%20-420_p.pdf": "2026-12-09",
     "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106160.html": "2026-12-09",
     "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-summary-settlement-applications-in-the-matter-of-karnataka-information-technology-venture-capital-fund_106158.html": "2026-12-09",
-    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Telecommunication_tentative_answer%20key_09122026.pdf": "2026-12-09"
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Telecommunication_tentative_answer%20key_09122026.pdf": "2026-12-09",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162": "2026-12-09",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347664": "2026-12-09",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347678": "2026-12-09",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347650": "2026-12-09",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347679": "2026-12-09",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347652": "2026-12-09"
   },
   "telegramOffset": 406796360,
   "deploy": {
     "last": "2026-12-09T13:07:07.151Z",
-    "pending": []
+    "pending": [
+      "nhrc-seeks-report-on-42-alleged-student-deaths-in-karnataka"
+    ]
   },
   "sources": [
     "pib-hi",
@@ -5081,7 +5089,7 @@
   ],
   "daily": {
     "date": "2026-12-09",
-    "count": 84,
+    "count": 85,
     "reports": 66
   }
 }
