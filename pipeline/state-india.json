@@ -1023,7 +1023,15 @@
     "https://www.livemint.com/market/bitcoin-pares-losses-on-anthropic-move-as-35-000-puts-draw-bids-11796758938413.html": "2026-12-08",
     "https://www.livemint.com/money/personal-finance/ancestral-property-can-a-hindu-man-sell-inherited-land-without-family-consent-supreme-court-clarifies-11796749871650.html": "2026-12-08",
     "https://www.livemint.com/money/personal-finance/gold-vs-silver-investment-is-silver-a-better-buy-now-as-the-gold-silver-ratio-climbs-to-87-what-should-investors-do-11796748896658.html": "2026-12-08",
-    "https://www.livemint.com/money/personal-finance/8th-pay-commission-will-higher-salaries-increase-nps-contributions-cghs-deductions-for-central-government-employe-11796743121905.html": "2026-12-08"
+    "https://www.livemint.com/money/personal-finance/8th-pay-commission-will-higher-salaries-increase-nps-contributions-cghs-deductions-for-central-government-employe-11796743121905.html": "2026-12-08",
+    "https://www.bbc.com/news/articles/c6jd7pxmzzxno": "2026-12-09",
+    "https://www.indiatv.in/sports/cricket/big-bash-league-2026-is-about-to-begin-first-match-melbourne-renegades-vs-perth-scorchers-in-chennai-india-2026-12-08-1258631": "2026-12-09",
+    "https://www.espn.com/mens-college-basketball/game/_/gameId/401921090": "2026-12-09",
+    "https://www.cnn.com/2026/12/08/europe/ukraine-kyiv-trump-threat-congress-intl": "2026-12-09",
+    "https://www.tufutbolero.com/it/notizie/tresoldi-in-contatto-con-klopp-e-ancora-indeciso-sull-italia-a07c4f": "2026-12-09",
+    "https://www.tufutbolero.com/novedades/cesc-fabregas-sin-milla-ni-kean-ante-el-betis-en-la-cartuja-d51380": "2026-12-09",
+    "https://www.bbc.com/sport/football/live/cv1j6e9gk3y5t": "2026-12-09",
+    "https://www.livemint.com/market/insider-trader-pleads-guilty-after-20-million-haul-on-ge-deal-11796771627443.html": "2026-12-09"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1046,11 +1054,14 @@
   ],
   "deploy": {
     "last": "2026-12-08T22:25:46.896Z",
-    "pending": []
+    "pending": [
+      "big-bash-league-first-match-to-be-held-in-india-preparations",
+      "west-ham-vs-middlesbrough-boro-win-2-0-as-lankshear-scores"
+    ]
   },
   "daily": {
     "date": "2026-12-09",
-    "count": 19,
-    "reports": 16
+    "count": 21,
+    "reports": 18
   }
 }
