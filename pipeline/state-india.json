@@ -1095,7 +1095,8 @@
     "https://www.livelaw.in/top-stories/supreme-court-ias-officer-rinku-dhugga-reinstatement-dog-walking-thyagaraj-stadium-chargesheet-revived-compulsory-retirement-561628": "2026-12-09",
     "https://www.hindustantimes.com/education/competitive-exams/ctet-admit-card-2026-live-updates-cbse-ctet-hall-ticket-direct-link-how-to-download-exam-dates-city-slip-on-ctet-nic-in-101796788868320.html": "2026-12-09",
     "https://www.telegraphindia.com/edugraph/news/border-security-force-publishes-bsf-constable-tradesman-answer-key-check-details/cid/2193283": "2026-12-09",
-    "https://www.hindustantimes.com/education/competitive-exams/clat-answer-key-2026-for-ug-pg-courses-released-at-consortiumofnlus-ac-in-direct-link-to-download-here-101796792669272.html": "2026-12-09"
+    "https://www.hindustantimes.com/education/competitive-exams/clat-answer-key-2026-for-ug-pg-courses-released-at-consortiumofnlus-ac-in-direct-link-to-download-here-101796792669272.html": "2026-12-09",
+    "https://www.hindustantimes.com/education/board-exams/wb-class-10th-exam-2027-datesheet-wbbse-madhyamik-revised-timetable-released-check-exam-schedule-here-101796798641348.html": "2026-12-09"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1118,11 +1119,13 @@
   ],
   "deploy": {
     "last": "2026-12-09T06:02:05.870Z",
-    "pending": []
+    "pending": [
+      "wbbse-madhyamik-2027-revised-datesheet-out-exams-from-2-to"
+    ]
   },
   "daily": {
     "date": "2026-12-09",
-    "count": 66,
-    "reports": 63
+    "count": 67,
+    "reports": 64
   }
 }
