@@ -9,9 +9,9 @@ steps: ["For results, open results.cbse.nic.in.", "Choose the link for your clas
 faq: [{"q": "Where do I check the CBSE result?", "a": "On results.cbse.nic.in and cbse.gov.in. The marksheet is also on DigiLocker."}, {"q": "What if I am not satisfied with my marks?", "a": "After the result, CBSE lets students apply for verification of marks, a copy of the answer book and re-evaluation. Dates and fees are in the board's notice."}, {"q": "Where do I get the date sheet?", "a": "On cbse.gov.in, as a PDF. Schools also give it to students."}]
 order: 61
 updated: "2026-12-09"
-now: "The CTET September 2026 admit card will be released on ctet.nic.in two days before the exam; the exam is on 12 and 13 December 2026. Paper II runs from 9.30 am to 12 noon and Paper I from 2.30 pm to 5 pm, with gates closing at 9.30 am and 2.30 pm. Registration for CBSE's OHAM meeting is open till 15 December 2026 at https://oham.cbseit.in/, and the first meeting is on 22 December 2026 at 11:00 a.m. in Dwarka, New Delhi. The Class X and XII board exams for 2027 are scheduled for February/March 2027."
-nowFacts: ["CTET exam: 12 and 13 December 2026","CTET admit card: on ctet.nic.in, two days before the exam","CTET Paper II: 9.30 am to 12 noon; Paper I: 2.30 pm to 5 pm; gates close at 9.30 am and 2.30 pm","OHAM registration: till 15.12.2026 on https://oham.cbseit.in/; first meeting 22.12.2026, 11:00 a.m., Dwarka, New Delhi","Class X and XII board exams 2027: February/March 2027"]
-nowStory: "ctet-admit-card-2026-hall-tickets-soon-at-ctet-nic-in-exam"
+now: "The CTET December 2026 admit card was released on 9 December 2026 on ctet.nic.in for both Paper 1 and Paper 2. The exam is on 12 and 13 December 2026; Paper II runs from 9.30 am to 12 noon and Paper I from 2.30 pm to 5 pm, with gates closing at 9.30 am and 2.30 pm. Exam-day guidelines are out — check reporting time, dress code and prohibited items."
+nowFacts: ["CTET admit card out: 9.12.2026, on ctet.nic.in (Paper 1 and 2)","CTET exam: 12 and 13 December 2026","CTET Paper II: 9.30 am to 12 noon; Paper I: 2.30 pm to 5 pm; gates close at 9.30 am and 2.30 pm","Exam-day guidelines: reporting time, dress code, prohibited items","Class X and XII board exams 2027: February/March 2027"]
+nowStory: "ctet-admit-card-2026-out-download-hall-ticket-at-ctet-nic-in"
 ---
 
 The **Central Board of Secondary Education (CBSE)** holds the Class 10 and Class 12 board exams. Notices on date sheets, admit cards and results appear on the board's website.
