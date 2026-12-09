@@ -5066,11 +5066,22 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347652": "2026-12-09",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347718": "2026-12-09",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347705": "2026-12-09",
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347684": "2026-12-09"
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347684": "2026-12-09",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347790": "2026-12-09",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347744": "2026-12-09",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347784": "2026-12-09",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347766": "2026-12-09",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347749": "2026-12-09",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347745": "2026-12-09",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347739": "2026-12-09",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347743": "2026-12-09",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347762": "2026-12-09",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347748": "2026-12-09",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347760": "2026-12-09"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-09T15:03:32.034Z",
+    "last": "2026-12-09T22:47:41.690Z",
     "pending": []
   },
   "sources": [
@@ -5089,8 +5100,8 @@
     "cag"
   ],
   "daily": {
-    "date": "2026-12-09",
-    "count": 86,
-    "reports": 66
+    "date": "2026-12-10",
+    "count": 2,
+    "reports": 0
   }
 }
