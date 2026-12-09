@@ -1063,7 +1063,18 @@
     "https://www.livemint.com/market/stock-market-news/dr-reddys-infosys-uno-minda-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11796778761244.html": "2026-12-09",
     "https://www.livemint.com/market/stock-market-news/a-december-dip-buying-rally-the-odds-look-good-11796780231981.html": "2026-12-09",
     "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-9-december-from-marketsmith-india-11796736467729.html": "2026-12-09",
-    "https://www.livemint.com/money/personal-finance/bank-holiday-today-9-december-wed-sbi-hdfc-icici-bank-branches-closed-in-this-state-know-why-and-when-they-reopen-11796776980920.html": "2026-12-09"
+    "https://www.livemint.com/money/personal-finance/bank-holiday-today-9-december-wed-sbi-hdfc-icici-bank-branches-closed-in-this-state-know-why-and-when-they-reopen-11796776980920.html": "2026-12-09",
+    "https://deadline.com/2026/12/saudi-box-office-1b-riyals-2026-milestone-1237244097/": "2026-12-09",
+    "https://www.eenadu.net/telugu-news/sports/india-women-vs-south-africa-women-test-match-starts-today/0499/126223805": "2026-12-09",
+    "https://www.aajtak.in/entertainment/bollywood-news/story/dharmendra-91st-birth-anniversary-sunny-bobby-esha-deol-emotional-post-tmovj-dskc-2717110-2026-12-08": "2026-12-09",
+    "https://www.asianetnews.com/kerala-news/devaswom-minister-calls-for-changes-to-the-sabarimala-virtual-queue-booking-system-articleshow-0hagxkd": "2026-12-09",
+    "https://www.bbc.com/gujarati/articles/c6j9m4r8y0zro": "2026-12-09",
+    "https://www.amny.com/news/mamdani-tax-hikes-nyc-millionaires-corporations/": "2026-12-09",
+    "https://www.thehindu.com/sport/cricket/gambhir-if-he-stays-should-favour-pragmatism-over-drama/article71791629.ece": "2026-12-09",
+    "https://www.kannadaprabha.com/cricket/2026/Dec/08/watch-sanjiv-goenka-takes-cheeky-dig-at-vaibhav-sooryavanshi-youngsters-reply-goes-viral": "2026-12-09",
+    "https://www.thehindu.com/news/national/congress-seeks-judicial-probe-into-odisha-hooch-deaths-demands-fair-compensation-for-victims/article71791714.ece": "2026-12-09",
+    "https://www.hindustantimes.com/sports/football/bayern-munichs-13-year-unbeaten-home-run-shattered-barcelona-deepen-manchester-citys-champions-league-misery-101796780610923.html": "2026-12-09",
+    "https://www.livemint.com/money/personal-finance/8th-pay-commission-why-pensioners-want-the-2025-validation-act-repealed-and-what-the-centre-has-clarified-so-far-11796781747855.html": "2026-12-09"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1086,11 +1097,21 @@
   ],
   "deploy": {
     "last": "2026-12-09T02:05:44.783Z",
-    "pending": []
+    "pending": [
+      "saudi-arabia-box-office-crosses-1-billion-riyals-for-the",
+      "india-women-vs-south-africa-test-starts-today-smriti",
+      "sunny-deol-shares-video-on-dharmendra-s-91st-birth",
+      "sabarimala-virtual-queue-booking-devaswom-minister-seeks",
+      "tiger-escapes-vandalur-zoo-still-missing-after-four-days",
+      "sanjiv-goenka-reminds-vaibhav-sooryavanshi-of-maiden-over",
+      "odisha-bandh-congress-seeks-judicial-probe-into-balasore",
+      "bayern-munich-s-13-year-unbeaten-home-run-shattered-by",
+      "8th-pay-commission-pensioners-seek-repeal-of-2025-pension"
+    ]
   },
   "daily": {
     "date": "2026-12-09",
-    "count": 44,
-    "reports": 41
+    "count": 53,
+    "reports": 50
   }
 }
