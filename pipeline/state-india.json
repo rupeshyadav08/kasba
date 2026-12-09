@@ -1100,7 +1100,8 @@
     "https://www.hindustantimes.com/education/employment-news/esic-mo-recruitment-2026-through-upsc-cmse-apply-for-871-insurance-medical-officer-posts-at-esic-gov-in-details-here-101796804444925.html": "2026-12-09",
     "https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2009-12-2026.pdf": "2026-12-09",
     "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/notice_no_394.pdf": "2026-12-09",
-    "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/395.pdf": "2026-12-09"
+    "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/395.pdf": "2026-12-09",
+    "https://www.hindustantimes.com/education/board-exams/hp-board-exam-datesheet-2027-hpbose-10th-12th-timetable-released-check-exam-schedule-here-101796812393752.html": "2026-12-09"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1123,11 +1124,13 @@
   ],
   "deploy": {
     "last": "2026-12-09T09:31:43.166Z",
-    "pending": []
+    "pending": [
+      "hpbose-10th-12th-datesheet-2027-out-class-10-from-march-2-20"
+    ]
   },
   "daily": {
     "date": "2026-12-09",
-    "count": 73,
-    "reports": 65
+    "count": 74,
+    "reports": 66
   }
 }
