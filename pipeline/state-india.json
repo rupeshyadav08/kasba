@@ -1090,7 +1090,9 @@
     "https://www.hindustantimes.com/business/is-bitcoin-dead-for-real-this-time-101796783999238.html": "2026-12-09",
     "https://www.hindustantimes.com/business/cloudflare-acts-on-post-quantum-conversation-and-gemini-4-neon-s-trajectory-101796739565675.html": "2026-12-09",
     "https://www.livemint.com/market/stock-market-news/indian-shares-set-for-positive-start-ahead-of-fed-rate-decision-11796783328743.html": "2026-12-09",
-    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-aster-dm-adani-power-britannia-godrej-properties-hudco-sky-gold-and-7-others-in-focus-11796782212991.html": "2026-12-09"
+    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-aster-dm-adani-power-britannia-godrej-properties-hudco-sky-gold-and-7-others-in-focus-11796782212991.html": "2026-12-09",
+    "https://www.livehindustan.com/business/choice-international-limited-announced-11-ratio-of-bonus-share-may-focus-tomorrow-201796540617887.html": "2026-12-09",
+    "https://www.livelaw.in/top-stories/supreme-court-ias-officer-rinku-dhugga-reinstatement-dog-walking-thyagaraj-stadium-chargesheet-revived-compulsory-retirement-561628": "2026-12-09"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1130,12 +1132,14 @@
       "ration-rice-smuggling-demand-for-action-in-sirsi",
       "srinagar-weather-heavy-snow-in-gulmarg-temperature-minus-9-c",
       "indian-shares-seen-opening-higher-ahead-of-fed-rate-decision",
-      "stocks-to-watch-today-aster-dm-adani-power-britannia-among"
+      "stocks-to-watch-today-aster-dm-adani-power-britannia-among",
+      "bonus-share-choice-international-approves-1-1-bonus-issue",
+      "rinku-dhugga-reinstatement-supreme-court-orders-ias-officer"
     ]
   },
   "daily": {
     "date": "2026-12-09",
-    "count": 61,
-    "reports": 58
+    "count": 63,
+    "reports": 60
   }
 }
