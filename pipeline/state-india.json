@@ -1130,7 +1130,22 @@
     "https://www.hindustantimes.com/sports/football/bengaluru-fc-stun-mohun-bagan-in-kolkata-to-go-top-of-isl-table-101796834680061.html": "2026-12-10",
     "https://www.hindustantimes.com/sports/football/isl-chikis-hat-trick-powers-fc-goa-past-odisha-fc-in-eight-goal-thriller-101796831073578.html": "2026-12-10",
     "https://www.hindustantimes.com/sports/football/kalyan-chaubey-files-for-president-as-aiff-polls-go-from-consensus-to-contest-101796830427499.html": "2026-12-10",
-    "https://www.hindustantimes.com/sports/football/christian-eriksen-announces-retirement-at-34-five-years-after-cardiac-arrest-101796820692479.html": "2026-12-10"
+    "https://www.hindustantimes.com/sports/football/christian-eriksen-announces-retirement-at-34-five-years-after-cardiac-arrest-101796820692479.html": "2026-12-10",
+    "https://www.aajtak.in/religion/rashiphal/story/libra-daily-horoscope-today-10-december-2026-aaj-ka-tula-rashifal-in-hindi-thursday-dskc-2718225-2026-12-10": "2026-12-10",
+    "https://www.downtoearth.org.in/climate-change/daily-weather-tracker-fresh-snowfall-forecast-in-himalayas-from-december-10-depression-forms-over-bay-of-bengal": "2026-12-10",
+    "https://tv9telugu.com/lifestyle/how-to-grow-garlic-at-home-in-pots-easy-gardening-tips-and-harvest-in-4-5-months-1975616.html": "2026-12-10",
+    "https://www.prajavani.net/news/karnataka-news/government-schools-privatization-clarification-dk-shivakumar-4452357": "2026-12-10",
+    "https://www.eenadu.net/telugu-news/business/motorola-signature-27-launched/0110/126224317": "2026-12-10",
+    "https://vijaykarnataka.com/news/india/india-rejects-bangladesh-drone-intrusion-claim-sites-migratory-birds-movement/articleshow/136563490.cms": "2026-12-10",
+    "https://www.hindustantimes.com/business/us-stocks-steady-after-fed-rate-hike-treasury-yields-fall-nvidia-climbs-23-101796856648389.html": "2026-12-10",
+    "https://www.hindustantimes.com/business/us-dollar-jumps-against-euro-yen-and-franc-after-feds-rate-decision-101796847134269.html": "2026-12-10",
+    "https://www.hindustantimes.com/business/us-stocks-fall-as-fed-raises-interest-rates-and-signals-further-hikes-101796845689556.html": "2026-12-10",
+    "https://www.livemint.com/market/japan-defense-stocks-set-for-2027-comeback-on-takaichi-spending-11796861861142.html": "2026-12-10",
+    "https://www.livemint.com/market/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes-11796860560199.html": "2026-12-10",
+    "https://www.livemint.com/market/chinas-biggest-credit-selloff-in-years-sparks-contagion-fears-11796858529408.html": "2026-12-10",
+    "https://www.livemint.com/money/personal-finance/nfo-alert-abakkus-mutual-fund-launches-open-ended-dynamic-asset-allocation-fund-check-closing-date-min-investment-11796840587689.html": "2026-12-10",
+    "https://www.livemint.com/money/raipur-consumer-commission-orders-post-office-to-pay-woman-6-04-lakh-over-unauthorised-account-withdrawals-heres-why-11796838738682.html": "2026-12-10",
+    "https://www.livemint.com/money/personal-finance/where-to-invest-10-lakh-in-2027-equity-gold-or-silver-heres-how-experts-split-your-portfolio-11796834188304.html": "2026-12-10"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1153,11 +1168,22 @@
   ],
   "deploy": {
     "last": "2026-12-10T00:06:57.668Z",
-    "pending": []
+    "pending": [
+      "weather-today-snowfall-in-himalayas-from-10-december-fog-and",
+      "dk-shivakumar-answers-bengaluru-property-purchase",
+      "motorola-signature-27-launched-7-000mah-battery-200mp-camera",
+      "india-rejects-bangladesh-drone-claim-says-radar-blips-may-be",
+      "us-dollar-jumps-against-euro-yen-and-franc-after-fed-s-rate",
+      "us-stocks-fall-as-fed-raises-interest-rates-and-signals-two",
+      "gold-near-3-830-an-ounce-as-traders-weigh-fed-rate-signals",
+      "china-credit-selloff-huafa-payment-delays-spark-investor",
+      "abakkus-dynamic-asset-allocation-fund-nfo-open-till-22",
+      "raipur-consumer-commission-orders-post-office-to-pay-woman-6"
+    ]
   },
   "daily": {
     "date": "2026-12-10",
-    "count": 22,
-    "reports": 20
+    "count": 32,
+    "reports": 30
   }
 }
