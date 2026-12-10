@@ -1,0 +1,28 @@
+---
+// Shown for any address that has no page, including stories removed in the weekly
+// clean-up of stories nobody found (pipeline/prune.mjs). noindex, so search engines drop
+// the old address, and a list of the latest stories so a reader still finds something.
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import StoryCard from '../components/StoryCard.astro';
+const latest = (await getCollection('stories', ({ data }) => data.lang === 'en'))
+  .sort((a, b) => b.data.published.valueOf() - a.data.published.valueOf())
+  .slice(0, 8);
+---
+<Base lang="en" title="Page not found | Kasba" description="This page is no longer on Kasba." noindex>
+  <main class="wrap nf">
+    <h1 class="serif">This page is no longer here</h1>
+    <p>The story may have been removed or moved. Here is the latest news instead.</p>
+    <p lang="hi" class="muted">यह पेज अब उपलब्ध नहीं है। <a href="/hi">हिंदी होम पर जाएँ ›</a></p>
+    <div class="grid">
+      {latest.map((s) => <StoryCard story={s} size="compact" />)}
+    </div>
+    <p><a href="/">Go to home ›</a></p>
+  </main>
+</Base>
+<style>
+  .nf { padding-top: 3rem; }
+  h1 { font-size: 2rem; margin: 0 0 1rem; }
+  .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); margin: 2rem 0; }
+  a { color: var(--accent); font-weight: 600; }
+</style>
