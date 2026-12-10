@@ -222,39 +222,6 @@
     "india": true
   },
   {
-    "id": "ht-entertainment",
-    "name": "Hindustan Times",
-    "type": "rss",
-    "kind": "report",
-    "lang": "en",
-    "url": "https://www.hindustantimes.com/feeds/rss/entertainment/rssfeed.xml",
-    "auto": true,
-    "max": 4,
-    "india": true
-  },
-  {
-    "id": "pinkvilla",
-    "name": "Pinkvilla",
-    "type": "rss",
-    "kind": "report",
-    "lang": "en",
-    "url": "https://www.pinkvilla.com/rss.xml",
-    "auto": true,
-    "max": 4,
-    "india": true
-  },
-  {
-    "id": "ht-football",
-    "name": "Hindustan Times",
-    "type": "rss",
-    "kind": "report",
-    "lang": "en",
-    "url": "https://www.hindustantimes.com/feeds/rss/sports/football/rssfeed.xml",
-    "auto": true,
-    "max": 4,
-    "india": true
-  },
-  {
     "id": "ht-business",
     "name": "Hindustan Times",
     "type": "rss",
