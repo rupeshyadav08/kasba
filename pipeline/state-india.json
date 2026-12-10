@@ -1191,7 +1191,12 @@
     "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-power-grid-coal-india-sail-mphasis-zydus-lifesciences-hfcl-and-5-others-in-focus-11796868192179.html": "2026-12-10",
     "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-10-december-11796867512340.html": "2026-12-10",
     "https://www.livemint.com/money/bank-holiday-today-sbi-hdfc-branch-closed-shillong-thursdsy-10-december-lampoong-festival-rbi-calendar-11796867284089.html": "2026-12-10",
-    "https://www.livemint.com/money/personal-finance/gold-took-28-years-to-recover-its-1980-peak-in-dollars-but-10-years-in-rupees-what-past-cycles-tell-indian-investors-11796863057923.html": "2026-12-10"
+    "https://www.livemint.com/money/personal-finance/gold-took-28-years-to-recover-its-1980-peak-in-dollars-but-10-years-in-rupees-what-past-cycles-tell-indian-investors-11796863057923.html": "2026-12-10",
+    "https://www.cricketworld.com/bangladesh-women-tour-of-new-zealand-2026-teams-player-squads-fixtures-schedule-and-all-you-need-to-know/114706.htm": "2026-12-10",
+    "https://www.thehindu.com/news/national/kerala/veteran-actor-bs-saroja-passes-away-at-101/article71796738.ece": "2026-12-10",
+    "https://samakal.com/food/article/387220/%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A6%BE-%E0%A6%97%E0%A7%81%E0%A7%9C-%E0%A6%96%E0%A6%BE%E0%A6%81%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A6%BF%E0%A6%A8%E0%A6%BE-%E0%A6%AC%E0%A7%81%E0%A6%9D%E0%A6%AC%E0%A7%87%E0%A6%A8-%E0%A6%95%E0%A7%80%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87": "2026-12-10",
+    "https://www.cricketworld.com/match-predictions-icc-cricket-world-cup-qualifier-playoff-2026-11th-match-nepal-vs-uae-and-12th-match-kuwait-vs-namibia-10th-december-2026/114708.htm": "2026-12-10",
+    "https://www.thehindu.com/sci-tech/technology/gadgets/krafton-brings-bgmi-air-for-memory-constraint-smartphone-users-in-india/article71787340.ece": "2026-12-10"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1252,12 +1257,14 @@
       "stock-market-indian-shares-may-open-marginally-lower-after",
       "stocks-to-watch-today-power-grid-coal-india-sail-among-11-in",
       "bank-holiday-10-december-banks-closed-in-gangtok-for-losoong",
-      "gold-28-years-to-regain-1980-peak-in-dollars-10-years-in"
+      "gold-28-years-to-regain-1980-peak-in-dollars-10-years-in",
+      "veteran-actor-b-s-saroja-dies-at-101",
+      "bgmi-air-krafton-s-lighter-version-for-low-memory-phones"
     ]
   },
   "daily": {
     "date": "2026-12-10",
-    "count": 60,
-    "reports": 58
+    "count": 62,
+    "reports": 60
   }
 }
