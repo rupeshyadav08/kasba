@@ -1196,7 +1196,8 @@
     "https://www.thehindu.com/news/national/kerala/veteran-actor-bs-saroja-passes-away-at-101/article71796738.ece": "2026-12-10",
     "https://samakal.com/food/article/387220/%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A6%BE-%E0%A6%97%E0%A7%81%E0%A7%9C-%E0%A6%96%E0%A6%BE%E0%A6%81%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A6%BF%E0%A6%A8%E0%A6%BE-%E0%A6%AC%E0%A7%81%E0%A6%9D%E0%A6%AC%E0%A7%87%E0%A6%A8-%E0%A6%95%E0%A7%80%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87": "2026-12-10",
     "https://www.cricketworld.com/match-predictions-icc-cricket-world-cup-qualifier-playoff-2026-11th-match-nepal-vs-uae-and-12th-match-kuwait-vs-namibia-10th-december-2026/114708.htm": "2026-12-10",
-    "https://www.thehindu.com/sci-tech/technology/gadgets/krafton-brings-bgmi-air-for-memory-constraint-smartphone-users-in-india/article71787340.ece": "2026-12-10"
+    "https://www.thehindu.com/sci-tech/technology/gadgets/krafton-brings-bgmi-air-for-memory-constraint-smartphone-users-in-india/article71787340.ece": "2026-12-10",
+    "https://www.hindustantimes.com/education/nta-cancels-security-tender-after-government-deploys-cisf-forces-at-new-delhi-office-101796872275360.html": "2026-12-10"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1219,11 +1220,13 @@
   ],
   "deploy": {
     "last": "2026-12-10T03:31:33.778Z",
-    "pending": []
+    "pending": [
+      "nta-cancels-7-5-crore-security-tender-after-cisf-deployment"
+    ]
   },
   "daily": {
     "date": "2026-12-10",
-    "count": 62,
-    "reports": 60
+    "count": 63,
+    "reports": 61
   }
 }
