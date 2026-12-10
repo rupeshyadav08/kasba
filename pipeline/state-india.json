@@ -1177,7 +1177,21 @@
     "https://www.vijayavani.net/astrology/daily-predictions/daily-horoscope-for-those-of-this-zodiac-sign-a-unified-decision-regarding-an-important-family-matter-today": "2026-12-10",
     "https://www.eenadu.net/breaking-news/426014216": "2026-12-10",
     "https://www.hindustantimes.com/entertainment/bollywood/allahabad-high-court-pushes-for-speedy-probe-into-bollywood-actors-promoting-pan-masala-shah-rukh-khan-ajay-devgn-tiger-shroff-101796866439727.html": "2026-12-10",
-    "https://www.hindustantimes.com/entertainment/bollywood/sara-ali-khan-recalls-becoming-3-year-old-ibrahim-ali-khan-second-mom-after-parents-saif-ali-khan-amrita-singh-divorced-101796828621917.html": "2026-12-10"
+    "https://www.hindustantimes.com/entertainment/bollywood/sara-ali-khan-recalls-becoming-3-year-old-ibrahim-ali-khan-second-mom-after-parents-saif-ali-khan-amrita-singh-divorced-101796828621917.html": "2026-12-10",
+    "https://www.mathrubhumi.com/money/stock-market/nifty-500-hits-2-year-high-foreign-investment-lap622p2": "2026-12-10",
+    "https://www.bhaskar.com/local/bihar/bettiah/news/the-weather-in-north-bihar-will-remain-dry-for-the-next-five-days-with-the-night-temperature-expected-to-reach-10-degrees-celsius-and-the-cold-also-increasing-dbp-139928936.html": "2026-12-10",
+    "https://robinhood.com/us/en/prediction-markets/cricket/events/indonesia-vs-cambodia-dec-09-2026/": "2026-12-10",
+    "https://www.manoramaonline.com/news/latest-news/2026/12/10/vandalur-zoo-tiger-escape-sparks-panic-and-viral-ai-trends-in-chennai.html": "2026-12-10",
+    "https://www.yahoo.com/news/weather-news/articles/morning-rain-clears-mild-afternoon-120010003.html": "2026-12-10",
+    "https://www.anandabazar.com/india/supreme-court-said-that-child-born-out-of-rape-is-also-a-victim-entitled-to-compensation-dgtl/cid/1731813": "2026-12-10",
+    "https://www.ndtv.com/india-news/man-eater-tiger-eludes-capture-for-5th-day-stressed-elephants-delay-op-12441216": "2026-12-10",
+    "https://www.narendramodi.in/hi/cabinet-approves-sagarmala-2-0-with-a-total-outlay-of-rs-8872-crore-for-the-period-of-10-years-fy-2026-27-to-fy-2035-36-611000": "2026-12-10",
+    "https://www.hindustantimes.com/sports/football/champions-league-real-madrid-beat-arsenal-in-six-goal-thriller-liverpool-shocked-by-porto-101796867066436.html": "2026-12-10",
+    "https://www.livemint.com/market/stock-market-news/indian-shares-may-open-marginally-lower-after-fed-rate-hike-11796869460532.html": "2026-12-10",
+    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-power-grid-coal-india-sail-mphasis-zydus-lifesciences-hfcl-and-5-others-in-focus-11796868192179.html": "2026-12-10",
+    "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-10-december-11796867512340.html": "2026-12-10",
+    "https://www.livemint.com/money/bank-holiday-today-sbi-hdfc-branch-closed-shillong-thursdsy-10-december-lampoong-festival-rbi-calendar-11796867284089.html": "2026-12-10",
+    "https://www.livemint.com/money/personal-finance/gold-took-28-years-to-recover-its-1980-peak-in-dollars-but-10-years-in-rupees-what-past-cycles-tell-indian-investors-11796863057923.html": "2026-12-10"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1229,12 +1243,21 @@
       "us-fed-raises-rates-to-4-00-4-25-asian-markets-rally-sensex",
       "nikkei-225-falls-1-10-to-59-354-99-mizuho-weakest-bank-stock",
       "pm-modi-begins-four-nation-trip-today-8-days-long-reports",
-      "pan-masala-ads-allahabad-high-court-gives-ccpa-3-months-to"
+      "pan-masala-ads-allahabad-high-court-gives-ccpa-3-months-to",
+      "nifty-500-at-2-year-high-as-foreign-investment-returns-says",
+      "north-bihar-to-stay-dry-for-five-days-night-temperature-may",
+      "supreme-court-child-born-of-rape-also-entitled-to",
+      "cabinet-approves-sagarmala-2-0-with-8-872-crore-outlay",
+      "champions-league-real-madrid-beat-arsenal-4-2-liverpool",
+      "stock-market-indian-shares-may-open-marginally-lower-after",
+      "stocks-to-watch-today-power-grid-coal-india-sail-among-11-in",
+      "bank-holiday-10-december-banks-closed-in-gangtok-for-losoong",
+      "gold-28-years-to-regain-1980-peak-in-dollars-10-years-in"
     ]
   },
   "daily": {
     "date": "2026-12-10",
-    "count": 51,
-    "reports": 49
+    "count": 60,
+    "reports": 58
   }
 }
