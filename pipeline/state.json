@@ -5128,11 +5128,33 @@
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15925-of-2026-dated-december-07-2026-against-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-_106181.html": "2026-12-10",
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-accounts-15926-of-2026-dated-december-07-2026-against-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-_106179.html": "2026-12-10",
     "https://www.cbse.gov.in/cbsenew/documents/Provisions_students_participating_10122026.pdf": "2026-12-10",
-    "https://nta.ac.in/Download/Notice/Notice_20261210140310.pdf": "2026-12-10"
+    "https://nta.ac.in/Download/Notice/Notice_20261210140310.pdf": "2026-12-10",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348015": "2026-12-10",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348037": "2026-12-10",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348041": "2026-12-10",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348030": "2026-12-10",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348032": "2026-12-10",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348040": "2026-12-10",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348036": "2026-12-10",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348021": "2026-12-10",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348031": "2026-12-10",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347998": "2026-12-10",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348004": "2026-12-10",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348079": "2026-12-10",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347945": "2026-12-10",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347972": "2026-12-10",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347946": "2026-12-10",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348033": "2026-12-10",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347942": "2026-12-10",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347943": "2026-12-10",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347977": "2026-12-10",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-under-certificate-no-9318-of-2026-_106207.html": "2026-12-10",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-9318-of-2026-dated-november-05-2026-issued-to-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-_106205.html": "2026-12-10",
+    "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/list%20of%20properties%20of%20Pancard_p.pdf": "2026-12-10"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-10T13:37:38.544Z",
+    "last": "2026-12-10T17:01:12.625Z",
     "pending": []
   },
   "sources": [
@@ -5152,7 +5174,7 @@
   ],
   "daily": {
     "date": "2026-12-10",
-    "count": 78,
+    "count": 80,
     "reports": 64
   }
 }
