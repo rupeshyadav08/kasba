@@ -1228,10 +1228,8 @@
     "ht-education"
   ],
   "deploy": {
-    "last": "2026-12-10T06:31:41.391Z",
-    "pending": [
-      "up-police-recruitment-2026-apply-for-1688-si-and-other-posts"
-    ]
+    "last": "2026-12-10T10:01:29.506Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-10",
