@@ -5162,7 +5162,8 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348117": "2026-12-11",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348126": "2026-12-11",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64177": "2026-12-11",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64175": "2026-12-11"
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64175": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348179": "2026-12-11"
   },
   "telegramOffset": 406796360,
   "deploy": {
@@ -5186,7 +5187,7 @@
   ],
   "daily": {
     "date": "2026-12-11",
-    "count": 65,
-    "reports": 63
+    "count": 66,
+    "reports": 64
   }
 }
