@@ -1240,7 +1240,16 @@
     "https://www.hindutamil.in/news/education/trb-annual-examination-schedule-to-be-released-in-a-week-says-school-education-secretary": "2026-12-11",
     "https://www.ap7am.com/en/141111/mist-shallow-fog-to-prevail-in-delhi-light-rain-likely-on-dec-11-aqi-remains-poor": "2026-12-11",
     "https://www.techrepublic.com/article/news-motorola-signature-27-vs-vivo-x500-pro-apac-india/": "2026-12-11",
-    "https://www.livemint.com/market/deutsche-asset-management-fund-hunts-overlooked-ai-trade-names-11796948835431.html": "2026-12-11"
+    "https://www.livemint.com/market/deutsche-asset-management-fund-hunts-overlooked-ai-trade-names-11796948835431.html": "2026-12-11",
+    "https://www.jagran.com/uttarakhand/dehradun-city-uttarakhand-today-weather-snowfall-in-the-mountains-rain-in-the-plains-40463595.html": "2026-12-11",
+    "https://aktiencheck.de/artikel/tokyo-electron-aktie-groesste-indexlast-nikkei-225-verlierer-10-dezember": "2026-12-11",
+    "https://timesofindia.indiatimes.com/city/chandigarh/showers-give-chandigarh-the-chills-mercury-plunges-7-7c/articleshow/136635713.cms": "2026-12-11",
+    "https://www.cricbuzz.com/cricket-news/141219/the-bbl-comes-to-chennai-where-australian-cricket-has-found-itself-before": "2026-12-11",
+    "https://www.aajtak.in/entertainment/bollywood-news/story/archana-puran-singh-son-aaryamann-sethi-wedding-to-tie-knot-with-gf-yogita-bihani-at-home-know-details-tmova-dskc-2719057-2026-12-10": "2026-12-11",
+    "https://theprint.in/india/fresh-snow-in-himachals-higher-reaches-rain-ends-prolonged-dry-spell/3122815/": "2026-12-11",
+    "https://www.onmanorama.com/news/kerala/2026/12/09/dhanalekshmi-dl-81-lottery-results-kerala-1-crore-first-prize-list-winners-live.html": "2026-12-11",
+    "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-11-december-from-marketsmith-india-11796905370440.html": "2026-12-11",
+    "https://www.livemint.com/money/reading-regrets-and-contrarian-bets-market-voices-take-on-the-rapidfire-11796914763700.html": "2026-12-11"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1265,12 +1274,15 @@
     "last": "2026-12-11T00:04:57.085Z",
     "pending": [
       "epfo-plans-upi-based-pf-withdrawal-with-25-000-limit",
-      "trb-annual-exam-schedule-for-2027-to-be-released-within-a"
+      "trb-annual-exam-schedule-for-2027-to-be-released-within-a",
+      "badrinath-dham-covered-in-4-5-inches-of-snow-aajtak-reports",
+      "chandigarh-weather-rain-lifts-night-temperature-by-up-to-5-9",
+      "shimla-weather-fresh-snow-in-himachal-s-higher-reaches-more"
     ]
   },
   "daily": {
     "date": "2026-12-11",
-    "count": 16,
-    "reports": 16
+    "count": 19,
+    "reports": 19
   }
 }

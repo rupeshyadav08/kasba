@@ -8,10 +8,10 @@ official: [{"label": "India Meteorological Department (IMD)", "url": "https://ma
 steps: ["See your district's warning on mausam.imd.gov.in or the Mausam app.", "Yellow: be aware, orange: be prepared, red: take action (most severe).", "In dense fog, check your train or flight status before leaving; for trains call 139 or use NTES.", "Drive slowly with fog lights on; elderly people and children should stay warm in a cold wave."]
 faq: [{"q": "What do IMD's alert colours mean?", "a": "Yellow: watch the weather, orange: be prepared, red: take protective action at once."}, {"q": "Where can I see my district's alert?", "a": "District-wise warnings are on mausam.imd.gov.in and in the Mausam mobile app."}, {"q": "How do I check a train's status in fog?", "a": "Call 139 or check the latest timing on the railways' NTES app or website."}]
 order: 46
-updated: "2026-12-10"
-now: "Rain, thunderstorms and snowfall are expected in Jammu and Kashmir, Himachal Pradesh and Uttarakhand from today, 10 December; snowfall is likely above 2,800 metres in Uttarakhand. Dense fog will affect Delhi, Punjab, Haryana, Rajasthan and Uttar Pradesh in the morning and at night. Minimum temperatures in northwest India may rise 2-4°C until 11 December, then fall 3-5°C."
-nowFacts: ["10 December: rain, thunderstorms and snowfall in Jammu and Kashmir, Himachal and Uttarakhand (IMD)","Snowfall likely above 2,800 metres in Uttarakhand","Dense fog in the morning and night in Delhi, Punjab, Haryana, Rajasthan and UP","Minimum temperatures may rise 2-4°C until 11 December, then fall 3-5°C (IMD)","Winds of 40-50 km/h, gusting to 60 km/h, over sea areas; advisory for fishers"]
-nowStory: "weather-today-snowfall-in-himalayas-from-10-december-fog-and"
+updated: "2026-12-11"
+now: "Rain ended a long dry spell in Chandigarh Tricity, with night temperatures rising by up to 5.9°C while daytime temperatures fell 7.7°C. IMD has issued a yellow alert for dense fog in Chandigarh from Friday to Monday. Dense fog will affect Delhi, Punjab, Haryana, Rajasthan and Uttar Pradesh in the morning and at night."
+nowFacts: ["Chandigarh received 7.1 mm rain in 24 hours; Panchkula 8 mm (The Tribune)","Chandigarh's minimum rose 5°C to 13.2°C; Panchkula rose 5.9°C to 13°C (The Tribune)","Chandigarh's maximum fell 7.7°C to 17°C (The Tribune)","Mohali recorded the warmest night at 13.3°C (The Tribune)","IMD: yellow alert for dense fog in Chandigarh from Friday to Monday"]
+nowStory: "chandigarh-weather-rain-lifts-night-temperature-by-up-to-5-9"
 ---
 
 From December to January, **dense fog** and **cold waves** are common in north India. The IMD issues district-wise **yellow, orange and red** warnings.
