@@ -1338,7 +1338,9 @@
     "https://www.hindustantimes.com/education/success-stories/from-iit-bombay-to-upsc-air-1-meet-ias-officer-shubham-kumar-who-gets-new-role-in-bihar-101796979811500.html": "2026-12-11",
     "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/revised_801_23_0.pdf": "2026-12-11",
     "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/05_24.pdf": "2026-12-11",
-    "https://www.thehindu.com/news/cities/Delhi/delhi-police-register-37-ndps-cases-arrest-44-in-10-day-anti-drug-crackdown/article71804297.ece": "2026-12-11"
+    "https://www.thehindu.com/news/cities/Delhi/delhi-police-register-37-ndps-cases-arrest-44-in-10-day-anti-drug-crackdown/article71804297.ece": "2026-12-11",
+    "https://bestcolleges.indiatoday.in/latest-news/ugc-net-admit-card-2026-expected-soon-exam-dates-and-shift-timings-here-12947": "2026-12-11",
+    "https://theprint.in/india/syndicate-using-drug-addicted-juveniles-for-snatching-busted-in-delhi-7-arrested-under-mcoca/3123982/": "2026-12-11"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1362,12 +1364,13 @@
   "deploy": {
     "last": "2026-12-11T13:32:00.568Z",
     "pending": [
-      "delhi-police-37-ndps-cases-44-arrests-in-10-day-drug"
+      "delhi-police-37-ndps-cases-44-arrests-in-10-day-drug",
+      "delhi-police-bust-syndicate-7-arrested-mcoca-invoked"
     ]
   },
   "daily": {
     "date": "2026-12-11",
-    "count": 80,
-    "reports": 68
+    "count": 81,
+    "reports": 69
   }
 }
