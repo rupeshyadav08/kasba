@@ -5163,7 +5163,25 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348126": "2026-12-11",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64177": "2026-12-11",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64175": "2026-12-11",
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348179": "2026-12-11"
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348179": "2026-12-11",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64178": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348364": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348366": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348281": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348287": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348274": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348373": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348363": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348298": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348326": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348229": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348231": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348226": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348323": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348241": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348223": "2026-12-11",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64180": "2026-12-11",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64179": "2026-12-11"
   },
   "telegramOffset": 406796360,
   "deploy": {
@@ -5187,7 +5205,7 @@
   ],
   "daily": {
     "date": "2026-12-11",
-    "count": 66,
-    "reports": 64
+    "count": 71,
+    "reports": 66
   }
 }
