@@ -1297,7 +1297,18 @@
     "https://www.livemint.com/market/stock-market-news/hindware-home-innovation-demerger-amalgamation-record-date-today-are-you-eligible-trading-suspended-heres-why-11796956924751.html": "2026-12-11",
     "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-adani-green-aditya-birla-capital-au-small-finance-bank-meesho-and-10-others-in-focus-11796954939274.html": "2026-12-11",
     "https://www.livemint.com/market/mark-to-market/kshaped-recovery-continues-urban-rural-consumption-gap-may-widen-says-upasana-chachra-of-morgan-stanley-11796895214413.html": "2026-12-11",
-    "https://www.livemint.com/money/personal-finance/failed-to-deposit-monthly-pf-amount-epfo-launches-non-compliance-alert-response-portal-for-employers-to-explain-delays-11796954222884.html": "2026-12-11"
+    "https://www.livemint.com/money/personal-finance/failed-to-deposit-monthly-pf-amount-epfo-launches-non-compliance-alert-response-portal-for-employers-to-explain-delays-11796954222884.html": "2026-12-11",
+    "https://www.goal.com/en-in/news/italy-make-history-jacopo-landi-double-sinks-france-3-0-set-up-first-ever-under-17-world-cup-final-spain/bltc618455f0a0139b2": "2026-12-11",
+    "https://www.thehindu.com/news/cities/chennai/kumki-operation-to-capture-escaped-tiger-in-vandalur-put-on-hold-until-compound-wall-work-is-complete/article71800699.ece": "2026-12-11",
+    "https://www.ndtv.com/india-news/gauri-khans-mumbai-restaurant-torii-shut-in-food-safety-crackdown-12446294": "2026-12-11",
+    "https://rakhewaldaily.com/news/fdhigher-returns-on-fd-accounts-federal-bank-and-south-indian-bank-increase-interest-rates": "2026-12-11",
+    "https://www.vogue.in/content/horoscope-today-december-10-2026": "2026-12-11",
+    "https://www.tamilmurasu.com.sg/singapore/wife-lost-money-scam-husband-sought-larger-share-divorce": "2026-12-11",
+    "https://www.cricbuzz.com/live-cricket-scorecard/163003/sysw-vs-prsw-final-womens-big-bash-league-2026": "2026-12-11",
+    "https://kannada.asianetnews.com/sandalwood/pavithra-gowda-released-parappana-agrahara-jail-5-days-bail-brother-marriage-renukaswamy-case-sat/articleshow-ur866si": "2026-12-11",
+    "https://www.espn.in/nba/preview/_/gameId/401937113": "2026-12-11",
+    "https://www.livemint.com/market/stock-market-news/nvidia-stock-selloff-deepens-falls-5-as-nasdaq-drops-3-micron-amd-nebius-drop-up-to-10-why-are-ai-stocks-down-11796958086270.html": "2026-12-11",
+    "https://www.livemint.com/market/stock-market-news/sail-ofs-for-retail-investors-opens-today-should-you-subscribe-experts-answer-11796958546738.html": "2026-12-11"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1319,35 +1330,12 @@
     "ht-education"
   ],
   "deploy": {
-    "last": "2026-12-11T00:04:57.085Z",
-    "pending": [
-      "epfo-plans-upi-based-pf-withdrawal-with-25-000-limit",
-      "trb-annual-exam-schedule-for-2027-to-be-released-within-a",
-      "badrinath-dham-covered-in-4-5-inches-of-snow-aajtak-reports",
-      "chandigarh-weather-rain-lifts-night-temperature-by-up-to-5-9",
-      "shimla-weather-fresh-snow-in-himachal-s-higher-reaches-more",
-      "chandigarh-weather-rain-pulls-temperature-7-9-c-below-normal",
-      "india-vs-south-africa-women-s-test-harmanpreet-s-century",
-      "robert-kiyosaki-warns-of-a-financial-crisis-worse-than-1929",
-      "tata-elxsi-stock-down-23-this-year-what-the-next-five-years",
-      "stock-market-11-dec-sensex-nifty-may-open-lower-on-weak",
-      "bcci-asks-virat-kohli-not-to-react-publicly-to-gautam",
-      "kl-rahul-to-captain-delhi-capitals-as-axar-patel-steps-down",
-      "ios-27-3-launches-next-week-new-features-and-iphone-update",
-      "sukanya-samriddhi-account-cbdt-approves-data-sharing",
-      "tata-sons-tells-rbi-it-has-listing-roadmap-but-legal-battle",
-      "telangana-cm-revanth-reddy-supreme-court-reserves-order-in",
-      "mahindra-xev-9e-stilux-launched-sonu-nigam-first-customer",
-      "rohit-sharma-kohli-farewell-at-bengaluru-on-16-december-ksca",
-      "gold-loan-auction-falling-gold-prices-put-pledged-jewellery",
-      "hindware-home-innovation-record-date-today-trading-suspended",
-      "stock-market-today-15-stocks-in-focus-as-sensex-nifty-fall",
-      "morgan-stanley-gdp-growth-to-normalise-near-7-over-next-four"
-    ]
+    "last": "2026-12-11T03:32:53.206Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-11",
-    "count": 44,
-    "reports": 44
+    "count": 49,
+    "reports": 49
   }
 }
