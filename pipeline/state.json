@@ -5216,11 +5216,38 @@
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-r-ravichandran-defaulter-pan-ahjpr6079c-in-the-matter-of-teledata-technology-solutions-limited-under-recovery-certificate-no-6735-of-2023_106236.html": "2026-12-11",
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15925-of-2026-dated-december-09-2026-against-sarang-wadhawan-defaulter-pan-aaapw2530r-in-the-matter-of-dewan-housing-finance-corporation-lt-_106234.html": "2026-12-11",
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15925-of-2026-dated-december-09-2026-against-sarang-wadhawan-defaulter-pan-aaapw2530r-in-the-matter-of-dewan-housing-finance-corporation-lt-_106232.html": "2026-12-11",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-no-9334-of-2026-issued-against-bhupal-nanavath-byypn2941q-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst-_106230.html": "2026-12-11"
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-no-9334-of-2026-issued-against-bhupal-nanavath-byypn2941q-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst-_106230.html": "2026-12-11",
+    "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64178": "2026-12-11",
+    "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64176": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348652": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348630": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348586": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348608": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348609": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348578": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348589": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348521": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348565": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348541": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348527": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348558": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348525": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348583": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348537": "2026-12-11",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348557": "2026-12-11",
+    "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64179": "2026-12-11",
+    "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64177": "2026-12-11",
+    "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64175": "2026-12-11",
+    "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174": "2026-12-11",
+    "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173": "2026-12-11",
+    "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172": "2026-12-11",
+    "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171": "2026-12-11",
+    "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170": "2026-12-11",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html": "2026-12-11"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-11T13:36:27.562Z",
+    "last": "2026-12-11T18:23:51.914Z",
     "pending": []
   },
   "sources": [
@@ -5240,7 +5267,7 @@
   ],
   "daily": {
     "date": "2026-12-11",
-    "count": 79,
-    "reports": 67
+    "count": 85,
+    "reports": 69
   }
 }
