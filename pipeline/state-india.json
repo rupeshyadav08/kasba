@@ -1335,7 +1335,9 @@
     "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/result_15_21_0.pdf": "2026-12-11",
     "https://www.onmanorama.com/news/kerala/2026/12/11/suvarna-keralam--sk-81-lottery-results-kerala-1-crore-first-prize-list-winners-live.html": "2026-12-11",
     "https://www.goodreturns.in/personal-finance/assam-bodoland-sambad-lottery-result-today-11-december-2026-live-friday-jackpots-winners-list-for-1553129.html": "2026-12-11",
-    "https://www.hindustantimes.com/education/success-stories/from-iit-bombay-to-upsc-air-1-meet-ias-officer-shubham-kumar-who-gets-new-role-in-bihar-101796979811500.html": "2026-12-11"
+    "https://www.hindustantimes.com/education/success-stories/from-iit-bombay-to-upsc-air-1-meet-ias-officer-shubham-kumar-who-gets-new-role-in-bihar-101796979811500.html": "2026-12-11",
+    "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/revised_801_23_0.pdf": "2026-12-11",
+    "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/05_24.pdf": "2026-12-11"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1365,7 +1367,7 @@
   },
   "daily": {
     "date": "2026-12-11",
-    "count": 72,
+    "count": 73,
     "reports": 67
   }
 }
