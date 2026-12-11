@@ -1233,7 +1233,14 @@
     "https://www.livemint.com/market/time-person-of-the-year-fake-cover-sparks-mamdani-betting-mania-11796942882535.html": "2026-12-11",
     "https://www.livemint.com/money/personal-finance/nfo-alert-tata-mutual-fund-launches-2-new-sectoral-index-funds-check-minimum-investment-closing-date-fund-category-11796920585830.html": "2026-12-11",
     "https://www.livemint.com/money/personal-finance/buying-a-house-can-the-income-tax-department-tax-discounts-offered-by-builders-for-early-payments-what-itat-ruled-11796923892617.html": "2026-12-11",
-    "https://www.livemint.com/money/from-5-000-to-3-lakh-a-month-how-a-hyderabad-techie-built-a-dessert-business-while-pursuing-engineering-11796914685806.html": "2026-12-11"
+    "https://www.livemint.com/money/from-5-000-to-3-lakh-a-month-how-a-hyderabad-techie-built-a-dessert-business-while-pursuing-engineering-11796914685806.html": "2026-12-11",
+    "https://www.banglatribune.com/weather/986528/%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A5%E0%A6%BE%E0%A6%93-%E0%A6%95%E0%A7%8B%E0%A6%A5%E0%A6%BE%E0%A6%93-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%AC%E0%A7%83%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%B0-%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%AD%E0%A6%BE%E0%A6%B8%C2%A0": "2026-12-11",
+    "https://www.aajtak.in/business/utility/photo/epfo-upi-pf-withdrawal-25000-limit-bhim-app-upi-and-debit-card-facilities-check-details-dpmx-2717160-2026-12-09": "2026-12-11",
+    "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/": "2026-12-11",
+    "https://www.hindutamil.in/news/education/trb-annual-examination-schedule-to-be-released-in-a-week-says-school-education-secretary": "2026-12-11",
+    "https://www.ap7am.com/en/141111/mist-shallow-fog-to-prevail-in-delhi-light-rain-likely-on-dec-11-aqi-remains-poor": "2026-12-11",
+    "https://www.techrepublic.com/article/news-motorola-signature-27-vs-vivo-x500-pro-apac-india/": "2026-12-11",
+    "https://www.livemint.com/market/deutsche-asset-management-fund-hunts-overlooked-ai-trade-names-11796948835431.html": "2026-12-11"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1256,11 +1263,14 @@
   ],
   "deploy": {
     "last": "2026-12-11T00:04:57.085Z",
-    "pending": []
+    "pending": [
+      "epfo-plans-upi-based-pf-withdrawal-with-25-000-limit",
+      "trb-annual-exam-schedule-for-2027-to-be-released-within-a"
+    ]
   },
   "daily": {
     "date": "2026-12-11",
-    "count": 14,
-    "reports": 14
+    "count": 16,
+    "reports": 16
   }
 }
