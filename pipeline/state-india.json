@@ -1397,7 +1397,18 @@
     "https://www.livemint.com/market/stock-market-news/pros-and-cons-of-investing-in-afcons-infrastructure-11796986985739.html": "2026-12-12",
     "https://www.bhaskar.com/local/jharkhand/ranchi/news/jharkhand-weather-forecast-rain-fog-alert-december-cold-update-139951259.html": "2026-12-12",
     "https://www.thehindu.com/news/national/west-bengal/bjp-minister-swapan-dasgupta-condemns-cancellation-of-oxford-historians-lecture-in-kolkata/article71804105.ece": "2026-12-12",
-    "https://www.livemint.com/money/personal-finance/retire-at-50-55-or-60-epfo-explains-when-your-pf-account-becomes-inoperative-and-stops-earning-interest-on-savings-11797036509997.html": "2026-12-12"
+    "https://www.livemint.com/money/personal-finance/retire-at-50-55-or-60-epfo-explains-when-your-pf-account-becomes-inoperative-and-stops-earning-interest-on-savings-11797036509997.html": "2026-12-12",
+    "https://www.anandabazar.com/west-bengal/bardhaman/west-bengal-cm-suvendu-adhikari-intervenes-to-resolve-farmers-issues-regarding-cpc-for-paddy-procurement-in-bardhaman-dgtld/cid/1732181": "2026-12-12",
+    "https://capsulah.com/n/B5xyzkY": "2026-12-12",
+    "https://www.eenadu.net/telugu-news/women/general/6211/126223076": "2026-12-12",
+    "https://kannada.asianetnews.com/entertainment/gauri-khan-restaurant-license-suspended-shah-rukh-khan-high-court/articleshow-w5e210i": "2026-12-12",
+    "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/": "2026-12-12",
+    "https://www.accuweather.com/en/winter-weather/major-mid-december-storm-brewing-heavy-rain-flooding-in-east-rain-and-accumulating-snow-for-midwest/1971956": "2026-12-12",
+    "https://www.divyabhaskar.co.in/local/gujarat/vadodara/news/anand-vadodara-expressway-accident-traffic-jam-updates-139961627.html": "2026-12-12",
+    "https://www.prajavani.net/news/cartoons/chinakuruli-cartoon-december-4456890": "2026-12-12",
+    "https://www.anandabazar.com/west-bengal/kolkata/light-rain-forecast-in-kolkata-and-surroundings-over-the-next-few-days-and-temperature-may-drop-after-that-dgtl/cid/1732226": "2026-12-12",
+    "https://www.livemint.com/money/personal-finance/ancestral-gold-in-delhi-locker-why-itat-deleted-63-93-lakh-tax-addition-despite-missing-purchase-bills-or-invoices-too-11797040712593.html": "2026-12-12",
+    "https://www.livemint.com/money/jbank-holiday-today-sbi-hdfc-icici-branch-closed-second-saturday-12-dec-shillong-pa-togan-nengmingja-sagma-rbi-calender-11797039144405.html": "2026-12-12"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1439,12 +1450,18 @@
       "nps-ups-demands-jitendra-singh-assures-employees-federation",
       "jharkhand-weather-rain-in-three-districts-on-12-december",
       "faisal-devji-oxford-professor-withdraws-kolkata-lectures",
-      "epfo-pf-account-becomes-inoperative-at-58-if-you-retire"
+      "epfo-pf-account-becomes-inoperative-at-58-if-you-retire",
+      "paddy-sale-money-in-farmers-accounts-in-3-days-2-641-a",
+      "promissory-note-what-the-reports-say-on-getting-money-back",
+      "two-accidents-on-ahmedabad-vadodara-expressway-3-5-km",
+      "west-bengal-weather-rain-12-14-december-temperature-to-dip",
+      "delhi-itat-deletes-63-93-lakh-tax-addition-on-ancestral-gold",
+      "bank-holiday-on-12-december-second-saturday-local-holiday-in"
     ]
   },
   "daily": {
     "date": "2026-12-12",
-    "count": 30,
-    "reports": 29
+    "count": 36,
+    "reports": 35
   }
 }
