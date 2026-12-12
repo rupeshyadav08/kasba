@@ -1367,7 +1367,14 @@
     "https://www.indiatv.in/sports/cricket/harmanpreet-kaur-hits-her-maiden-test-century-becomes-only-the-2nd-indian-women-player-to-score-centuries-in-all-three-formats-2026-12-10-1259135": "2026-12-12",
     "https://www.eenadu.net/telugu-news/telangana/general/1899/126226102": "2026-12-12",
     "https://www.economist.com/asia/2026/12/06/indias-lawmakers-have-just-made-things-worse": "2026-12-12",
-    "https://www.sakshi.com/telugu-news/sports/shubman-gill-among-3-big-names-miss-indias-first-odi-assignment-2027-2984660": "2026-12-12"
+    "https://www.sakshi.com/telugu-news/sports/shubman-gill-among-3-big-names-miss-indias-first-odi-assignment-2027-2984660": "2026-12-12",
+    "https://www.sakshi.com/telugu-news/business/gold-silver-real-money-robert-kiyosaki-warns-global-fiat-money-collapse-2027": "2026-12-12",
+    "https://www.indiatv.in/sports/cricket/tv-aur-mobile-par-kaise-dekehn-india-vs-sri-lanka-pahla-odi-live-streaming-jio-star-sports-2026-12-11-1259225": "2026-12-12",
+    "https://www.thehindu.com/news/cities/chennai/vandalur-tiger-escape-live-updates-arignar-anna-zoological-park-vandalur-chennai-december-11-2026/article71802670.ece": "2026-12-12",
+    "https://www.vietnam.vn/en/thoi-tiet-12-12-mien-bac-am-dan-truoc-khi-don-dot-khong-khi-lanh-moi": "2026-12-12",
+    "https://weather.com/2026/12/10/news/weather/super-el-nino-record-noaa": "2026-12-12",
+    "https://www.livelaw.in/top-stories/supreme-court-transfers-twisha-sharma-death-case-trial-to-delhi-grants-bail-to-mother-in-law-giribala-singh-562121": "2026-12-12",
+    "https://www.dailythanthi.com/news/tamilnadu/bank-account-details-must-be-provided-notice-to-bond-holders": "2026-12-12"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1393,12 +1400,14 @@
     "pending": [
       "bengaluru-weather-nights-turn-colder-cyclone-kaani-to-spare",
       "smriti-mandhana-out-for-95-on-test-captaincy-debut-5-short",
-      "shubman-gill-rested-for-zimbabwe-odis-ishan-kishan-may"
+      "shubman-gill-rested-for-zimbabwe-odis-ishan-kishan-may",
+      "madras-high-court-tiger-that-escaped-chennai-zoo-still-not",
+      "twisha-sharma-death-case-sc-grants-bail-to-mother-in-law"
     ]
   },
   "daily": {
     "date": "2026-12-12",
-    "count": 13,
-    "reports": 13
+    "count": 16,
+    "reports": 15
   }
 }
