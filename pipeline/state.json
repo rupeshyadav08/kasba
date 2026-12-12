@@ -5253,11 +5253,27 @@
     "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0": "2026-12-12",
     "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0": "2026-12-12",
     "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0": "2026-12-12",
-    "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0": "2026-12-12"
+    "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348681": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348666": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348663": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348668": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348687": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348669": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348664": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348676": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348680": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348675": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348679": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348672": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348660": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348677": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348673": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348659": "2026-12-12"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-12T00:52:07.264Z",
+    "last": "2026-12-12T06:51:19.850Z",
     "pending": []
   },
   "sources": [
@@ -5277,7 +5293,7 @@
   ],
   "daily": {
     "date": "2026-12-12",
-    "count": 27,
-    "reports": 26
+    "count": 67,
+    "reports": 60
   }
 }
