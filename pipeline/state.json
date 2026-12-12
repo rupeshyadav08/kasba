@@ -5296,11 +5296,22 @@
     "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183": "2026-12-12",
     "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64182": "2026-12-12",
     "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64181": "2026-12-12",
-    "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64180": "2026-12-12"
+    "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64180": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348923": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348914": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348943": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348897": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348849": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348907": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348912": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348906": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348855": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348903": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348911": "2026-12-12"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-12T13:33:24.363Z",
+    "last": "2026-12-12T17:01:00.121Z",
     "pending": []
   },
   "sources": [
@@ -5320,7 +5331,7 @@
   ],
   "daily": {
     "date": "2026-12-12",
-    "count": 69,
-    "reports": 61
+    "count": 73,
+    "reports": 62
   }
 }
