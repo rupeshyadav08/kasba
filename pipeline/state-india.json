@@ -1428,7 +1428,18 @@
     "https://www.divyabhaskar.co.in/dharm-darshan/news/daily-horoscope-12-december-2026-rashifal-astrology-predictions-139947277.html": "2026-12-12",
     "https://www.gstv.in/news/india/pension-is-not-a-donation-it-is-an-employees-right-supreme-courts-historic-verdict": "2026-12-12",
     "https://www.livemint.com/money/personal-finance/rs-75-lakh-retirement-corpus-how-to-split-your-money-across-scss-mis-and-bank-fds-for-regular-income-experts-explain-11797043961881.html": "2026-12-12",
-    "https://www.livemint.com/money/personal-finance/8th-pay-commission-why-it-was-set-up-which-employees-it-covers-and-timeline-of-salary-revisions-since-1st-cpc-in-1947-11797041000390.html": "2026-12-12"
+    "https://www.livemint.com/money/personal-finance/8th-pay-commission-why-it-was-set-up-which-employees-it-covers-and-timeline-of-salary-revisions-since-1st-cpc-in-1947-11797041000390.html": "2026-12-12",
+    "https://www.thehindu.com/opinion/editorial/checks-on-squares-on-sindarovs-chess-victory/article71804659.ece": "2026-12-12",
+    "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/arivu/movie-review/136652654.cms": "2026-12-12",
+    "https://www.cricinfo.com/story/aus-vs-nz-1st-test-2026-27-the-odd-couple-connection-between-henry-nicholls-and-brendon-mccullum-1566572": "2026-12-12",
+    "https://www.ap7am.com/tn/889927/nitish-kumar-reddy-speaks-at-team-india-first-press-meet-after-gambhir-controversy": "2026-12-12",
+    "https://www.aajtak.in/trending/story/japan-zoo-baby-monkey-punch-death-viral-toy-friend-story-rttw-dskc-2719912-2026-12-12": "2026-12-12",
+    "https://navbharattimes.indiatimes.com/sports/cricket/live-score/nam-vs-can/12-12-2026/scoreboard/matchid-naca12122026276100.cms": "2026-12-12",
+    "https://www.aajtak.in/technology/tech-news/story/flipkart-grwm-grwm-sale-live-now-get-upto-90-percent-off-ttecr-dskc-2719928-2026-12-12": "2026-12-12",
+    "https://www.asianetnews.com/entertainment-biggboss/actor-mohanlals-promo-video-of-bigg-boss-malayalam-season-8-top5-contestant-shijin-komban-neha-nobi-azif-articleshow-pnzbfzs": "2026-12-12",
+    "https://bengali.abplive.com/sports/cricket/sarfaraz-khan-named-mumbai-captain-for-vijay-hazare-trophy-indian-cricket-news-bcci-1201871": "2026-12-12",
+    "https://www.aajtak.in/india/news/video/samrat-choudhary-says-cms-have-no-5-year-guarantee-and-must-work-6-times-faster-than-officers-ytvd-2718734-2026-12-10": "2026-12-12",
+    "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-sumeet-bagadia-recommends-asian-paints-eicher-motors-bajaj-finance-shares-target-stoploss-11797045329045.html": "2026-12-12"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1451,11 +1462,16 @@
   ],
   "deploy": {
     "last": "2026-12-12T03:32:59.185Z",
-    "pending": []
+    "pending": [
+      "nitish-kumar-reddy-team-india-s-press-meet-ahead-of-sri",
+      "japan-zoo-monkey-punch-dies-at-16-months",
+      "flipkart-grwm-sale-live-up-to-90-off-on-phones-tvs-geysers",
+      "vijay-hazare-trophy-sarfaraz-khan-in-line-to-captain-mumbai"
+    ]
   },
   "daily": {
     "date": "2026-12-12",
-    "count": 51,
-    "reports": 50
+    "count": 55,
+    "reports": 54
   }
 }
