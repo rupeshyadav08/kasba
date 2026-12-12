@@ -1474,23 +1474,12 @@
     "ht-education"
   ],
   "deploy": {
-    "last": "2026-12-12T03:32:59.185Z",
-    "pending": [
-      "nitish-kumar-reddy-team-india-s-press-meet-ahead-of-sri",
-      "japan-zoo-monkey-punch-dies-at-16-months",
-      "flipkart-grwm-sale-live-up-to-90-off-on-phones-tvs-geysers",
-      "vijay-hazare-trophy-sarfaraz-khan-in-line-to-captain-mumbai",
-      "gambhir-press-conference-row-bcci-said-to-have-warned-coach",
-      "deloitte-says-us-employee-payroll-data-affected-by",
-      "gopinath-munde-s-77th-birth-anniversary-to-be-marked-simply",
-      "anthropic-among-five-companies-joining-nasdaq-100",
-      "small-cap-funds-top-2026-returns-at-7-3-gold-and-silver-fall",
-      "gold-rebounds-24k-at-1-27-990-per-10-grams-in-india"
-    ]
+    "last": "2026-12-12T07:01:32.370Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-12",
-    "count": 61,
+    "count": 67,
     "reports": 60
   }
 }
