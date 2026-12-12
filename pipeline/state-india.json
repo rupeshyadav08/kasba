@@ -1359,7 +1359,15 @@
     "https://www.livemint.com/market/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss-11797016326431.html": "2026-12-12",
     "https://www.livemint.com/money/retired-air-force-sergeant-to-get-higher-pension-after-aft-resolves-48-year-old-rank-discrepancy-11797008783798.html": "2026-12-12",
     "https://www.livemint.com/money/personal-finance/planning-a-wedding-in-india-costs-now-equal-11-5-months-of-household-income-here-s-how-couples-can-budget-wisely-11797006867935.html": "2026-12-12",
-    "https://www.livemint.com/money/personal-finance/fd-auto-renewal-will-your-next-fixed-deposit-earn-more-or-remain-at-the-old-rate-after-rbi-repo-rate-hike-11797004496308.html": "2026-12-12"
+    "https://www.livemint.com/money/personal-finance/fd-auto-renewal-will-your-next-fixed-deposit-earn-more-or-remain-at-the-old-rate-after-rbi-repo-rate-hike-11797004496308.html": "2026-12-12",
+    "https://www.teamcherry.com.au/blog/sos-release": "2026-12-12",
+    "https://www.newindianexpress.com/states/karnataka/2026/Dec/11/karnataka-escapes-kaanis-impact": "2026-12-12",
+    "https://www.nzherald.co.nz/sport/cricket/white-ferns/white-ferns-v-bangladesh-new-zealand-claim-64-run-win-in-first-twenty20-of-home-series-clone/CWO44HDXE5A3NAGKYNFGSSXMRY/": "2026-12-12",
+    "https://www.dinamani.com/cinema/cinema-news/2026/Dec/11/venkat-prabhu-joins-hands-with-ar-rahman-new-film-announced": "2026-12-12",
+    "https://www.indiatv.in/sports/cricket/harmanpreet-kaur-hits-her-maiden-test-century-becomes-only-the-2nd-indian-women-player-to-score-centuries-in-all-three-formats-2026-12-10-1259135": "2026-12-12",
+    "https://www.eenadu.net/telugu-news/telangana/general/1899/126226102": "2026-12-12",
+    "https://www.economist.com/asia/2026/12/06/indias-lawmakers-have-just-made-things-worse": "2026-12-12",
+    "https://www.sakshi.com/telugu-news/sports/shubman-gill-among-3-big-names-miss-indias-first-odi-assignment-2027-2984660": "2026-12-12"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1382,11 +1390,15 @@
   ],
   "deploy": {
     "last": "2026-12-12T00:04:01.910Z",
-    "pending": []
+    "pending": [
+      "bengaluru-weather-nights-turn-colder-cyclone-kaani-to-spare",
+      "smriti-mandhana-out-for-95-on-test-captaincy-debut-5-short",
+      "shubman-gill-rested-for-zimbabwe-odis-ishan-kishan-may"
+    ]
   },
   "daily": {
     "date": "2026-12-12",
-    "count": 10,
-    "reports": 10
+    "count": 13,
+    "reports": 13
   }
 }
