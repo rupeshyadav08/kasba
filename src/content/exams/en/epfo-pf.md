@@ -8,10 +8,10 @@ official: [{"label": "Employees' Provident Fund Organisation (EPFO)", "url": "ht
 steps: ["Open the member portal on epfindia.gov.in, or choose EPFO in the UMANG app.", "Log in with your UAN and password.", "See your PF balance and monthly contributions in the passbook.", "To withdraw or transfer, file a claim under Online Services; your KYC (Aadhaar, PAN, bank account) must be complete."]
 faq: [{"q": "What is a UAN?", "a": "The Universal Account Number, a 12-digit number that stays the same when you change jobs. All your PF accounts are linked to it."}, {"q": "How do I check my PF balance?", "a": "Log in with your UAN on EPFO's member passbook portal or in the UMANG app."}, {"q": "What interest does PF earn?", "a": "The rate is declared separately for each financial year. See the stories on this page for the latest."}]
 order: 64
-updated: "2026-12-11"
-now: "EPFO is working on UPI-based PF withdrawals, with a planned limit of ₹25,000 per withdrawal, but no start date has been announced yet. Withdrawals above that will still need Form 31. The notice response portal has been live since 10 December 2026, letting employers reply online to notices about not filing ECR or not depositing PF contributions. VPF earns the current EPF rate of 8.25% for FY26."
-nowFacts: ["UPI-based PF withdrawal: planned ₹25,000 per withdrawal, ₹1,000 minimum under consideration; launch date not announced","Withdrawals above ₹25,000 will still require Form 31","EPFO notice response portal: launched 10 December 2026 — epfo.gov.in, Menu-Employer, Login","Employers can confirm payment with the TRRN or give a proposed payment date; reasons for non-payment can be stated (e.g. closure, insolvency)","VPF/EPF rate: 8.25% for FY26 — Mint"]
-nowStory: "epfo-plans-upi-based-pf-withdrawal-with-25-000-limit"
+updated: "2026-12-12"
+now: "EPFO has clarified how long a PF account keeps earning interest after retirement and when it becomes inoperative. If you retire before 55, the account earns interest until you turn 58; if you retire at 55 or later, it becomes inoperative three years after retirement. EPFO is also working on UPI-based PF withdrawals, with a planned limit of ₹25,000 per withdrawal, but no start date has been announced yet."
+nowFacts: ["Retirement before 55: PF account earns interest until age 58, then becomes inoperative","Retirement at 55 or later: account becomes inoperative three years after retirement","UPI-based PF withdrawal: planned ₹25,000 per withdrawal; launch date not announced","Withdrawals above ₹25,000 will still require Form 31","VPF/EPF rate: 8.25% for FY26"]
+nowStory: "epfo-pf-account-becomes-inoperative-at-58-if-you-retire"
 ---
 
 The **Employees' Provident Fund Organisation (EPFO)** manages provident fund (PF) and pension for salaried workers. Each month both employee and employer deposit a share of wages.

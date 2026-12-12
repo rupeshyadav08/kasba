@@ -1394,7 +1394,10 @@
     "https://www.eenadu.net/telugu-news/business/general/0199/126225971": "2026-12-12",
     "https://www.ndtv.com/india-news/oxford-historian-faisal-devji-cancels-kolkata-lectures-bengal-minister-swapan-dasgupta-shares-long-post-12451786": "2026-12-12",
     "https://www.jagran.com/news/national-jitendra-singh-assures-action-on-nps-employees-pension-demands-40465743.html": "2026-12-12",
-    "https://www.livemint.com/market/stock-market-news/pros-and-cons-of-investing-in-afcons-infrastructure-11796986985739.html": "2026-12-12"
+    "https://www.livemint.com/market/stock-market-news/pros-and-cons-of-investing-in-afcons-infrastructure-11796986985739.html": "2026-12-12",
+    "https://www.bhaskar.com/local/jharkhand/ranchi/news/jharkhand-weather-forecast-rain-fog-alert-december-cold-update-139951259.html": "2026-12-12",
+    "https://www.thehindu.com/news/national/west-bengal/bjp-minister-swapan-dasgupta-condemns-cancellation-of-oxford-historians-lecture-in-kolkata/article71804105.ece": "2026-12-12",
+    "https://www.livemint.com/money/personal-finance/retire-at-50-55-or-60-epfo-explains-when-your-pf-account-becomes-inoperative-and-stops-earning-interest-on-savings-11797036509997.html": "2026-12-12"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1433,12 +1436,15 @@
       "chhattisgarh-weather-raipur-night-temperature-4-4-c-above",
       "jharkhand-weather-clouds-till-14-december-colder-after-15",
       "faisal-devji-cancels-kolkata-lectures-bengal-minister-swapan",
-      "nps-ups-demands-jitendra-singh-assures-employees-federation"
+      "nps-ups-demands-jitendra-singh-assures-employees-federation",
+      "jharkhand-weather-rain-in-three-districts-on-12-december",
+      "faisal-devji-oxford-professor-withdraws-kolkata-lectures",
+      "epfo-pf-account-becomes-inoperative-at-58-if-you-retire"
     ]
   },
   "daily": {
     "date": "2026-12-12",
-    "count": 27,
-    "reports": 26
+    "count": 30,
+    "reports": 29
   }
 }
