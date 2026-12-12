@@ -1374,7 +1374,17 @@
     "https://www.vietnam.vn/en/thoi-tiet-12-12-mien-bac-am-dan-truoc-khi-don-dot-khong-khi-lanh-moi": "2026-12-12",
     "https://weather.com/2026/12/10/news/weather/super-el-nino-record-noaa": "2026-12-12",
     "https://www.livelaw.in/top-stories/supreme-court-transfers-twisha-sharma-death-case-trial-to-delhi-grants-bail-to-mother-in-law-giribala-singh-562121": "2026-12-12",
-    "https://www.dailythanthi.com/news/tamilnadu/bank-account-details-must-be-provided-notice-to-bond-holders": "2026-12-12"
+    "https://www.dailythanthi.com/news/tamilnadu/bank-account-details-must-be-provided-notice-to-bond-holders": "2026-12-12",
+    "https://www.downtoearth.org.in/climate-change/daily-weather-tracker-cyclone-kaani-crosses-maldives-rain-and-snow-forecast-across-northern-india": "2026-12-12",
+    "https://www.anandabazar.com/india/loksabha-seat-delimitation-necessary-approval-from-the-legislative-assemblies-of-14-out-of-the-28-states-has-been-obtained-prnt/cid/1732410": "2026-12-12",
+    "https://www.cricinfo.com/story/sa-vs-ind-harmanpreet-kaur-and-a-test-century-that-was-worth-the-wait-1566621": "2026-12-12",
+    "https://www.aajtak.in/business/utility/story/gold-silver-cheaper-in-delhi-bullion-market-check-new-rates-tutd-dskc-2719822-2026-12-11": "2026-12-12",
+    "https://www.aajtak.in/india/news/story/rain-delhi-ncr-changes-weather-alert-for-temperature-to-drop-in-two-days-ntc-dhrj-rpti-2719880-2026-12-11": "2026-12-12",
+    "https://timesofindia.indiatimes.com/weather/uk/liverpool-weather-update-cloudy-skies-with-cool-temperatures-today-december-11-2026/articleshow/136643645.cms": "2026-12-12",
+    "https://www.deccanherald.com/sports/cricket/siraj-must-be-patient-but-fast-bowlers-like-sports-cars-shouldnt-sit-in-garage-brett-lee-4249769": "2026-12-12",
+    "https://www.jagran.com/uttar-pradesh/amethi-amethi-rabi-crop-insurance-pmfby-1122-premium-74800-claim-40465252.html": "2026-12-12",
+    "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-igl-bank-of-maharashtra-tata-steel-shares-11797006717401.html": "2026-12-12",
+    "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-12-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797036409313.html": "2026-12-12"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1402,12 +1412,19 @@
       "smriti-mandhana-out-for-95-on-test-captaincy-debut-5-short",
       "shubman-gill-rested-for-zimbabwe-odis-ishan-kishan-may",
       "madras-high-court-tiger-that-escaped-chennai-zoo-still-not",
-      "twisha-sharma-death-case-sc-grants-bail-to-mother-in-law"
+      "twisha-sharma-death-case-sc-grants-bail-to-mother-in-law",
+      "weather-today-rain-and-snow-in-north-india-delhi",
+      "gold-falls-1-200-in-delhi-silver-down-2-000",
+      "delhi-ncr-weather-rain-on-friday-night-temperature-may-fall",
+      "brett-lee-advises-mohammed-siraj-to-be-patient-keep-working",
+      "crop-insurance-sowing-details-must-now-be-certified-by",
+      "3-stocks-under-200-anand-rathi-s-mehul-kothari-recommends",
+      "gold-silver-prices-on-12-december-24k-gold-at-1-27-530-per"
     ]
   },
   "daily": {
     "date": "2026-12-12",
-    "count": 16,
-    "reports": 15
+    "count": 23,
+    "reports": 22
   }
 }
