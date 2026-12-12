@@ -5243,11 +5243,21 @@
     "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172": "2026-12-11",
     "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171": "2026-12-11",
     "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170": "2026-12-11",
-    "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html": "2026-12-11"
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html": "2026-12-11",
+    "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0": "2026-12-12",
+    "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0": "2026-12-12",
+    "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0": "2026-12-12",
+    "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0": "2026-12-12",
+    "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0": "2026-12-12",
+    "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0": "2026-12-12",
+    "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0": "2026-12-12",
+    "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0": "2026-12-12",
+    "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0": "2026-12-12",
+    "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0": "2026-12-12"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-11T18:23:51.914Z",
+    "last": "2026-12-12T00:52:07.264Z",
     "pending": []
   },
   "sources": [
@@ -5266,8 +5276,8 @@
     "cag"
   ],
   "daily": {
-    "date": "2026-12-11",
-    "count": 85,
-    "reports": 69
+    "date": "2026-12-12",
+    "count": 14,
+    "reports": 13
   }
 }
