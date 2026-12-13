@@ -8,10 +8,10 @@ official: [{"label": "CTET (CBSE)", "url": "https://ctet.nic.in/"}]
 steps: ["Open the official website ctet.nic.in.", "On the home page, open the result, admit card or answer key link.", "Enter your roll number (or application number) and date of birth.", "Download and keep the score card or certificate; the certificate also comes to DigiLocker."]
 faq: [{"q": "How long is the CTET certificate valid?", "a": "The CTET certificate is now valid for life, so there is no need to take the exam again after passing."}, {"q": "What is the difference between Paper I and Paper II?", "a": "Paper I is for teaching classes 1 to 5, and Paper II for classes 6 to 8. Candidates can take both papers."}, {"q": "Where can I check the CTET result?", "a": "On CBSE's CTET website, ctet.nic.in, with your roll number. The certificate is also available in DigiLocker."}]
 order: 40
-updated: "2026-12-12"
-now: "The CTET 2026 exam began today, 12 December 2026, and runs through 13 December 2026. The Paper 2 Shift 1 analysis is out. Bengaluru has a 200-metre prohibited zone around 13 exam centres."
-nowFacts: ["Exam dates: 12 and 13 December 2026","Download admit card at ctet.nic.in for both Paper 1 and Paper 2","Paper II: 9:30 am to 12 noon, Paper I: 2:30 pm to 5 pm","200-metre prohibited zone around 13 centres in Bengaluru","Paper 2 Shift 1 analysis published"]
-nowStory: "ctet-2026-paper-2-shift-1-analysis-out-exam-begins-today"
+updated: "2026-12-13"
+now: "The 22nd CTET was held across the country on 12 and 13 December 2026. Nearly 37 lakh candidates registered and over 77.12% appeared for the exam. Over 100 suspected impersonation cases were caught through facial and biometric checks."
+nowFacts: ["Exam dates: 12 and 13 December 2026 (completed)","Nearly 37 lakh registrations, over 77.12% attendance","2941 exam centres in 148 cities across 36 states and UTs","Over 100 suspected impersonation cases caught through facial and biometric checks","138 misleading posts, videos and channels taken down by platforms"]
+nowStory: "ctet-2026-22nd-edition-held-on-dec-12-13-37-lakh"
 ---
 
 CTET (Central Teacher Eligibility Test) is held by the **Central Board of Secondary Education (CBSE)**. It is the eligibility test for teaching posts in Kendriya Vidyalayas, Navodaya Vidyalayas and many other schools.
