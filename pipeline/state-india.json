@@ -1498,7 +1498,20 @@
     "https://www.manoramaonline.com/news/latest-news/2026/12/12/iffk-padayatra-screening-disrupted-at-tagore-theatre.html": "2026-12-13",
     "https://www.aninews.in/news/sports/others/nitin-gadkari-icc-chairman-jay-shah-offer-prayers-at-tirumala-temple20261213092958/": "2026-12-13",
     "https://www.andhrajyothy.com/2026/national/chennai-vandalur-zoo-escaped-tiger-spotted-on-camera-search-operation-intensified-bsb-1584895.html": "2026-12-13",
-    "https://www.livemint.com/money/personal-finance/equity-long-short-sif-funds-in-india-how-kotak-nuvama-and-other-amcs-differ-11797082356387.html": "2026-12-13"
+    "https://www.livemint.com/money/personal-finance/equity-long-short-sif-funds-in-india-how-kotak-nuvama-and-other-amcs-differ-11797082356387.html": "2026-12-13",
+    "https://www.cricbuzz.com/cricket-videos/223402/iyer-dropped-who-bats-at-4-shubman-gill-answers": "2026-12-13",
+    "https://www.pm.gc.ca/en/news/news-releases/2026/12/04/prime-minister-carney-welcome-prime-minister-india-narendra-modi": "2026-12-13",
+    "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-pavan-rathnayake-interview-virat-kohli-3060118-2026-12-13": "2026-12-13",
+    "https://www.cricbuzz.com/cricket-videos/223537/cricbuzz-live-sri-lanka-opt-to-bowl-siraj-shreyas-miss-out": "2026-12-13",
+    "https://www.heise.de/en/news/iDroid-brings-iOS-27-to-Android-as-an-app-11557922.html": "2026-12-13",
+    "https://www.indiatv.in/sports/cricket/odi-world-cup-2027-before-namibia-cricket-team-created-history-made-highest-score-2026-12-10-1259066": "2026-12-13",
+    "https://www.sphericalinsights.com/news/is-artificial-intelligence-the-only-technology-that-will-matter-examining-the-future-of-global-innovation": "2026-12-13",
+    "https://www.anandabazar.com/sports/cricket/indian-batter-virat-kohli-aims-to-go-past-viv-richards-during-odi-series-against-sri-lanka-dgtl/cid/1732625": "2026-12-13",
+    "https://theprint.in/india/gurugram-civic-body-approves-52-projects-worth-rs-330-cr-to-improve-roads-water-supply/3124930/": "2026-12-13",
+    "https://www.livemint.com/market/europes-turbulent-week-in-power-markets-is-a-warning-for-winter-11797151564345.html": "2026-12-13",
+    "https://www.livemint.com/market/stock-market-news/rising-dollar-5-us-bond-yields-challenge-fpi-flows-can-indias-earnings-growth-keep-foreign-investors-interested-11797147058380.html": "2026-12-13",
+    "https://www.livemint.com/market/stock-market-news/rec-vs-pfc-vs-nmdc-which-psu-dividend-stock-has-delivered-the-biggest-yield-jump-11797150739113.html": "2026-12-13",
+    "https://www.livemint.com/money/insurance-news-can-an-insurer-reject-death-claim-over-alleged-medical-non-disclosure-what-a-consumer-case-shows-11797150871331.html": "2026-12-13"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1520,17 +1533,12 @@
     "ht-education"
   ],
   "deploy": {
-    "last": "2026-12-13T08:03:41.875Z",
-    "pending": [
-      "west-indies-seal-t20i-series-2-1-against-pakistan-matthews",
-      "gurnoor-brar-400-run-targets-can-be-defended-says-india",
-      "tiger-that-escaped-vandalur-zoo-captured-alive-after-nine",
-      "equity-long-short-funds-kotak-nuvama-among-amcs-launching"
-    ]
+    "last": "2026-12-13T09:03:52.470Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-13",
-    "count": 15,
-    "reports": 15
+    "count": 25,
+    "reports": 25
   }
 }
