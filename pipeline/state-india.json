@@ -1458,7 +1458,17 @@
     "https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2012-12-2026_1797063296.pdf": "2026-12-12",
     "https://www.onmanorama.com/news/kerala/2026/12/10/karunya-plus-kn-653-lottery-results-kerala-1-crore-first-prize-list-winners-live.html": "2026-12-12",
     "https://www.educationtimes.com/news/upessc-pgt-admit-card-2026-released-for-2607-posts-check-details-here/articleshow/136675029.cms": "2026-12-12",
-    "https://www.adda247.com/teaching-jobs-exam/ctet-exam-analysis-2026-for-shift-1-12-dec/": "2026-12-12"
+    "https://www.adda247.com/teaching-jobs-exam/ctet-exam-analysis-2026-for-shift-1-12-dec/": "2026-12-12",
+    "https://www.cricbuzz.com/cricket-news/141248/ind-vs-sl-1st-odi-dressed-for-another-series-india-prep-at-home-for-a-world-cup-somewhere-else-cricbuzzcom": "2026-12-13",
+    "https://www.eenadu.net/telugu-news/movies/a-song-from-the-film-spirit-will-be-released-soon-according-to-sources/0299/126225869": "2026-12-13",
+    "https://www.aajtak.in/sports/cricket/story/jahzara-claxton-and-tasmia-rubab-heated-argument-on-field-during-wi-w-vs-pak-w-2nd-t20i-pakistan-wins-by-3-runs-tspoa-dskc-2719721-2026-12-11": "2026-12-13",
+    "https://sports.yahoo.com/nba/articles/grizzlies-vs-bucks-live-score-190052166.html": "2026-12-13",
+    "https://www.cricbuzz.com/live-cricket-scores/179433/wiw-vs-pakw-3rd-t20i-pakistan-women-tour-of-west-indies-2026": "2026-12-13",
+    "https://www.espn.in/football/story/_/id/50761904/cristiano-ronaldo-goal-989-al-nassr-al-shabab": "2026-12-13",
+    "https://navbharatlive.com/bihar/khan-sir-accident-health-update-patna-hospital-video-bihar-pjs00": "2026-12-13",
+    "https://www.bbc.com/sport/football/live/cqdr1m78mk43t": "2026-12-13",
+    "https://www.thehindu.com/news/cities/mumbai/two-killed-two-injured-as-man-open-fire/article71807580.ece": "2026-12-13",
+    "https://www.daytondailynews.com/nation-world/aptopix-britain-fury-joshua-boxing/image_6655795e-c9c6-55ad-b808-072a38c8d9ee.html": "2026-12-13"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1480,12 +1490,12 @@
     "ht-education"
   ],
   "deploy": {
-    "last": "2026-12-12T15:31:46.376Z",
+    "last": "2026-12-13T00:02:30.565Z",
     "pending": []
   },
   "daily": {
-    "date": "2026-12-12",
-    "count": 73,
-    "reports": 62
+    "date": "2026-12-13",
+    "count": 2,
+    "reports": 2
   }
 }
