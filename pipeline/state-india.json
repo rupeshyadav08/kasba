@@ -1570,7 +1570,19 @@
     "https://tv9telugu.com/sports/cricket-news/virat-kohli-creates-history-in-vizag-becomes-first-batter-to-score-1000-international-runs-at-the-venue-1979445.html": "2026-12-13",
     "https://www.livemint.com/market/stock-market-news/stock-pick-of-the-week-missed-belrise-industries-45-rally-sbi-securities-sees-15-more-upside-should-you-buy-now-11797158766333.html": "2026-12-13",
     "https://www.livemint.com/money/personal-finance/gold-faces-its-worst-annual-performance-since-2013-as-bitcoin-crashes-45-what-does-this-mean-for-your-investments-11797162093982.html": "2026-12-13",
-    "https://www.livemint.com/money/personal-finance/dont-wait-for-31-march-2027-december-2026-checklist-for-belated-itr-advance-tax-loan-checks-and-fd-renewals-11797157995063.html": "2026-12-13"
+    "https://www.livemint.com/money/personal-finance/dont-wait-for-31-march-2027-december-2026-checklist-for-belated-itr-advance-tax-loan-checks-and-fd-renewals-11797157995063.html": "2026-12-13",
+    "https://www.si.com/es-us/la-posible-alineacion-titular-del-atletico-de-madrid-para-enfrentar-al-valencia-13-12-2026": "2026-12-13",
+    "https://finance.yahoo.com/markets/article/microsofts-new-workplace-reality-give-1000-or-take-a-buyout-124944770.html": "2026-12-13",
+    "https://timesofindia.indiatimes.com/business/india-business/8th-pay-commission-salary-and-pension-hikes-could-cost-centre-0-4-0-6-of-gdp-in-fy28-icra-estimates-impact-assuming-30-40-hike-in-salaries-and-pensions-with-18-months-of-arrears-adding-to-the-bill/articleshow/136629547.cms": "2026-12-13",
+    "https://newsonair.gov.in/hi/india-adb-three-loan-agreements/": "2026-12-13",
+    "https://www.bbc.com/sport/football/live/cqvg2p7d1v51t": "2026-12-13",
+    "https://www.jagranjosh.com/news/ailet-2027-exam-today-check-important-guidelines-reporting-time-and-exam-day-instructions-189468": "2026-12-13",
+    "https://www.cricinfo.com/story/ipl-2027-kl-rahul-to-replace-axar-patel-as-delhi-capitals-captain-1566278": "2026-12-13",
+    "https://ddnews.gov.in/ashwini-vaishnaw-sets-14-priorities-to-give-a-new-direction-to-the-railways-outstanding-railway-employees-honored/": "2026-12-13",
+    "https://www.cricbuzz.com/live-cricket-scores/177203/inda-vs-uae-11th-match-group-b-acc-mens-asia-cup-rising-stars-2026": "2026-12-13",
+    "https://www.livemint.com/market/stock-market-news/nifty-50-vs-nikkei-225-can-indian-stock-market-replicate-japans-12-year-winning-streak-and-deliver-sustained-gains-11797160482989.html": "2026-12-13",
+    "https://www.livemint.com/market/stock-market-news/tata-group-stock-no-return-in-3-years-still-lic-raises-stake-by-2-should-you-buy-shares-what-market-experts-say-11797162624139.html": "2026-12-13",
+    "https://www.livemint.com/money/personal-finance/planning-a-holiday-from-zero-forex-markup-to-flight-discounts-credit-card-travel-benefits-that-can-save-you-money-11797163825463.html": "2026-12-13"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1592,18 +1604,12 @@
     "ht-education"
   ],
   "deploy": {
-    "last": "2026-12-13T11:32:48.547Z",
-    "pending": [
-      "perth-test-ends-in-draw-australia-vs-new-zealand-series-0-0",
-      "chennai-water-every-other-day-coimbatore-weighs-similar-plan",
-      "sbi-securities-rates-belrise-industries-buy-sets-270-target",
-      "gold-falls-14-in-2026-bitcoin-45-what-investors-should-know",
-      "belated-itr-and-annual-gst-filing-last-date-31-december-2026"
-    ]
+    "last": "2026-12-13T12:33:14.697Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-13",
-    "count": 51,
-    "reports": 51
+    "count": 60,
+    "reports": 60
   }
 }
