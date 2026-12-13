@@ -19,6 +19,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: news-pipeline-india
@@ -69,9 +70,21 @@ jobs:
           fi
           for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
 
+      - name: Start the site deploy now
+        # GitHub's own schedule for deploy.yml fires only about twice a day, so new stories
+        # waited up to 12 hours. Start it here as soon as stories are put live.
+        if: ${{ always() && steps.pipeline.outputs.deploy == 'true' && inputs.dry_run != true }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -sS -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/deploy.yml/dispatches" \
+            -d '{"ref":"main"}' -w 'deploy dispatch: HTTP %{http_code}\n'
+
       - name: Tell search engines (IndexNow)
         if: ${{ steps.pipeline.outputs.ids != '' && inputs.dry_run != true }}
         continue-on-error: true
         env:
           IDS: ${{ steps.pipeline.outputs.ids }}
-        run: sleep 180 && node pipeline/indexnow.mjs $IDS
+        run: sleep 480 && node pipeline/indexnow.mjs $IDS

@@ -11,7 +11,7 @@
   "draftExpiryDays": 3,
   "maxNoticeAgeDays": 21,
   "deployEveryMinutes": 110,
-  "indiaDeployEveryMinutes": 180,
+  "indiaDeployEveryMinutes": 60,
   "indiaMaxStoriesPerDay": 100,
   "maxReportStoriesPerDay": 60,
   "firstRunPerSource": 3,
