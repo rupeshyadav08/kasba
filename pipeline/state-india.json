@@ -1488,7 +1488,17 @@
     "https://www.livemint.com/market/ipo/carlsberg-india-ipo-timeline-revealed-tuborg-maker-gears-up-for-d-street-debut-next-week-check-key-dates-ofs-details-11797138479210.html": "2026-12-13",
     "https://www.livemint.com/money/personal-finance/sip-in-2026-equity-gold-silver-and-crypto-compared-which-asset-delivered-the-highest-returns-over-one-year-11797145295100.html": "2026-12-13",
     "https://www.livemint.com/money/gold-bullion-prices-fell-31-pc-from-peak-in-year-wgc-warn-15-pc-correction-worst-performance-2013-what-investors-outlook-11797135006517.html": "2026-12-13",
-    "https://www.livemint.com/money/investing-in-rooftop-solar-noida-couples-case-shows-why-you-must-check-power-generation-and-warranties-11797142874105.html": "2026-12-13"
+    "https://www.livemint.com/money/investing-in-rooftop-solar-noida-couples-case-shows-why-you-must-check-power-generation-and-warranties-11797142874105.html": "2026-12-13",
+    "https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2013-12-2026.pdf": "2026-12-13",
+    "https://variety.com/2026/film/news/ramayana-part-one-jiohotstar-rental-premiere-extended-cut-1236972270/": "2026-12-13",
+    "https://www.etvbharat.com/as/entertainment/ramayana-ott-release-extended-cut-of-blockbuster-to-stream-on-jiohotstar-ass26121103849": "2026-12-13",
+    "https://www.cricbuzz.com/cricket-news/141258/matthews-stars-as-west-indies-seal-t20i-series-2-1": "2026-12-13",
+    "https://www.dinamani.com/sports/cricket/2026/Dec/12/ishan-kishan-will-bat-at-no4-in-first-odi-against-sri-lanka-india-skipper-shubman-gill": "2026-12-13",
+    "https://www.yugwarta.com/Encyc/2026/12/12/Sports-Cricket-Brar-Gill-Open-Discussions-.html": "2026-12-13",
+    "https://www.manoramaonline.com/news/latest-news/2026/12/12/iffk-padayatra-screening-disrupted-at-tagore-theatre.html": "2026-12-13",
+    "https://www.aninews.in/news/sports/others/nitin-gadkari-icc-chairman-jay-shah-offer-prayers-at-tirumala-temple20261213092958/": "2026-12-13",
+    "https://www.andhrajyothy.com/2026/national/chennai-vandalur-zoo-escaped-tiger-spotted-on-camera-search-operation-intensified-bsb-1584895.html": "2026-12-13",
+    "https://www.livemint.com/money/personal-finance/equity-long-short-sif-funds-in-india-how-kotak-nuvama-and-other-amcs-differ-11797082356387.html": "2026-12-13"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1511,11 +1521,16 @@
   ],
   "deploy": {
     "last": "2026-12-13T08:03:41.875Z",
-    "pending": []
+    "pending": [
+      "west-indies-seal-t20i-series-2-1-against-pakistan-matthews",
+      "gurnoor-brar-400-run-targets-can-be-defended-says-india",
+      "tiger-that-escaped-vandalur-zoo-captured-alive-after-nine",
+      "equity-long-short-funds-kotak-nuvama-among-amcs-launching"
+    ]
   },
   "daily": {
     "date": "2026-12-13",
-    "count": 11,
-    "reports": 11
+    "count": 15,
+    "reports": 15
   }
 }
