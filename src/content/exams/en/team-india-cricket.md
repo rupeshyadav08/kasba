@@ -9,9 +9,9 @@ steps: ["See official squad and schedule notices on the BCCI website bcci.tv.", 
 faq: [{"q": "Where is Team India announced?", "a": "BCCI announces squads and changes through press releases on bcci.tv. Kasba's story appears on this page as soon as it does."}, {"q": "Where do I buy match tickets?", "a": "Only on the official ticket platform named by BCCI or the match organiser; do not pay on any other link."}, {"q": "Will I get live scores here?", "a": "No. This page is based on official BCCI and ICC notices: squads, schedules, rankings and decisions."}]
 order: 48
 updated: "2026-12-13"
-now: "The first ODI against Sri Lanka is today, 13 December, in Visakhapatnam. Shreyas Iyer has been dropped for the first ODI and Ishan Kishan will bat at No. 4; Shubman Gill answered questions on the No. 4 spot. On the Gambhir press conference row, The Shillong Times reports the BCCI warned head coach Gautam Gambhir privately and apologised privately to Sunil Gavaskar, Ravi Shastri and Harsha Bhogle; the report says Gambhir's contract through the 2027 ODI World Cup remains secure."
-nowFacts: ["13 December: first India-Sri Lanka ODI in Visakhapatnam","Shreyas Iyer dropped for first ODI; Ishan Kishan to bat at No. 4 (Cricinfo)","Shubman Gill answered questions on the No. 4 batting spot (Cricbuzz)","Report: BCCI warned Gambhir privately; private apology to Gavaskar, Shastri and Bhogle","Report: Gambhir's contract through the 2027 ODI World Cup remains secure"]
-nowStory: "pavan-rathnayake-sri-lanka-s-24-year-old-batter-who-admires"
+now: "The first ODI against Sri Lanka is today, 13 December, in Visakhapatnam. Ticket sales for the ICC Cricket World Cup 2027 begin tomorrow, 14 December; the report does not state prices or how to book. Kuldeep Yadav said the team will discuss South African conditions for the 2027 World Cup."
+nowFacts: ["13 December: first India-Sri Lanka ODI in Visakhapatnam","14 December: ICC Cricket World Cup 2027 ticket sales begin (AP7AM)","No ticket prices or booking process given","Kuldeep Yadav: team will discuss South African conditions for 2027 World Cup (AP7AM)","Shreyas Iyer dropped for first ODI; Ishan Kishan to bat at No. 4 (Cricinfo)"]
+nowStory: "icc-cricket-world-cup-2027-ticket-sales-begin-14-december"
 ---
 
 This page covers official notices on **India's men's, women's and Under-19 cricket teams**: squad announcements, player changes, series and tournament schedules, ICC rankings and disciplinary decisions.

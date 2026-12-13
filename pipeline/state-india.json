@@ -1529,7 +1529,18 @@
     "https://www.livemint.com/market/commodities/bought-gold-at-its-peak-in-2026-history-shows-how-long-you-may-have-to-wait-for-gold-prices-to-reclaim-record-highs-11797154867681.html": "2026-12-13",
     "https://www.livemint.com/market/ipo/electromech-infraprojects-ipo-data-centre-bet-11797135784728.html": "2026-12-13",
     "https://www.livemint.com/money/personal-finance/shriram-finance-hikes-fd-rates-by-0-25-compare-fixed-deposit-interest-rates-for-senior-citizens-women-across-tenures-11797152482529.html": "2026-12-13",
-    "https://www.livemint.com/money/personal-finance/itat-delhi-deletes-4-17-lakh-section-270a-penalty-after-taxpayer-cites-e-filing-error-behind-omitted-interest-income-11797138584214.html": "2026-12-13"
+    "https://www.livemint.com/money/personal-finance/itat-delhi-deletes-4-17-lakh-section-270a-penalty-after-taxpayer-cites-e-filing-error-behind-omitted-interest-income-11797138584214.html": "2026-12-13",
+    "https://www.jagranjosh.com/articles/rrb-ntpc-graduate-cbt-1-exam-2026-important-questions-check-gk-reasoning-maths-and-general-awareness-pyq-questions-here-1800020510-1": "2026-12-13",
+    "https://www.espn.com/cricket/series/24906/scorecard/1564828/singapore-vs-uzbekistan-1st-t20i-24906": "2026-12-13",
+    "https://www.jagran.com/jammu-and-kashmir/srinagar-pm-surya-ghar-yojana-fraud-chargesheet-filed-against-accused-86-lakh-scam-40467217.html": "2026-12-13",
+    "https://www.tamilmurasu.com.sg/quick-news/10147821": "2026-12-13",
+    "https://www.ap7am.com/en/141313/icc-cwc-2027-ticket-sales-to-begin-on-dec-14": "2026-12-13",
+    "https://www.bcci.tv/matches/239660/india-a-women-vs-england-a-women/stats": "2026-12-13",
+    "https://www.dinamani.com/tamilnadu/2026/Dec/13/minister-vanni-arasu-sends-legal-notice-to-nainar-nagenthran-seeking-damages-for-defamation": "2026-12-13",
+    "https://www.aajtak.in/india/news/story/bjp-announces-130-members-national-executive-committee-list-pm-modi-lk-advani-amit-shah-ntc-amkr-rpti-2720792-2026-12-13": "2026-12-13",
+    "https://www.livemint.com/market/stock-market-news/pnb-housing-finance-shares-rally-25-in-one-year-motilal-oswal-sees-another-34-upside-should-you-buy-target-price-11797157250750.html": "2026-12-13",
+    "https://www.livemint.com/market/stock-market-news/sugar-stocks-in-focus-india-extends-duty-free-imports-should-investors-watch-balrampur-chini-eid-parry-on-monday-11797155929468.html": "2026-12-13",
+    "https://www.livemint.com/money/personal-finance/pnb-annuity-deposit-scheme-check-tenure-minimum-amount-eligibility-for-assured-deferred-income-on-1-lakh-investment-11797144684591.html": "2026-12-13"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1552,11 +1563,18 @@
   ],
   "deploy": {
     "last": "2026-12-13T10:03:52.802Z",
-    "pending": []
+    "pending": [
+      "pm-surya-ghar-scheme-chargesheet-filed-in-86-53-lakh-fraud",
+      "icc-cricket-world-cup-2027-ticket-sales-begin-14-december",
+      "bjp-releases-list-of-130-members-of-national-executive",
+      "pnb-housing-finance-motilal-oswal-sets-1-500-target-stock",
+      "sugar-imports-india-extends-duty-free-window-until-july-2027",
+      "pnb-annuity-deposit-scheme-monthly-income-from-1-lakh-two"
+    ]
   },
   "daily": {
     "date": "2026-12-13",
-    "count": 33,
-    "reports": 33
+    "count": 39,
+    "reports": 39
   }
 }
