@@ -1558,7 +1558,19 @@
     "https://www.aajtak.in/sports/cricket/story/bcci-advises-virat-kohli-against-public-statements-after-gautam-gambhir-so-called-great-captains-remark-ind-vs-sl-tspoa-dskc-2719402-2026-12-11": "2026-12-13",
     "https://m.economictimes.com/markets/stocks/news/bonus-issues-and-reverse-stock-split-3-stocks-with-record-dates-this-week/articleshow/136694059.cms": "2026-12-13",
     "https://www.livemint.com/market/ipo/why-rs-3-000-crore-ipo-bound-muthoot-fincorp-is-focusing-on-customer-acquisition-dhrp-already-filed-11797160072576.html": "2026-12-13",
-    "https://www.livemint.com/market/stock-market-news/wealth-creation-122-lakh-crore-2021-26-hdfc-bank-tcs-nestle-check-top-10-most-attractive-stocks-investors-motilal-oswal-11797155682994.html": "2026-12-13"
+    "https://www.livemint.com/market/stock-market-news/wealth-creation-122-lakh-crore-2021-26-hdfc-bank-tcs-nestle-check-top-10-most-attractive-stocks-investors-motilal-oswal-11797155682994.html": "2026-12-13",
+    "https://www.onmanorama.com/news/kerala/2026/12/13/samrudhi-sm-85-lottery-results-kerala-1-crore-first-prize-list-winners-live.html": "2026-12-13",
+    "https://www.aajtak.in/sports/cricket/story/ishan-kishan-on-replacing-shreyas-iyer-at-no-4-in-india-odi-xi-video-goes-viral-aksp-dskc-2720826-2026-12-13": "2026-12-13",
+    "https://sportstar.thehindu.com/cricket/womens-cricket/india-vs-pakistan-live-score-highlights-womens-u19-asia-cup-2026-match-today/article71810267.ece": "2026-12-13",
+    "https://www.cricbuzz.com/cricket-news/141259/carey-cummins-frustrate-new-zealand-to-earn-a-draw-in-perth": "2026-12-13",
+    "https://www.dinamani.com/cinema/cinema-news/2026/Dec/12/vijay-antony-speech-in-appa-kutty": "2026-12-13",
+    "https://www.talkesport.com/mobile-gaming/bgmi/godlike-esports-win-cegc-2026-champions/": "2026-12-13",
+    "https://www.goal.com/en-in/news/psv-line-up-bosz-changes-defence-and-names-perisic-replacement/blt741a373ee368acb3": "2026-12-13",
+    "https://www.dinamani.com/tamilnadu/2026/Dec/13/chennais-drinking-water-reservoirs-await-krishna-river-water": "2026-12-13",
+    "https://tv9telugu.com/sports/cricket-news/virat-kohli-creates-history-in-vizag-becomes-first-batter-to-score-1000-international-runs-at-the-venue-1979445.html": "2026-12-13",
+    "https://www.livemint.com/market/stock-market-news/stock-pick-of-the-week-missed-belrise-industries-45-rally-sbi-securities-sees-15-more-upside-should-you-buy-now-11797158766333.html": "2026-12-13",
+    "https://www.livemint.com/money/personal-finance/gold-faces-its-worst-annual-performance-since-2013-as-bitcoin-crashes-45-what-does-this-mean-for-your-investments-11797162093982.html": "2026-12-13",
+    "https://www.livemint.com/money/personal-finance/dont-wait-for-31-march-2027-december-2026-checklist-for-belated-itr-advance-tax-loan-checks-and-fd-renewals-11797157995063.html": "2026-12-13"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1581,11 +1593,17 @@
   ],
   "deploy": {
     "last": "2026-12-13T11:32:48.547Z",
-    "pending": []
+    "pending": [
+      "perth-test-ends-in-draw-australia-vs-new-zealand-series-0-0",
+      "chennai-water-every-other-day-coimbatore-weighs-similar-plan",
+      "sbi-securities-rates-belrise-industries-buy-sets-270-target",
+      "gold-falls-14-in-2026-bitcoin-45-what-investors-should-know",
+      "belated-itr-and-annual-gst-filing-last-date-31-december-2026"
+    ]
   },
   "daily": {
     "date": "2026-12-13",
-    "count": 47,
-    "reports": 47
+    "count": 51,
+    "reports": 51
   }
 }
