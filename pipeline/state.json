@@ -5308,11 +5308,31 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348855": "2026-12-12",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348903": "2026-12-12",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348911": "2026-12-12",
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348953": "2026-12-12"
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348953": "2026-12-12",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348977": "2026-12-13",
+    "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac#adrhpg": "2026-12-13",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349104": "2026-12-13",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349060": "2026-12-13",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349067": "2026-12-13",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349082": "2026-12-13",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349110": "2026-12-13",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349056": "2026-12-13",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349061": "2026-12-13",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349031": "2026-12-13",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349028": "2026-12-13",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348969": "2026-12-13",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348976": "2026-12-13",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348967": "2026-12-13",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348955": "2026-12-13",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348974": "2026-12-13",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348971": "2026-12-13",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348973": "2026-12-13",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348972": "2026-12-13",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348970": "2026-12-13"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-12T17:01:00.121Z",
+    "last": "2026-12-13T13:33:35.288Z",
     "pending": []
   },
   "sources": [
@@ -5332,7 +5352,7 @@
   ],
   "daily": {
     "date": "2026-12-13",
-    "count": 3,
-    "reports": 3
+    "count": 62,
+    "reports": 60
   }
 }
