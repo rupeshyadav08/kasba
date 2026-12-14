@@ -1598,7 +1598,16 @@
     "https://www.livemint.com/market/ipo-rush-next-week-carlsberg-india-svatantra-microfin-among-8-companies-launching-public-issues-11797175144297.html": "2026-12-13",
     "https://www.livemint.com/money/aligarh-man-charged-rs-480-for-rs-340-cigarettes-how-his-complaint-led-to-rs-10-lakh-consumer-fund-order-11797185027045.html": "2026-12-13",
     "https://www.livemint.com/money/personal-finance/can-your-safe-debt-mutual-funds-lose-money-5-risks-investors-must-know-before-investing-their-hard-earned-savings-11797184037020.html": "2026-12-13",
-    "https://www.livemint.com/money/mangalore-airport-ordered-to-pay-2-52-lakh-after-kerala-family-denied-boarding-over-oman-visa-rule-what-is-the-case-11797183106856.html": "2026-12-13"
+    "https://www.livemint.com/money/mangalore-airport-ordered-to-pay-2-52-lakh-after-kerala-family-denied-boarding-over-oman-visa-rule-what-is-the-case-11797183106856.html": "2026-12-13",
+    "https://www.nytimes.com/2026/12/13/arts/television/snl-robert-de-niro-mick-jagger.html": "2026-12-14",
+    "https://www.cnbctv18.com/photos/market/stocks-to-watch-for-december-14-bhel-vedanta-oil-and-gas-wipro-sky-gold-and-more-20053011.htm": "2026-12-14",
+    "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267": "2026-12-14",
+    "https://www.thehindu.com/news/cities/bangalore/when-a-cool-city-hots-up-panellists-at-the-bangalore-literature-festival-take-a-deep-dive-into-the-citys-weather-water-and-more/article71808368.ece": "2026-12-14",
+    "https://indianexpress.com/article/cities/mumbai/mumbai-airport-slot-denial-gulf-airlines-civil-aviation-ministry-december-21-10999887/": "2026-12-14",
+    "https://es-us.noticias.yahoo.com/deportes/cifras-esp%C3%AD-suplente-peligroso-laliga-223127546.html": "2026-12-14",
+    "https://www.deccanherald.com/india/karnataka/bengaluru/17-of-sanctioned-police-posts-vacant-across-bengalurus-11-divisions-study-4253053": "2026-12-14",
+    "https://m.dongqiudi.com/tr/live/real-madrid-vs-osasuna/50001755-50001761": "2026-12-14",
+    "https://www.livemint.com/market/australia-mulls-tighter-regulations-for-private-credit-funds-11797202741106.html": "2026-12-14"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1620,12 +1629,12 @@
     "ht-education"
   ],
   "deploy": {
-    "last": "2026-12-13T22:49:50.075Z",
+    "last": "2026-12-14T00:02:17.715Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-14",
-    "count": 9,
-    "reports": 9
+    "count": 11,
+    "reports": 11
   }
 }
