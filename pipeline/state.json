@@ -5349,11 +5349,38 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349221": "2026-12-14",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349231": "2026-12-14",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64193": "2026-12-14",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64192": "2026-12-14"
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64192": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349308": "2026-12-14",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final%20Result_Write-Up_CHTE_2025_14122026.pdf": "2026-12-14",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/Results/Final%20Result_Write-Up_CHTE_Section.pdf": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349430": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349413": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349484": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349468": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349471": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349447": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349462": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349372": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349393": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349384": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349440": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349400": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349424": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349315": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349407": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349316": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349313": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349422": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349403": "2026-12-14",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7186-of-2026-filed-by-keshav_106273.html": "2026-12-14",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7185-of-2026-filed-by-radheshyam-kusawaha_106271.html": "2026-12-14",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106259.html": "2026-12-14",
+    "https://nta.ac.in/Download/Notice/Notice_20261214174712.pdf": "2026-12-14",
+    "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf": "2026-12-14"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-14T07:32:26.637Z",
+    "last": "2026-12-14T13:33:59.755Z",
     "pending": []
   },
   "sources": [
@@ -5373,7 +5400,7 @@
   ],
   "daily": {
     "date": "2026-12-14",
-    "count": 64,
-    "reports": 63
+    "count": 69,
+    "reports": 65
   }
 }
