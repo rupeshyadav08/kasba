@@ -1648,7 +1648,18 @@
     "https://longisland.news12.com/2026/12/13/bomb-threat-made-at-long-island-islamic-center/2UVdMWG0QAaZooI2FSXWXl": "2026-12-14",
     "https://www.livemint.com/market/india-rate-swaps-signal-traders-see-end-to-rbi-s-hiking-cycle-11797213313944.html": "2026-12-14",
     "https://www.livemint.com/market/wheat-hovers-around-10-month-lows-as-ample-supply-fuels-fund-selling-11797212205127.html": "2026-12-14",
-    "https://www.livemint.com/market/mark-to-market/falling-gold-prices-market-recover-11797150363184.html": "2026-12-14"
+    "https://www.livemint.com/market/mark-to-market/falling-gold-prices-market-recover-11797150363184.html": "2026-12-14",
+    "https://www.theatlantic.com/culture/2026/12/snl-dysfuctional-family-holiday-song/689766/": "2026-12-14",
+    "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/fish-sale-picks-up-pace-at-mayanur-bar/4403035": "2026-12-14",
+    "https://bfsi.economictimes.indiatimes.com/articles/stock-markets-to-track-inflation-data-oil-prices-trading-activity-of-foreign-investors-analysts/136697999": "2026-12-14",
+    "https://www.eenadu.net/videos/playvideo/raising-the-height-of-the-house-by-more-than-3-feet-using-jacks/1/83132": "2026-12-14",
+    "https://www.bloomberg.com/news/articles/2026-12-10/openai-hires-uber-s-georgie-jeffreys-as-its-marketing-chief": "2026-12-14",
+    "https://www.msn.com/hi-in/news/other/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%87%E0%A4%B6-%E0%A4%95-%E0%A4%B8%E0%A5%8D%E0%A4%9F-%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%85%E0%A4%AA-%E0%A4%94%E0%A4%B0-%E0%A4%A8%E0%A4%B5-%E0%A4%9A-%E0%A4%B0-%E0%A4%95-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%81%E0%A4%96-%E0%A4%95%E0%A5%87%E0%A4%82%E0%A4%A6%E0%A5%8D%E0%A4%B0-%E0%A4%AC%E0%A4%A8-%E0%A4%A8%E0%A5%87-%E0%A4%95%E0%A5%87-%E0%A4%B2-%E0%A4%8F-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4-%E0%A4%AC%E0%A4%A6%E0%A5%8D%E0%A4%A7-%E0%A4%B0-%E0%A4%9C%E0%A5%8D%E0%A4%AF-%E0%A4%B8%E0%A4%B0%E0%A4%95-%E0%A4%B0-%E0%A4%AE-%E0%A4%B9%E0%A4%A8-%E0%A4%AF-%E0%A4%A6%E0%A4%B5/ar-AA2jsU5R?ocid=finance-verthp-feeds": "2026-12-14",
+    "https://www.deshabhimani.com/sports/football/italy-clinch-maiden-fifa-u-17-world-cup-title-with-3-1-win-over-spain-in-qatar-yv1": "2026-12-14",
+    "https://www.bbc.com/hindi/articles/cmrrgv7y0jggo": "2026-12-14",
+    "https://www.narendramodi.in/hi/prime-minister-meets-with-the-governor-general-of-canada-13-december-2026-": "2026-12-14",
+    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-wipro-black-box-bhel-vedanta-oil-g-shares-in-focus-on-monday-14-dec-full-list-11797212253373.html": "2026-12-14",
+    "https://www.livemint.com/money/bank-holidays-this-week-sbi-hdfc-icici-axis-branch-goa-liberation-meghalaya-u-soso-tham-states-closeclosed-14-20-dec-rbi-11797212985977.html": "2026-12-14"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1671,11 +1682,17 @@
   ],
   "deploy": {
     "last": "2026-12-14T02:03:24.406Z",
-    "pending": []
+    "pending": [
+      "warangal-house-lifted-about-3-feet-using-jacks",
+      "indore-tie-global-summit-2026-5-800-crore-investment",
+      "touch-the-car-challenge-shyam-kumar-wins-16-lakh-car-in",
+      "stocks-to-watch-on-14-december-wipro-bhel-vedanta-among",
+      "bank-holidays-14-20-december-branches-shut-in-shillong"
+    ]
   },
   "daily": {
     "date": "2026-12-14",
-    "count": 28,
-    "reports": 28
+    "count": 33,
+    "reports": 33
   }
 }
