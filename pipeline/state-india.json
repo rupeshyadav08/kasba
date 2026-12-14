@@ -1607,7 +1607,15 @@
     "https://es-us.noticias.yahoo.com/deportes/cifras-esp%C3%AD-suplente-peligroso-laliga-223127546.html": "2026-12-14",
     "https://www.deccanherald.com/india/karnataka/bengaluru/17-of-sanctioned-police-posts-vacant-across-bengalurus-11-divisions-study-4253053": "2026-12-14",
     "https://m.dongqiudi.com/tr/live/real-madrid-vs-osasuna/50001755-50001761": "2026-12-14",
-    "https://www.livemint.com/market/australia-mulls-tighter-regulations-for-private-credit-funds-11797202741106.html": "2026-12-14"
+    "https://www.livemint.com/market/australia-mulls-tighter-regulations-for-private-credit-funds-11797202741106.html": "2026-12-14",
+    "https://www.eenadu.net/telugu-news/india/general/0799/126226994": "2026-12-14",
+    "https://punecitylive.in/central-pune/winter-missing-in-pune-mercury-hits-32c-today-after-breaking-137-year-record/": "2026-12-14",
+    "https://www.thehindu.com/news/cities/Delhi/delhis-busiest-traffic-corridors-categorised-to-cut-waiting-time-by-up-to-20-under-itms/article71807812.ece": "2026-12-14",
+    "https://www.indiatoday.in/business/story/indigo-microsoft-outage-technical-issues-online-services-3060592-2026-12-14": "2026-12-14",
+    "https://www.espn.in/football/report/_/gameId/401882770": "2026-12-14",
+    "https://www.livemint.com/market/australian-shares-inch-higher-despite-economic-concerns-cyber-incidents-11797208209537.html": "2026-12-14",
+    "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-14-december-11797068985806.html": "2026-12-14",
+    "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-14-december-from-marketsmith-india-11797067973618.html": "2026-12-14"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1630,11 +1638,15 @@
   ],
   "deploy": {
     "last": "2026-12-14T00:02:17.715Z",
-    "pending": []
+    "pending": [
+      "telangana-degree-pg-college-bandh-on-14-december-over-fee",
+      "pune-weather-today-32-c-after-137-year-december-record",
+      "delhi-traffic-police-4-526-challans-56-firs-in-2-day-wrong"
+    ]
   },
   "daily": {
     "date": "2026-12-14",
-    "count": 11,
-    "reports": 11
+    "count": 14,
+    "reports": 14
   }
 }
