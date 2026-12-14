@@ -1615,7 +1615,15 @@
     "https://www.espn.in/football/report/_/gameId/401882770": "2026-12-14",
     "https://www.livemint.com/market/australian-shares-inch-higher-despite-economic-concerns-cyber-incidents-11797208209537.html": "2026-12-14",
     "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-14-december-11797068985806.html": "2026-12-14",
-    "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-14-december-from-marketsmith-india-11797067973618.html": "2026-12-14"
+    "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-14-december-from-marketsmith-india-11797067973618.html": "2026-12-14",
+    "https://decrypt.co/predict/clippers-vs-spurs--pvnq9": "2026-12-14",
+    "https://portugoal.net/club-news/6374-porto-3-2-estrela-da-amadora-report-highlights": "2026-12-14",
+    "https://telugu.news18.com/photogallery/business/why-lpg-gas-cylinders-have-a-b-c-d-codes-99-percent-people-dont-know-this-secret-kb-3281499.html": "2026-12-14",
+    "https://www.thehindu.com/news/national/andhra-pradesh/five-killed-as-car-on-wrong-side-of-highway-collides-with-rtc-bus-near-anakapalli-in-ap/article71809954.ece": "2026-12-14",
+    "https://www.cricinfo.com/story/vijay-hazare-trophy-faqs-vaibhav-sooryavanshi-yashasvi-jaiswal-rishabh-pant-headline-odi-audition-1566808": "2026-12-14",
+    "https://www.ap7am.com/en/141294/salman-khan-shares-how-father-salim-khan-motivated-him-amid-the-failure-of-his-film-maatrubhumi": "2026-12-14",
+    "https://www.jagran.com/uttarakhand/nainital-bhowali-water-project-nainital-108-cr-plan-to-end-crisis-40467928.html": "2026-12-14",
+    "https://www.livemint.com/market/ipo/ananya-birla-svatantra-microfinance-ipo-11797134796220.html": "2026-12-14"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1637,16 +1645,12 @@
     "ht-education"
   ],
   "deploy": {
-    "last": "2026-12-14T00:02:17.715Z",
-    "pending": [
-      "telangana-degree-pg-college-bandh-on-14-december-over-fee",
-      "pune-weather-today-32-c-after-137-year-december-record",
-      "delhi-traffic-police-4-526-challans-56-firs-in-2-day-wrong"
-    ]
+    "last": "2026-12-14T01:02:51.165Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-14",
-    "count": 14,
-    "reports": 14
+    "count": 17,
+    "reports": 17
   }
 }
