@@ -5341,7 +5341,10 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349205": "2026-12-14",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349200": "2026-12-14",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349206": "2026-12-14",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64190": "2026-12-14"
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64190": "2026-12-14",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64191": "2026-12-14",
+    "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac#1vfrzoo": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349214": "2026-12-14"
   },
   "telegramOffset": 406796360,
   "deploy": {
@@ -5365,7 +5368,7 @@
   ],
   "daily": {
     "date": "2026-12-14",
-    "count": 58,
-    "reports": 58
+    "count": 60,
+    "reports": 60
   }
 }
