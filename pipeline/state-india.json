@@ -1623,7 +1623,21 @@
     "https://www.cricinfo.com/story/vijay-hazare-trophy-faqs-vaibhav-sooryavanshi-yashasvi-jaiswal-rishabh-pant-headline-odi-audition-1566808": "2026-12-14",
     "https://www.ap7am.com/en/141294/salman-khan-shares-how-father-salim-khan-motivated-him-amid-the-failure-of-his-film-maatrubhumi": "2026-12-14",
     "https://www.jagran.com/uttarakhand/nainital-bhowali-water-project-nainital-108-cr-plan-to-end-crisis-40467928.html": "2026-12-14",
-    "https://www.livemint.com/market/ipo/ananya-birla-svatantra-microfinance-ipo-11797134796220.html": "2026-12-14"
+    "https://www.livemint.com/market/ipo/ananya-birla-svatantra-microfinance-ipo-11797134796220.html": "2026-12-14",
+    "https://www.npr.org/2026/12/13/nx-s1-6072203/asian-communities-grapple-with-fears-of-hate-following-killing-of-jacky-liang": "2026-12-14",
+    "https://www.manoramaonline.com/news/latest-news/2026/12/13/thrissur-pullazhi-murder-man-hacked-to-death.html": "2026-12-14",
+    "https://newsonair.gov.in/imd-issues-orange-alert-for-dense-to-very-dense-fog-in-punjab-uttar-pradesh/": "2026-12-14",
+    "https://www.bbc.com/hindi/articles/ck98728j7jv2o": "2026-12-14",
+    "https://www.eenadu.net/telugu-news/districts/bapatla-news/714/126227372": "2026-12-14",
+    "https://sports.yahoo.com/nba/articles/rockets-look-extend-nbas-longest-205937033.html": "2026-12-14",
+    "https://www.espn.com/cricket/series/24919/scorecard/1565672/indonesia-vs-cambodia-4th-t20i-24919": "2026-12-14",
+    "https://www.91mobiles.com/hindi/vivo-v80-fe-india-launch-teased-red-colour-zeiss-camera-expected-specifications/": "2026-12-14",
+    "https://www.eenadu.net/telugu-news/districts/odisha-news/703/126227628": "2026-12-14",
+    "https://www.nakkheeran.in/24-by-7-news/udhayanidhi-stalin-questions-why-vijays-trip-to-norway-is-being-kept-under-wraps-12904938": "2026-12-14",
+    "https://www.hindustantimes.com/business/we-haven-t-led-with-ai-for-the-sake-of-it-rennie-addabbo-of-sonos-101797209948148.html": "2026-12-14",
+    "https://www.livemint.com/market/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-11797211717386.html": "2026-12-14",
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-14-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cu-11797209003024.html": "2026-12-14",
+    "https://www.livemint.com/market/jesus-taylor-swift-have-a-message-for-tesla-spacex-investors-11797209842107.html": "2026-12-14"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1646,11 +1660,17 @@
   ],
   "deploy": {
     "last": "2026-12-14T01:02:51.165Z",
-    "pending": []
+    "pending": [
+      "up-cm-kamal-yojana-apply-on-14-15-and-21-22-december-first",
+      "vivo-v80-fe-india-launch-teased-red-colour-zeiss-camera",
+      "bjp-national-executive-four-leaders-from-telangana-included",
+      "udhayanidhi-stalin-questions-vijay-s-norway-trip-details",
+      "dollar-near-21-month-high-as-traders-await-ecb-boe-and-boj"
+    ]
   },
   "daily": {
     "date": "2026-12-14",
-    "count": 17,
-    "reports": 17
+    "count": 22,
+    "reports": 22
   }
 }
