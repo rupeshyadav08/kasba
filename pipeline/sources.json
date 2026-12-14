@@ -297,16 +297,5 @@
     "auto": true,
     "max": 3,
     "india": true
-  },
-  {
-    "id": "techcrunch-ai",
-    "name": "TechCrunch",
-    "type": "rss",
-    "kind": "report",
-    "lang": "en",
-    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-    "auto": true,
-    "max": 3,
-    "india": true
   }
 ]
