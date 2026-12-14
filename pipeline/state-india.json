@@ -1711,7 +1711,10 @@
     "https://sportstar.thehindu.com/cricket/domestic/vijay-hazare-trophy-2026-27-live-score-vht-latest-updates-highlights-vidarbha-defending-champion/article71812719.ece": "2026-12-14",
     "https://www.hindustantimes.com/education/news/over-1-lakh-students-participate-in-tata-steels-yats-30-odisha-school-students-to-visit-isro-101797221696228.html": "2026-12-14",
     "https://www.livemint.com/money/personal-finance/credit-rating-meaning-what-aaa-aa-and-bbb-ratings-mean-for-bond-investors-11796904063248.html": "2026-12-14",
-    "https://www.livemint.com/money/gold-prices-impact-of-past-fed-interest-rate-decisions-indicate-how-yellow-metal-could-fare-in-future-check-outlook-11797215383508.html": "2026-12-14"
+    "https://www.livemint.com/money/gold-prices-impact-of-past-fed-interest-rate-decisions-indicate-how-yellow-metal-could-fare-in-future-check-outlook-11797215383508.html": "2026-12-14",
+    "https://www.vogue.in/content/scorpio-horoscope-today-december-14-2026": "2026-12-14",
+    "https://www.thehindu.com/news/national/sc-to-hear-church-groups-plea-against-madras-hc-judgment-that-borders-on-hate-speech/article71810612.ece": "2026-12-14",
+    "https://www.reuters.com/world/middle-east/israels-new-foreign-minister-says-relations-with-palestinians-not-zero-sum-game-2026-12-13/": "2026-12-14"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1733,20 +1736,12 @@
     "ht-education"
   ],
   "deploy": {
-    "last": "2026-12-14T03:32:48.200Z",
-    "pending": [
-      "assam-cm-chairs-task-force-meeting-on-neet-ug-exam-reforms",
-      "tata-motors-new-nexon-to-launch-in-2027-says-aajtak-report",
-      "bcci-issues-strict-media-advisory-to-players-and-support",
-      "lalbaba-engineering-ipo-967-crore-issue-closes-today-price",
-      "voter-list-89-984-form-6-applications-in-sonbhadra-in-27",
-      "india-canada-announce-task-force-on-transnational-crime",
-      "sebi-in-2027-implementation-of-trading-pms-and-settlement"
-    ]
+    "last": "2026-12-14T05:02:09.570Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-14",
-    "count": 58,
-    "reports": 58
+    "count": 60,
+    "reports": 60
   }
 }
