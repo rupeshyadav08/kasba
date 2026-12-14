@@ -1744,7 +1744,8 @@
     "ht-business",
     "mint-markets",
     "mint-money",
-    "ht-education"
+    "ht-education",
+    "ht-tech"
   ],
   "deploy": {
     "last": "2026-12-14T12:31:52.746Z",
