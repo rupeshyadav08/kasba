@@ -286,5 +286,27 @@
     "auto": true,
     "max": 3,
     "india": true
+  },
+  {
+    "id": "ht-tech",
+    "name": "Hindustan Times",
+    "type": "rss",
+    "kind": "report",
+    "lang": "en",
+    "url": "https://www.hindustantimes.com/feeds/rss/technology/rssfeed.xml",
+    "auto": true,
+    "max": 3,
+    "india": true
+  },
+  {
+    "id": "techcrunch-ai",
+    "name": "TechCrunch",
+    "type": "rss",
+    "kind": "report",
+    "lang": "en",
+    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "auto": true,
+    "max": 3,
+    "india": true
   }
 ]

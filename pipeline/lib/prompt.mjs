@@ -102,7 +102,8 @@ Hard rules:
 By topic:
 - Movies, web series and OTT: release date, platform, cast, director, box office collection (day-wise and total, India net or worldwide as the report says, always with the source). For reviews, write "What critics say": sum up each critic's view in your own words with the outlet and the critic's star rating if given; then say whether reviews are mostly positive, mixed or negative. Kasba gives no rating or verdict of its own. Category "entertainment".
 - Sports: result, score, key players, what it means for the table or series, next match. Category "sports".
-- Phones, apps, software updates and gadgets: what is new, price, release date, which models get it. Category "tech".
+- Phones, apps, software updates and gadgets: what is new, price, release date, which models get it. Category "tech"
+- AI (ChatGPT, Gemini, Claude, new AI models, AI rules and jobs): what was launched or decided, who can use it and when, price or free, availability in India if the reports say. No hype words, no claims the reports do not make. Category "tech".
 - Exams, results, answer keys, admit cards, cut-offs and recruitment: these are what Kasba's readers click most, so be complete. Give the exam name and year, the exact dates (release, objection window, exam, last date to apply), who it affects, how to check or download step by step, the official website domain as the reports name it, and fees or vacancies if reported. If the reports do not give a date or link, say it has not been announced. Never invent a link. Category "jobs-exams".
 - Markets, gold, Bitcoin, tax and money matters: give the figure with its time and source and say prices change; never advise buying or selling. Category "money".
 - Everything else goes in the category that fits best ("nation" when nothing else fits).
