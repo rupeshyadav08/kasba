@@ -1637,7 +1637,18 @@
     "https://www.hindustantimes.com/business/we-haven-t-led-with-ai-for-the-sake-of-it-rennie-addabbo-of-sonos-101797209948148.html": "2026-12-14",
     "https://www.livemint.com/market/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-11797211717386.html": "2026-12-14",
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-14-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cu-11797209003024.html": "2026-12-14",
-    "https://www.livemint.com/market/jesus-taylor-swift-have-a-message-for-tesla-spacex-investors-11797209842107.html": "2026-12-14"
+    "https://www.livemint.com/market/jesus-taylor-swift-have-a-message-for-tesla-spacex-investors-11797209842107.html": "2026-12-14",
+    "https://www.wacricket.com.au/news/4622928/wa-announce-squad-for-south-australia-matches": "2026-12-14",
+    "https://www.eenadu.net/telugu-news/telangana/cm-revanth-reddy-key-orders-on-indiramma-insurance/1899/126227467": "2026-12-14",
+    "https://www.sakshi.com/telugu-news/andhra-pradesh/chandrababu-and-pawan-kalyan-hold-meeting-local-body-election-winners": "2026-12-14",
+    "https://www.ksat.com/video/weather/weather-forecast/2026/12/14/monday-morning-is-going-to-feel-very-cold/": "2026-12-14",
+    "https://www.anandabazar.com/west-bengal/kolkata/temperature-rises-in-kolkata-and-surroundings-with-rain-forecast-on-sunday-dgtl/cid/1732698": "2026-12-14",
+    "https://www.eenadu.net/telugu-news/sports/shubman-gill-on-rohit-sharma-on-field-behaviour/0401/126227027": "2026-12-14",
+    "https://www.jagran.com/bihar/west-champaran-nepal-tourism-new-hotel-and-spa-id-rules-for-indian-tourists-bihar-top-news-40467505.html": "2026-12-14",
+    "https://longisland.news12.com/2026/12/13/bomb-threat-made-at-long-island-islamic-center/2UVdMWG0QAaZooI2FSXWXl": "2026-12-14",
+    "https://www.livemint.com/market/india-rate-swaps-signal-traders-see-end-to-rbi-s-hiking-cycle-11797213313944.html": "2026-12-14",
+    "https://www.livemint.com/market/wheat-hovers-around-10-month-lows-as-ample-supply-fuels-fund-selling-11797212205127.html": "2026-12-14",
+    "https://www.livemint.com/market/mark-to-market/falling-gold-prices-market-recover-11797150363184.html": "2026-12-14"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1659,18 +1670,12 @@
     "ht-education"
   ],
   "deploy": {
-    "last": "2026-12-14T01:02:51.165Z",
-    "pending": [
-      "up-cm-kamal-yojana-apply-on-14-15-and-21-22-december-first",
-      "vivo-v80-fe-india-launch-teased-red-colour-zeiss-camera",
-      "bjp-national-executive-four-leaders-from-telangana-included",
-      "udhayanidhi-stalin-questions-vijay-s-norway-trip-details",
-      "dollar-near-21-month-high-as-traders-await-ecb-boe-and-boj"
-    ]
+    "last": "2026-12-14T02:03:24.406Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-14",
-    "count": 22,
-    "reports": 22
+    "count": 28,
+    "reports": 28
   }
 }
