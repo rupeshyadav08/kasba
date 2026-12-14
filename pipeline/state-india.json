@@ -1685,7 +1685,20 @@
     "https://www.ndtv.com/india-news/faisal-khan-khan-sir-patna-severed-nerves-brain-clots-35-stitches-extent-of-khan-sirs-injuries-12458068": "2026-12-14",
     "https://english.deshsanchar.com/nepal-to-face-canada-in-crucial-world-cup-qualifier-match-today/": "2026-12-14",
     "https://www.hindustantimes.com/business/world-bank-chief-ajay-banga-says-mdb-reforms-on-track-101797216342805.html": "2026-12-14",
-    "https://www.livemint.com/market/stock-market-news/stocks-to-buy-today-ashok-leyland-kwality-walls-netweb-technologies-jk-tyre-top-picks-11797217996983.html": "2026-12-14"
+    "https://www.livemint.com/market/stock-market-news/stocks-to-buy-today-ashok-leyland-kwality-walls-netweb-technologies-jk-tyre-top-picks-11797217996983.html": "2026-12-14",
+    "https://www.hindustantimes.com/education/news/assam-cm-chairs-task-force-meeting-on-examination-reforms-discusses-neet-ug-changes-101797219196817.html": "2026-12-14",
+    "https://www.vvng.com/woman-arrested-after-reported-road-rage-crash-in-victorville-child-found-in-car/": "2026-12-14",
+    "https://www.aajtak.in/auto/news/story/upcoming-compact-suvs-2027-mahindra-tata-hyundai-maruti-auam-dskc-2720569-2026-12-13": "2026-12-14",
+    "https://www.cricbuzz.com/cricket-news/141263/bcci-issues-advisory-on-media-interactions-following-gambhir-pc-cricbuzzcom": "2026-12-14",
+    "https://m.economictimes.com/markets/ipos/fpos/lalbaba-engineering-ipo-can-expansion-plans-offset-client-concentration-risk/articleshow/136712555.cms": "2026-12-14",
+    "https://www.klfy.com/your-local-election-hq/opelousas-mayor-julius-alsandor-ousted-by-kenon-lamb/": "2026-12-14",
+    "https://navbharatlive.com/uttar-pradesh/lucknow/up-voter-list-ssr-2027-lucknow-form-6-applications-rhv05": "2026-12-14",
+    "https://navbharatlive.com/entertainment/kiara-advani-second-baby-christmas-outfit-sidharth-malhotra-baby-arrival-special-message-yss14": "2026-12-14",
+    "https://www.thehindu.com/news/national/india-canada-announce-task-force-on-transnational-crime-annual-summit-meeting/article71810866.ece": "2026-12-14",
+    "https://www.aajtak.in/entertainment/television/photo/bade-achhe-lagte-hain-actor-mohit-malhotra-married-at-40-age-romance-with-wife-first-photo-tmovb-2720872-2026-12-13": "2026-12-14",
+    "https://www.crictracker.com/live-scores/asm-vs-ker-group-d-lista-vijay-hazare-trophy-elite-14-dec-2026/overs/": "2026-12-14",
+    "https://www.livemint.com/market/sebi-reforms-implementation-market-operations-investors-2027-11796815956235.html": "2026-12-14",
+    "https://www.livemint.com/money/personal-finance/health-insurance-claim-rejection-policyholders-insurers-11797170422838.html": "2026-12-14"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1708,11 +1721,19 @@
   ],
   "deploy": {
     "last": "2026-12-14T03:32:48.200Z",
-    "pending": []
+    "pending": [
+      "assam-cm-chairs-task-force-meeting-on-neet-ug-exam-reforms",
+      "tata-motors-new-nexon-to-launch-in-2027-says-aajtak-report",
+      "bcci-issues-strict-media-advisory-to-players-and-support",
+      "lalbaba-engineering-ipo-967-crore-issue-closes-today-price",
+      "voter-list-89-984-form-6-applications-in-sonbhadra-in-27",
+      "india-canada-announce-task-force-on-transnational-crime",
+      "sebi-in-2027-implementation-of-trading-pms-and-settlement"
+    ]
   },
   "daily": {
     "date": "2026-12-14",
-    "count": 42,
-    "reports": 42
+    "count": 48,
+    "reports": 48
   }
 }

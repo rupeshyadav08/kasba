@@ -8,10 +8,10 @@ official: [{"label": "NEET (UG): National Testing Agency", "url": "https://neet.
 steps: ["Open the official site neet.nta.nic.in.", "Under Latest News, open the link you need (application, admit card or score card).", "Log in with your application number and password or date of birth.", "Download and keep your score card; you need it for counselling."]
 faq: [{"q": "What is NEET UG for?", "a": "Admission to MBBS, BDS, AYUSH and some other medical courses. It is the single national entrance exam for them."}, {"q": "Who conducts NEET UG?", "a": "The National Testing Agency (NTA)."}, {"q": "Who conducts NEET counselling?", "a": "The Medical Counselling Committee (MCC) handles All India Quota seats. Each state's own body handles state quota seats."}]
 order: 41
-updated: "2026-12-07"
-now: "The Supreme Court on 7 December 2026 asked the Centre to take a policy decision on vacant MBBS seats. The court will hear a plea seeking a reduction in NEET-UG 2026 qualifying marks. Separately, NTA is accepting online applications until 29 December 2026, 11:59 pm to empanel invigilators for exams such as NEET (UG)."
-nowFacts: ["Supreme Court asked Centre for a policy decision on vacant MBBS seats (7 December 2026)","Plea to reduce NEET-UG 2026 qualifying marks will be heard","Last date to apply as invigilator: 29 December 2026, 11:59 pm","Invigilator applications only online at https://empanelment.nta.gov.in/","Free NEET and UGC-NET mock tests: https://examprepkaro.education.gov.in/hi/"]
-nowStory: "neet-supreme-court-asks-centre-to-take-policy-decision-on"
+updated: "2026-12-14"
+now: "Assam Chief Minister Dr Himanta Biswa Sarma on Sunday chaired a meeting of the task force on examination reforms in Guwahati, which focused particularly on NEET-UG reforms. The Supreme Court on 7 December 2026 asked the Centre to take a policy decision on vacant MBBS seats and will hear a plea seeking a reduction in NEET-UG 2026 qualifying marks. Separately, NTA is accepting online applications until 29 December 2026, 11:59 pm to empanel invigilators for exams such as NEET (UG)."
+nowFacts: ["Assam CM-chaired task force meeting discussed NEET-UG reforms (Sunday, Guwahati)","Question paper security, exam centre management and evaluation were also discussed","Supreme Court asked Centre for a policy decision on vacant MBBS seats (7 December 2026)","Plea to reduce NEET-UG 2026 qualifying marks will be heard","Last date to apply as invigilator: 29 December 2026, 11:59 pm: https://empanelment.nta.gov.in/"]
+nowStory: "assam-cm-chairs-task-force-meeting-on-neet-ug-exam-reforms"
 ---
 
 **NEET (UG)** is the national entrance exam for MBBS, BDS and AYUSH courses in medical colleges. It is conducted by the **National Testing Agency (NTA)**.

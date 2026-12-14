@@ -8,10 +8,10 @@ official: [{"label": "BCCI", "url": "https://www.bcci.tv/"}, {"label": "ICC", "u
 steps: ["See official squad and schedule notices on the BCCI website bcci.tv.", "See international tournaments and rankings on icc-cricket.com.", "Buy tickets only on the official platform BCCI or the organiser names.", "Trust official press releases over social media rumours."]
 faq: [{"q": "Where is Team India announced?", "a": "BCCI announces squads and changes through press releases on bcci.tv. Kasba's story appears on this page as soon as it does."}, {"q": "Where do I buy match tickets?", "a": "Only on the official ticket platform named by BCCI or the match organiser; do not pay on any other link."}, {"q": "Will I get live scores here?", "a": "No. This page is based on official BCCI and ICC notices: squads, schedules, rankings and decisions."}]
 order: 48
-updated: "2026-12-13"
-now: "The first ODI against Sri Lanka is today, 13 December, in Visakhapatnam. Amid the row over Gautam Gambhir's press conference remarks, the BCCI has advised Virat Kohli to avoid public statements and asked Gambhir not to comment further. Ticket sales for the ICC Cricket World Cup 2027 begin tomorrow, 14 December; prices and the booking process are not stated."
-nowFacts: ["13 December: first India-Sri Lanka ODI in Visakhapatnam","BCCI advised Virat Kohli to avoid public statements","BCCI asked Gambhir not to comment further; contacted unhappy parties and expressed regret","14 December: ICC Cricket World Cup 2027 ticket sales begin (AP7AM); no prices or booking process given","Shreyas Iyer dropped for first ODI; Ishan Kishan to bat at No. 4 (Cricinfo)"]
-nowStory: "bcci-advises-virat-kohli-against-public-statements-amid"
+updated: "2026-12-14"
+now: "Today, 14 December, the BCCI issued a strict advisory on media interactions for players and support staff; it came after Gautam Gambhir's press conference and says there should be no personal remarks in briefings, only cricket. ICC Cricket World Cup 2027 ticket sales also begin today; prices and the booking process are not stated."
+nowFacts: ["14 December: BCCI issued a strict advisory on media interactions (Cricbuzz)","The advisory followed Gautam Gambhir's press conference","No personal remarks in briefings; stick to cricket (ESPN India, The Hindu)","14 December: ICC Cricket World Cup 2027 ticket sales begin (AP7AM); no prices or booking process given"]
+nowStory: "bcci-issues-strict-media-advisory-to-players-and-support"
 ---
 
 This page covers official notices on **India's men's, women's and Under-19 cricket teams**: squad announcements, player changes, series and tournament schedules, ICC rankings and disciplinary decisions.
