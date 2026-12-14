@@ -1719,7 +1719,9 @@
     "https://www.adda247.com/engineering-jobs/cwc-admit-card-2026/": "2026-12-14",
     "https://www.hindustantimes.com/education/competitive-exams/ailet-2027-exam-analysis-paper-moderate-expert-shares-section-wise-complete-analysis-101797227130043.html": "2026-12-14",
     "https://www.telegraphindia.com/edugraph/news/consortium-of-nlus-issues-important-advisory-for-clat-2027-examinees-check-details/cid/2194309": "2026-12-14",
-    "https://www.hindustantimes.com/education/exam-results/clat-result-2027-when-where-to-check-scorecards-when-out-check-past-trends-here-101797232173065.html": "2026-12-14"
+    "https://www.hindustantimes.com/education/exam-results/clat-result-2027-when-where-to-check-scorecards-when-out-check-past-trends-here-101797232173065.html": "2026-12-14",
+    "https://www.livemint.com/market/stock-market-news/share-buyback-news-boosts-patanjali-foods-stock-with-6-rally-check-board-meeting-date-in-december-buyback-details-11797235193605.html": "2026-12-14",
+    "https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2014-12-2026.pdf": "2026-12-14"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1741,12 +1743,12 @@
     "ht-education"
   ],
   "deploy": {
-    "last": "2026-12-14T05:02:09.570Z",
+    "last": "2026-12-14T08:32:35.480Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-14",
-    "count": 64,
+    "count": 65,
     "reports": 63
   }
 }
