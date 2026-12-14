@@ -5379,11 +5379,32 @@
     "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf": "2026-12-14",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349517": "2026-12-14",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349522": "2026-12-14",
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349521": "2026-12-14"
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349521": "2026-12-14",
+    "https://nta.ac.in/Download/Notice/Notice_20261214205920.pdf": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349616": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349608": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349589": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349617": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349590": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349575": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349536": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349574": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349533": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349535": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349600": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349526": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349530": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349609": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349538": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349576": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349532": "2026-12-14",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349527": "2026-12-14",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64194": "2026-12-14",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-axis-securities-limited_106279.html": "2026-12-14"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-14T13:43:24.379Z",
+    "last": "2026-12-14T17:41:25.808Z",
     "pending": []
   },
   "sources": [
@@ -5403,7 +5424,7 @@
   ],
   "daily": {
     "date": "2026-12-14",
-    "count": 70,
-    "reports": 65
+    "count": 75,
+    "reports": 66
   }
 }
