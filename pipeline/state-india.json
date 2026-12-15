@@ -1788,7 +1788,17 @@
     "https://www.livemint.com/market/stock-market-news/buffetts-will-backs-up-his-preference-for-index-funds-and-privacy-11797297671930.html": "2026-12-15",
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-15-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11797295300686.html": "2026-12-15",
     "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-15-december-11797295843928.html": "2026-12-15",
-    "https://www.livemint.com/money/personal-finance/can-a-video-recording-of-a-person-s-wishes-serve-as-a-valid-will-legal-experts-explain-the-conditions-11797279561097.html": "2026-12-15"
+    "https://www.livemint.com/money/personal-finance/can-a-video-recording-of-a-person-s-wishes-serve-as-a-valid-will-legal-experts-explain-the-conditions-11797279561097.html": "2026-12-15",
+    "https://kannada.asianetnews.com/cricket-sports/vaibhav-suryavanshi-41-ball-century-sai-sudharsan-double-century-vijay-hazare-trophy-san/articleshow-uxgo1ya": "2026-12-15",
+    "https://www.aajtak.in/technology/tech-news/story/vivo-s70-flagship-edition-specifications-8000mah-battery-prym-dskc-2721566-2026-12-14": "2026-12-15",
+    "https://www.anandabazar.com/west-bengal/bardhaman/who-can-be-blamed-for-the-accident-at-the-kulti-coal-mine-where-several-miners-are-trapped-underground-dgtld/cid/1733064": "2026-12-15",
+    "https://www.nakkheeran.in/24-by-7-news/dmks-political-strategy-keeps-even-a-bad-film-running-cpm-shanmugams-criticism-12909023": "2026-12-15",
+    "https://www.madhyamam.com/india/union-budget-talks-focus-youth-1581907": "2026-12-15",
+    "https://www.dinamani.com/cinema/cinema-news/2026/Dec/14/24-years-film-industry-trisha-celebrates-milestone": "2026-12-15",
+    "https://malayalam.economictimes.com/personal-finance/personal-finance-news/india-highest-fd-rate-2026-december-8-75-percent-rbi-repo-hike-investors-benefits/articleshow/136704715.cms": "2026-12-15",
+    "https://www.reuters.com/world/india/gold-holds-steady-with-inflation-data-focus-2026-12-14/": "2026-12-15",
+    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-ultratech-cement-l-t-m-m-shares-in-focus-on-tuesday-december-15-full-list-11797298404777.html": "2026-12-15",
+    "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-15-december-from-marketsmith-india-11797248432298.html": "2026-12-15"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1812,11 +1822,21 @@
   ],
   "deploy": {
     "last": "2026-12-15T01:35:26.877Z",
-    "pending": []
+    "pending": [
+      "vijay-hazare-trophy-vaibhav-suryavanshi-hits-century-off-41",
+      "vivo-s70-flagship-edition-8-000mah-battery-and-snapdragon-8s",
+      "kulti-coal-mine-accident-53-57-miners-trapped-company-staff",
+      "delimitation-cpm-s-shanmugam-criticises-dmk-says-it-must",
+      "finance-ministers-meeting-in-delhi-today-ahead-of-budget",
+      "trisha-completes-24-years-in-cinema-celebrates-with-cake-and",
+      "fd-interest-rates-up-to-8-75-after-rbi-repo-rate-hike-banks",
+      "gold-and-silver-prices-fall-as-dollar-hits-20-month-high",
+      "stocks-to-watch-today-l-t-ultratech-m-m-in-focus"
+    ]
   },
   "daily": {
     "date": "2026-12-15",
-    "count": 44,
-    "reports": 44
+    "count": 53,
+    "reports": 53
   }
 }
