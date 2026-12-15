@@ -5449,11 +5449,37 @@
     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Dept_2026_Notice_from_SSC_WR_15142026.pdf": "2026-12-15",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349945": "2026-12-15",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349965": "2026-12-15",
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349955": "2026-12-15"
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349955": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350135": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350097": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350060": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350002": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349986": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350049": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350005": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350017": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350016": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350036": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350003": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350020": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350015": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350006": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349994": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350007": "2026-12-15",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201": "2026-12-15",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64200": "2026-12-15",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0": "2026-12-15",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13792&Mode=0": "2026-12-15",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0": "2026-12-15",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0": "2026-12-15",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0": "2026-12-15",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0": "2026-12-15",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0": "2026-12-15",
+    "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html": "2026-12-15"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-15T13:04:19.404Z",
+    "last": "2026-12-15T21:50:55.523Z",
     "pending": []
   },
   "sources": [
@@ -5472,8 +5498,8 @@
     "cag"
   ],
   "daily": {
-    "date": "2026-12-15",
-    "count": 76,
-    "reports": 70
+    "date": "2026-12-16",
+    "count": 3,
+    "reports": 0
   }
 }
