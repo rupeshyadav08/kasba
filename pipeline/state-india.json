@@ -1774,7 +1774,21 @@
     "https://www.bhaskar.com/local/bihar/bhagalpur/news/cancer-treatment-will-start-soon-at-jlnmch-dbp-139989496.html": "2026-12-15",
     "https://www.eenadu.net/telugu-news/movies/varanasi-will-be-five-times-bigger-than-rrr/0201/126227779": "2026-12-15",
     "https://www.hindustantimes.com/entertainment/others/manjummel-boys-director-chidambaram-says-he-was-confused-after-the-films-huge-box-office-success-about-what-to-make-next-101797251012420.html": "2026-12-15",
-    "https://www.hindustantimes.com/entertainment/music/rapper-yashraj-on-new-mixtape-mayanagri-working-with-dropped-out-and-why-artists-should-not-let-commercial-success-dictate-their-music-101797240622102.html": "2026-12-15"
+    "https://www.hindustantimes.com/entertainment/music/rapper-yashraj-on-new-mixtape-mayanagri-working-with-dropped-out-and-why-artists-should-not-let-commercial-success-dictate-their-music-101797240622102.html": "2026-12-15",
+    "https://www.asianetnews.com/entertainment-biggboss/shijin-announced-as-bigg-boss-malayalam-season-8-title-winner-articleshow-y6tgogh": "2026-12-15",
+    "https://columbustelegram.com/bluesky/": "2026-12-15",
+    "https://www.kannadaprabha.com/karnataka/2026/Dec/14/karnataka-high-court-quashes-defamation-case-filed-by-sowmya-reddy-against-bjp-mla-ck-ramamurthy": "2026-12-15",
+    "https://www.bhaskar.com/local/bihar/sitamarhi/news/maha-ptm-will-be-held-in-schools-on-19th-progress-will-be-reported-to-parents-dbp-139969227.html": "2026-12-15",
+    "https://www.dinamani.com/tamilnadu/2026/Dec/14/egg-procurement-price-increases-for-the-4th-consecutive-day": "2026-12-15",
+    "https://ddnews.gov.in/following-the-presidents-assent-the-delimitation-bill-related-to-womens-reservation-has-become-law-with-lok-sabha-seats-set-to-increase-to-824/": "2026-12-15",
+    "https://www.dinamalar.com/news/tamil-nadu-news/watch-the-closing-ceremony-ipl-running-stars/4403917": "2026-12-15",
+    "https://www.espn.in/nba/recap/_/gameId/401910092": "2026-12-15",
+    "https://www.91mobiles.com/hindi/realme-17-ultra-5g-cooling-design-snapdragon-8-series-chip-india-launch-leak/": "2026-12-15",
+    "https://www.hindustantimes.com/entertainment/hollywood/how-andrew-scott-embodied-ian-charleson-in-elsinore-101797297140865.html": "2026-12-15",
+    "https://www.livemint.com/market/stock-market-news/buffetts-will-backs-up-his-preference-for-index-funds-and-privacy-11797297671930.html": "2026-12-15",
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-15-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11797295300686.html": "2026-12-15",
+    "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-15-december-11797295843928.html": "2026-12-15",
+    "https://www.livemint.com/money/personal-finance/can-a-video-recording-of-a-person-s-wishes-serve-as-a-valid-will-legal-experts-explain-the-conditions-11797279561097.html": "2026-12-15"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1797,18 +1811,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-15T00:33:34.702Z",
-    "pending": [
-      "krishak-bandhu-prakalpa-few-farmers-selling-paddy-to-govt",
-      "gautam-gambhir-in-focus-as-virat-kohli-s-let-the-bat-talk",
-      "bihar-cancer-treatment-at-medical-colleges-bhagalpur-and",
-      "varanasi-mahesh-babu-says-film-is-five-to-six-times-bigger",
-      "chidambaram-says-he-was-confused-after-manjummel-boys"
-    ]
+    "last": "2026-12-15T01:35:26.877Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-15",
-    "count": 34,
-    "reports": 34
+    "count": 44,
+    "reports": 44
   }
 }
