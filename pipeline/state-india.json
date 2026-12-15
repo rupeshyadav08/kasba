@@ -1842,10 +1842,8 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-15T09:02:19.988Z",
-    "pending": [
-      "gate-2027-exam-schedule-released-exam-on-6-7-13-14-20-21"
-    ]
+    "last": "2026-12-15T10:31:36.277Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-15",
