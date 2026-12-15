@@ -1815,7 +1815,10 @@
     "https://www.hindustantimes.com/education/news/neet-paper-leak-case-nta-lists-exam-reforms-sc-says-it-must-not-remain-on-paper-101797310072004.html": "2026-12-15",
     "https://www.hindustantimes.com/education/board-exams/jkbose-class-10th-result-2026-declared-at-jkbose-jk-gov-in-direct-link-to-check-scorecards-here-101797312400700.html": "2026-12-15",
     "https://www.hindustantimes.com/education/competitive-exams/cuet-pg-2027-registration-soon-nta-advises-candidates-to-update-aadhaar-details-at-digilocker-101797316113408.html": "2026-12-15",
-    "https://www.goodreturns.in/news/nagaland-state-dear-lottery-result-today-14-12-2026-1pm-6pm-8pm-monday-lottery-sambad-live-winners-1553567.html": "2026-12-15"
+    "https://www.goodreturns.in/news/nagaland-state-dear-lottery-result-today-14-12-2026-1pm-6pm-8pm-monday-lottery-sambad-live-winners-1553567.html": "2026-12-15",
+    "https://www.hindustantimes.com/education/employment-news/bank-of-maharashtra-generalist-officer-recruitment-2026-apply-for-500-posts-at-bankofmaharashtrabankin-101797322693604.html": "2026-12-15",
+    "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/notice_10.pdf": "2026-12-15",
+    "https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2015-12-2026.pdf": "2026-12-15"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1838,12 +1841,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-15T08:01:38.307Z",
+    "last": "2026-12-15T09:02:19.988Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-15",
-    "count": 68,
-    "reports": 66
+    "count": 70,
+    "reports": 67
   }
 }
