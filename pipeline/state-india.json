@@ -1813,7 +1813,8 @@
     "https://www.thehindu.com/news/national/kerala/adgp-p-vijayan-vows-action-on-fake-sabarimala-virtual-queue-tickets/article71810657.ece": "2026-12-15",
     "https://www.hindustantimes.com/education/news/allahabad-hc-stays-single-bench-order-directing-re-exam-in-uppsc-recruitment-matter-101797308875772.html": "2026-12-15",
     "https://www.hindustantimes.com/education/news/neet-paper-leak-case-nta-lists-exam-reforms-sc-says-it-must-not-remain-on-paper-101797310072004.html": "2026-12-15",
-    "https://www.hindustantimes.com/education/board-exams/jkbose-class-10th-result-2026-declared-at-jkbose-jk-gov-in-direct-link-to-check-scorecards-here-101797312400700.html": "2026-12-15"
+    "https://www.hindustantimes.com/education/board-exams/jkbose-class-10th-result-2026-declared-at-jkbose-jk-gov-in-direct-link-to-check-scorecards-here-101797312400700.html": "2026-12-15",
+    "https://www.hindustantimes.com/education/competitive-exams/cuet-pg-2027-registration-soon-nta-advises-candidates-to-update-aadhaar-details-at-digilocker-101797316113408.html": "2026-12-15"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1837,11 +1838,13 @@
   ],
   "deploy": {
     "last": "2026-12-15T06:31:40.504Z",
-    "pending": []
+    "pending": [
+      "cuet-pg-2027-registration-soon-nta-advises-candidates-to"
+    ]
   },
   "daily": {
     "date": "2026-12-15",
-    "count": 66,
-    "reports": 65
+    "count": 67,
+    "reports": 66
   }
 }
