@@ -5406,7 +5406,15 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349664": "2026-12-15",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349663": "2026-12-15",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349662": "2026-12-15",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64195": "2026-12-15"
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64195": "2026-12-15",
+    "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac#gcb3ja": "2026-12-15",
+    "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac#14a3xs5": "2026-12-15",
+    "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc#pb4q85": "2026-12-15",
+    "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc#9fniu6": "2026-12-15",
+    "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc#1y8jkp1": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349674": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349681": "2026-12-15",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64196": "2026-12-15"
   },
   "telegramOffset": 406796360,
   "deploy": {
@@ -5430,7 +5438,7 @@
   ],
   "daily": {
     "date": "2026-12-15",
-    "count": 61,
-    "reports": 60
+    "count": 66,
+    "reports": 65
   }
 }
