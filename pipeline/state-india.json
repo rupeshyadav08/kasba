@@ -1819,7 +1819,9 @@
     "https://www.hindustantimes.com/education/employment-news/bank-of-maharashtra-generalist-officer-recruitment-2026-apply-for-500-posts-at-bankofmaharashtrabankin-101797322693604.html": "2026-12-15",
     "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/notice_10.pdf": "2026-12-15",
     "https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2015-12-2026.pdf": "2026-12-15",
-    "https://www.hindustantimes.com/education/competitive-exams/gate-2027-exam-schedule-released-at-gate2027-iitm-ac-in-check-exam-dates-here-101797324682240.html": "2026-12-15"
+    "https://www.hindustantimes.com/education/competitive-exams/gate-2027-exam-schedule-released-at-gate2027-iitm-ac-in-check-exam-dates-here-101797324682240.html": "2026-12-15",
+    "https://www.hindustantimes.com/education/competitive-exams/gujcet-2027-exam-to-be-held-on-march-28-registration-process-begins-on-december-16-at-gseborg-101797331511689.html": "2026-12-15",
+    "https://www.ibps.in/wp-content/uploads/Tender-for-renewal-of-RedHat-Enterprise-Linux-Server-Licenses_December-2.pdf": "2026-12-15"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1843,11 +1845,13 @@
   ],
   "deploy": {
     "last": "2026-12-15T10:31:36.277Z",
-    "pending": []
+    "pending": [
+      "gujcet-2027-exam-on-march-28-registration-from-december-16"
+    ]
   },
   "daily": {
     "date": "2026-12-15",
-    "count": 71,
-    "reports": 68
+    "count": 72,
+    "reports": 69
   }
 }
