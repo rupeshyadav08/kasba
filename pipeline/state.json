@@ -5414,11 +5414,15 @@
     "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc#1y8jkp1": "2026-12-15",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349674": "2026-12-15",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349681": "2026-12-15",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64196": "2026-12-15"
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64196": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349710": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349714": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349708": "2026-12-15",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/MTS_2026_updated%20final%20vacancy%20as%20on%2014.12.2026.pdf": "2026-12-15"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-15T04:06:12.752Z",
+    "last": "2026-12-15T07:31:53.876Z",
     "pending": []
   },
   "sources": [
@@ -5438,7 +5442,7 @@
   ],
   "daily": {
     "date": "2026-12-15",
-    "count": 66,
-    "reports": 65
+    "count": 68,
+    "reports": 66
   }
 }
