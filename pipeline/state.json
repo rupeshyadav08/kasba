@@ -5418,7 +5418,19 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349710": "2026-12-15",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349714": "2026-12-15",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349708": "2026-12-15",
-    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/MTS_2026_updated%20final%20vacancy%20as%20on%2014.12.2026.pdf": "2026-12-15"
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/MTS_2026_updated%20final%20vacancy%20as%20on%2014.12.2026.pdf": "2026-12-15",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64197": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349827": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349829": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349831": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349826": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349743": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349748": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349753": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349754": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349737": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349736": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349738": "2026-12-15"
   },
   "telegramOffset": 406796360,
   "deploy": {
@@ -5442,7 +5454,7 @@
   ],
   "daily": {
     "date": "2026-12-15",
-    "count": 68,
-    "reports": 66
+    "count": 71,
+    "reports": 68
   }
 }
