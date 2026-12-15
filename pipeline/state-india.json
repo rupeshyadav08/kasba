@@ -1753,7 +1753,22 @@
     "https://www.hindustantimes.com/sports/football/manchester-united-in-freefall-relegation-threat-grows-but-is-survival-still-within-reach-101797260038526.html": "2026-12-15",
     "https://www.hindustantimes.com/sports/football/lazio-win-rome-derby-to-extend-serie-a-lead-real-madrid-enjoy-rout-bayern-lose-again-101797215567110.html": "2026-12-15",
     "https://www.hindustantimes.com/sports/football/fc-goa-fight-back-twice-to-hold-churchill-brothers-in-thrilling-goa-derby-101797174900151.html": "2026-12-15",
-    "https://www.hindustantimes.com/sports/football/martin-odegaard-bags-brace-as-arsenal-crush-bournemouth-to-end-winless-run-101797177294330.html": "2026-12-15"
+    "https://www.hindustantimes.com/sports/football/martin-odegaard-bags-brace-as-arsenal-crush-bournemouth-to-end-winless-run-101797177294330.html": "2026-12-15",
+    "https://ntvtelugu.com/news/shubman-gill-india-vs-sri-lanka-1st-odi-loss-dew-ishan-kishan-1044766.html": "2026-12-15",
+    "https://www.manatelangana.news/telangana-breaking-news/elederl-woman-declared-dead-in-government-records-1660796": "2026-12-15",
+    "https://www.hmtvlive.com/telugu-news/mahaboobnagar/veldanda-sarpanch-performs-bhoomi-puja-for-indiramma-house-225315": "2026-12-15",
+    "https://www.eenadu.net/telugu-news/movies/mahesh-babu-and-director-rajamouli-are-teaming-up-for-the-prestigious-film-varanasi/0299/126228064": "2026-12-15",
+    "https://www.telegraphindia.com/edugraph/news/educational-institutions-to-remain-closed-today-for-guru-tegh-bahadur-shaheedi-diwas-2026/cid/2194276": "2026-12-15",
+    "https://edition.cnn.com/2026/12/14/world/live-news/g20-summit-miami-trump-doral": "2026-12-15",
+    "https://www.livemint.com/market/hong-kong-conglomerate-stocks-may-lose-steam-after-stellar-rally-11797294301067.html": "2026-12-15",
+    "https://www.livemint.com/market/oil-trades-near-four-month-low-as-glut-outweighs-hormuz-risks-11797293446467.html": "2026-12-15",
+    "https://www.livemint.com/market/emergingmarket-currencies-slip-as-fed-rate-path-boosts-dollar-11797285491645.html": "2026-12-15",
+    "https://www.livemint.com/money/why-court-ordered-refund-rs-46-984-payment-after-man-buys-sofa-in-flipkart-big-billion-sale-know-what-happened-11797272127844.html": "2026-12-15",
+    "https://www.livemint.com/money/personal-finance/icici-bank-to-end-free-insurance-inox-movie-benefits-on-select-credit-cards-from-15-december-check-affected-cards-11797267529972.html": "2026-12-15",
+    "https://www.livemint.com/money/faridabad-senior-citizen-served-it-notice-over-rs-300-cr-banking-activity-after-pan-misuse-pension-account-frozen-11797266284318.html": "2026-12-15",
+    "https://www.hindustantimes.com/technology/onehanded-reading-gaming-on-the-go-and-less-wrist-strain-these-5-compact-tablets-tick-all-the-right-boxes-101797269785438.html": "2026-12-15",
+    "https://www.hindustantimes.com/technology/5-ai-powered-smartwatches-under-10-000-that-track-overnight-sleep-recovery-morning-readiness-without-subscription-101796979282207.html": "2026-12-15",
+    "https://www.hindustantimes.com/technology/i-dont-want-another-gadget-to-charge-every-night-and-these-five-smartwatches-get-that-101796989119545.html": "2026-12-15"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1776,12 +1791,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-14T12:31:52.746Z",
+    "last": "2026-12-15T00:33:34.702Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-15",
-    "count": 20,
-    "reports": 20
+    "count": 29,
+    "reports": 29
   }
 }
