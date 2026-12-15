@@ -5430,11 +5430,27 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349754": "2026-12-15",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349737": "2026-12-15",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349736": "2026-12-15",
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349738": "2026-12-15"
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349738": "2026-12-15",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64198": "2026-12-15",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SICPO_2026_P1_Tentative_asnwer_key_15122026.pdf": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349939": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349923": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349882": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349876": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349912": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349874": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349879": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349850": "2026-12-15",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199": "2026-12-15",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0": "2026-12-15",
+    "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html": "2026-12-15",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9338-of-2026-drawn-against-avadhut-dinkar-sathe-bcsps7915k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106291.html": "2026-12-15",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9337-of-2026-drawn-against-avadhut-sathe-trading-academy-private-limited-aatca1675k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limite-_106289.html": "2026-12-15",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Dept_2026_Notice_from_SSC_WR_15142026.pdf": "2026-12-15"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-15T07:31:53.876Z",
+    "last": "2026-12-15T13:04:19.404Z",
     "pending": []
   },
   "sources": [
@@ -5454,7 +5470,7 @@
   ],
   "daily": {
     "date": "2026-12-15",
-    "count": 71,
-    "reports": 68
+    "count": 76,
+    "reports": 70
   }
 }
