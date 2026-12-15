@@ -5401,11 +5401,16 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349527": "2026-12-14",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64194": "2026-12-14",
     "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-axis-securities-limited_106279.html": "2026-12-14",
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349656": "2026-12-15"
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349656": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349665": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349664": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349663": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349662": "2026-12-15",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64195": "2026-12-15"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-14T17:41:25.808Z",
+    "last": "2026-12-15T04:06:12.752Z",
     "pending": []
   },
   "sources": [
@@ -5425,7 +5430,7 @@
   ],
   "daily": {
     "date": "2026-12-15",
-    "count": 44,
-    "reports": 44
+    "count": 61,
+    "reports": 60
   }
 }
