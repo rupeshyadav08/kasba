@@ -1854,7 +1854,19 @@
     "https://www.livemint.com/market/commodities/gold-rises-as-oil-retreats-and-traders-weigh-rate-hike-outlook-11797373104519.html": "2026-12-16",
     "https://www.livemint.com/money/personal-finance/ujjivan-sfb-raises-fd-rates-to-8-20-city-union-bank-offers-up-to-7-80-check-latest-fd-rates-and-tenures-11797359170967.html": "2026-12-16",
     "https://www.livemint.com/money/advance-tax-interest-why-1-in-3-taxpayers-paid-extra-who-is-liable-and-what-are-the-due-dates-11797351658235.html": "2026-12-16",
-    "https://www.livemint.com/money/personal-finance/bima-sugam-goes-live-with-motor-insurance-how-it-works-what-policies-it-offers-and-what-vehicle-owners-need-to-know-11797352859022.html": "2026-12-16"
+    "https://www.livemint.com/money/personal-finance/bima-sugam-goes-live-with-motor-insurance-how-it-works-what-policies-it-offers-and-what-vehicle-owners-need-to-know-11797352859022.html": "2026-12-16",
+    "https://kannada.asianetnews.com/cricket-sports/michael-clarke-questions-mitchell-marsh-8-4-million-psl-deal-payment-hyderabad-kingsmen-san/articleshow-c45xofu": "2026-12-16",
+    "https://www.sakshi.com/telugu-news/national/imd-el-nino-may-persist-till-may-normal-above-normal-monsoon-likely-2027-imd": "2026-12-16",
+    "https://www.eenadu.net/telugu-news/telangana/jio-introduces-smart-school-programme-in-telangana/1801/126228390": "2026-12-16",
+    "https://www.dinamalar.com/news/sports-cricket/check-for-gambhir-controversy-bcci-hits-back/4402787": "2026-12-16",
+    "https://www.thehindu.com/news/national/thirupparankundram-temple-lamp-lighting-supreme-court-contempt-case-live-updates-madurai-december-15-2026/article71816645.ece": "2026-12-16",
+    "https://www.thehindu.com/elections/uttar-pradesh-assembly/sp-to-launch-website-exposing-alleged-eci-bjp-nexus-on-wednesday-akhilesh-yadav/article71817443.ece": "2026-12-16",
+    "https://www.livemint.com/market/stock-market-news/hfcl-demerger-impact-shareholders-share-price-11797335536369.html": "2026-12-16",
+    "https://www.livemint.com/market/stock-market-news/sebi-chairman-tuhin-kanta-pandey-interview-tata-steel-apl-apollo-deal-11797248216669.html": "2026-12-16",
+    "https://www.livemint.com/market/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation-11797380518240.html": "2026-12-16",
+    "https://www.hindustantimes.com/technology/planning-a-winter-road-trip-5-high-battery-bluetooth-speakers-id-consider-buying-for-outdoor-music-101797267339249.html": "2026-12-16",
+    "https://www.hindustantimes.com/technology/a-43-inch-tv-can-be-a-smart-living-room-upgrade-and-these-models-are-worth-considering-101797311181648.html": "2026-12-16",
+    "https://www.hindustantimes.com/technology/your-dashcam-should-capture-more-than-the-road-these-five-gps-enabled-4k-models-try-to-101797241246318.html": "2026-12-16"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1878,11 +1890,20 @@
   ],
   "deploy": {
     "last": "2026-12-16T00:08:13.030Z",
-    "pending": []
+    "pending": [
+      "michael-clarke-warns-players-leaving-ipl-for-psl-check-if",
+      "2027-monsoon-imd-expects-normal-or-above-normal-rainfall",
+      "jio-smart-school-launched-in-telangana-classes-and",
+      "gautam-gambhir-row-bcci-issues-15-rules-for-press",
+      "thirupparankundram-deepam-row-supreme-court-questions-tamil",
+      "up-voter-list-8-72-lakh-people-with-multiple-voter-ids",
+      "sebi-chairman-says-deals-designed-to-evade-minority-votes",
+      "gold-steadies-as-traders-weigh-lower-oil-and-sticky-us"
+    ]
   },
   "daily": {
     "date": "2026-12-16",
-    "count": 23,
-    "reports": 20
+    "count": 31,
+    "reports": 28
   }
 }
