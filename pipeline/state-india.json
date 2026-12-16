@@ -1927,7 +1927,8 @@
     "https://www.hindustantimes.com/education/news/assam-govt-partners-with-physicswallah-to-provide-neet-jee-and-board-exam-coaching-to-classes-9-12-students-101797404447237.html": "2026-12-16",
     "https://www.livemint.com/market/stock-market-news/multibagger-stock-shukra-medtech-sets-board-meeting-date-to-declare-bonus-shares-50-dividend-11797404223341.html": "2026-12-16",
     "https://www.hindustantimes.com/education/employment-news/eastern-railway-apprentice-recruitment-2026-apply-for-3304-posts-at-rrcer-org-details-here-101797407447395.html": "2026-12-16",
-    "https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2016-12-2026.pdf": "2026-12-16"
+    "https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2016-12-2026.pdf": "2026-12-16",
+    "https://www.hindustantimes.com/education/competitive-exams/comedk-uget-2027-exam-date-announced-to-be-held-in-may-check-notice-here-101797412433231.html": "2026-12-16"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1951,11 +1952,13 @@
   ],
   "deploy": {
     "last": "2026-12-16T09:31:37.891Z",
-    "pending": []
+    "pending": [
+      "comedk-uget-2027-exam-on-8-may-180-questions"
+    ]
   },
   "daily": {
     "date": "2026-12-16",
-    "count": 71,
-    "reports": 68
+    "count": 72,
+    "reports": 69
   }
 }
