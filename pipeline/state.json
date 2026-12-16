@@ -5486,11 +5486,39 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350139": "2026-12-16",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64203": "2026-12-16",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350148": "2026-12-16",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202": "2026-12-16"
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202": "2026-12-16",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64205": "2026-12-16",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64204": "2026-12-16",
+    "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350468": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350414": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350513": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350400": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350444": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350494": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350470": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350498": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350474": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350413": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350355": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350511": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350469": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350359": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350387": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350363": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350323": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350285": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350434": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350370": "2026-12-16",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206": "2026-12-16",
+    "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html": "2026-12-16",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-aagci9545k-in-the-matter-of-investowryght-research-analytics-pri-_106307.html": "2026-12-16",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9339-of-2026-drawn-against-gouri-avadhut-sathe-biups6942q-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106305.html": "2026-12-16",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9321-of-2026-drawn-against-natasha-sinha-aaups3146b-in-the-matter-of-mideast-integrated-steel-limited-misl-_106303.html": "2026-12-16"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-15T21:50:55.523Z",
+    "last": "2026-12-16T13:35:04.428Z",
     "pending": []
   },
   "sources": [
@@ -5510,7 +5538,7 @@
   ],
   "daily": {
     "date": "2026-12-16",
-    "count": 68,
-    "reports": 65
+    "count": 75,
+    "reports": 69
   }
 }
