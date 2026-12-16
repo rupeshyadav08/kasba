@@ -1924,7 +1924,8 @@
     "https://www.hindustantimes.com/education/board-exams/ubse-datesheet-2027-uttarakhand-board-class-10-12-timetable-released-at-ubse-uk-gov-in-check-dates-here-101797400347789.html": "2026-12-16",
     "https://www.hindustantimes.com/education/exam-results/clat-2027-result-live-updates-consortium-of-nlus-ug-pg-scorecard-final-answer-key-cutoff-link-consortiumofnlusacin-101797396779741.html": "2026-12-16",
     "https://law.careers360.com/articles/clat-2027-results-ug-pg-date-live-updates": "2026-12-16",
-    "https://www.hindustantimes.com/education/news/assam-govt-partners-with-physicswallah-to-provide-neet-jee-and-board-exam-coaching-to-classes-9-12-students-101797404447237.html": "2026-12-16"
+    "https://www.hindustantimes.com/education/news/assam-govt-partners-with-physicswallah-to-provide-neet-jee-and-board-exam-coaching-to-classes-9-12-students-101797404447237.html": "2026-12-16",
+    "https://www.livemint.com/market/stock-market-news/multibagger-stock-shukra-medtech-sets-board-meeting-date-to-declare-bonus-shares-50-dividend-11797404223341.html": "2026-12-16"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1947,14 +1948,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-16T07:01:41.295Z",
-    "pending": [
-      "assam-32-000-government-school-students-to-get-neet-jee-and"
-    ]
+    "last": "2026-12-16T08:01:48.995Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-16",
-    "count": 69,
-    "reports": 66
+    "count": 70,
+    "reports": 67
   }
 }
