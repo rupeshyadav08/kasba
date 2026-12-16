@@ -5515,11 +5515,24 @@
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-aagci9545k-in-the-matter-of-investowryght-research-analytics-pri-_106307.html": "2026-12-16",
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9339-of-2026-drawn-against-gouri-avadhut-sathe-biups6942q-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106305.html": "2026-12-16",
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9321-of-2026-drawn-against-natasha-sinha-aaups3146b-in-the-matter-of-mideast-integrated-steel-limited-misl-_106303.html": "2026-12-16",
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350518": "2026-12-16"
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350518": "2026-12-16",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/Results/SSA%20DoPT%20LDCE%202025%20CBE%20Writeup.pdf": "2026-12-16",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SSA%20LDCE%202025%20CBE%20Writeup_16122026.pdf": "2026-12-16",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/Results/CHTE2025_ROLL_14122026.pdf": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350535": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350552": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350545": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350575": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350534": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350570": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350536": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350548": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350540": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350533": "2026-12-16"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-16T13:35:04.428Z",
+    "last": "2026-12-16T15:04:17.703Z",
     "pending": []
   },
   "sources": [
@@ -5539,7 +5552,7 @@
   ],
   "daily": {
     "date": "2026-12-16",
-    "count": 75,
+    "count": 81,
     "reports": 69
   }
 }
