@@ -5483,7 +5483,10 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350137": "2026-12-16",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350138": "2026-12-16",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350144": "2026-12-16",
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350139": "2026-12-16"
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350139": "2026-12-16",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64203": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350148": "2026-12-16",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202": "2026-12-16"
   },
   "telegramOffset": 406796360,
   "deploy": {
@@ -5507,7 +5510,7 @@
   ],
   "daily": {
     "date": "2026-12-16",
-    "count": 63,
-    "reports": 60
+    "count": 68,
+    "reports": 65
   }
 }
