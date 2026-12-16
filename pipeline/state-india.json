@@ -1925,7 +1925,9 @@
     "https://www.hindustantimes.com/education/exam-results/clat-2027-result-live-updates-consortium-of-nlus-ug-pg-scorecard-final-answer-key-cutoff-link-consortiumofnlusacin-101797396779741.html": "2026-12-16",
     "https://law.careers360.com/articles/clat-2027-results-ug-pg-date-live-updates": "2026-12-16",
     "https://www.hindustantimes.com/education/news/assam-govt-partners-with-physicswallah-to-provide-neet-jee-and-board-exam-coaching-to-classes-9-12-students-101797404447237.html": "2026-12-16",
-    "https://www.livemint.com/market/stock-market-news/multibagger-stock-shukra-medtech-sets-board-meeting-date-to-declare-bonus-shares-50-dividend-11797404223341.html": "2026-12-16"
+    "https://www.livemint.com/market/stock-market-news/multibagger-stock-shukra-medtech-sets-board-meeting-date-to-declare-bonus-shares-50-dividend-11797404223341.html": "2026-12-16",
+    "https://www.hindustantimes.com/education/employment-news/eastern-railway-apprentice-recruitment-2026-apply-for-3304-posts-at-rrcer-org-details-here-101797407447395.html": "2026-12-16",
+    "https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2016-12-2026.pdf": "2026-12-16"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1949,11 +1951,13 @@
   ],
   "deploy": {
     "last": "2026-12-16T08:01:48.995Z",
-    "pending": []
+    "pending": [
+      "eastern-railway-apprentice-recruitment-2026-apply-for-3304"
+    ]
   },
   "daily": {
     "date": "2026-12-16",
-    "count": 70,
-    "reports": 67
+    "count": 71,
+    "reports": 68
   }
 }
