@@ -5475,7 +5475,15 @@
     "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0": "2026-12-15",
     "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0": "2026-12-15",
     "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0": "2026-12-15",
-    "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html": "2026-12-15"
+    "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html": "2026-12-15",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350142": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350140": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350141": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350143": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350137": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350138": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350144": "2026-12-16",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350139": "2026-12-16"
   },
   "telegramOffset": 406796360,
   "deploy": {
@@ -5499,7 +5507,7 @@
   ],
   "daily": {
     "date": "2026-12-16",
-    "count": 48,
-    "reports": 45
+    "count": 63,
+    "reports": 60
   }
 }
