@@ -8,10 +8,10 @@ official: [{"label": "India Meteorological Department (IMD)", "url": "https://ma
 steps: ["See your district's warning on mausam.imd.gov.in or the Mausam app.", "Yellow: be aware, orange: be prepared, red: take action (most severe).", "In dense fog, check your train or flight status before leaving; for trains call 139 or use NTES.", "Drive slowly with fog lights on; elderly people and children should stay warm in a cold wave."]
 faq: [{"q": "What do IMD's alert colours mean?", "a": "Yellow: watch the weather, orange: be prepared, red: take protective action at once."}, {"q": "Where can I see my district's alert?", "a": "District-wise warnings are on mausam.imd.gov.in and in the Mausam mobile app."}, {"q": "How do I check a train's status in fog?", "a": "Call 139 or check the latest timing on the railways' NTES app or website."}]
 order: 46
-updated: "2026-12-14"
-now: "According to the IMD bulletin of 14 December 2026, dense to very dense fog will persist over Punjab, Haryana, Chandigarh and Delhi during 14-16 December. West UP may see very dense fog on 16-17 December and dense fog from 14-19 December, while Bihar will have dense fog during 14-16 December. Visibility fell to 20 m in Azamgarh on 14 December, and cold day conditions are likely in east UP."
-nowFacts: ["Dense to very dense fog over Punjab, Haryana, Chandigarh and Delhi during 14-16 December (IMD)","Very dense fog over west UP on 16-17 December, dense fog during 14-19 December (IMD)","Dense fog over Bihar during 14-16 December (IMD)","Visibility 20 m in Azamgarh, 150 m in Aligarh and 180 m in Meerut on 14 December 2026","Cold day conditions likely in east UP on 14 December"]
-nowStory: "imd-alert-dense-fog-in-up-bihar-delhi-for-5-days-cold-days"
+updated: "2026-12-16"
+now: "The IMD expects rain or snow in Jammu and Kashmir, Ladakh, Himachal and Uttarakhand from 16 December. Dense to very dense fog is warned for many parts of north India till 19 December, with very dense fog likely in west UP on 16-17 December. A weak western disturbance may affect the region from 16 December, and a second from 18 December."
+nowFacts: ["Rain and snow likely at many places in Jammu and Kashmir and Ladakh on 16 December (IMD)","Himachal Pradesh may see rain or snow at scattered places from 16 to 21 December","Uttarakhand may see rain or snowfall around 16-17 December and again between 19 and 21 December","Dense to very dense fog warning for many parts of north India from 15 to 19 December","Weak western disturbance from 16 December, second expected from 18 December"]
+nowStory: "rain-and-snow-alert-weather-to-change-in-hills-from-16"
 ---
 
 From December to January, **dense fog** and **cold waves** are common in north India. The IMD issues district-wise **yellow, orange and red** warnings.
