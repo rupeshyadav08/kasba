@@ -1907,7 +1907,18 @@
     "https://www.thehindu.com/news/cities/chennai/vandalur-zoos-seven-year-old-white-tiger-nilavan-dies/article71818469.ece": "2026-12-16",
     "https://www.eenadu.net/telugu-news/telangana/general/1899/126229004": "2026-12-16",
     "https://www.hindustantimes.com/business/tariff-edge-puts-indian-textiles-and-apparels-on-stronger-footing-in-us-101797386000290.html": "2026-12-16",
-    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-hdfc-bank-groww-maruti-suzuki-shares-in-focus-on-wednesday-december-16-full-list-here-11797384943801.html": "2026-12-16"
+    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-hdfc-bank-groww-maruti-suzuki-shares-in-focus-on-wednesday-december-16-full-list-here-11797384943801.html": "2026-12-16",
+    "https://www.tbsnews.net/bangla/video/news-details-579106": "2026-12-16",
+    "https://www.telegraphindia.com/edugraph/news/iit-madras-announces-gate-2027-exam-dates-for-all-papers-check-subject-wise-schedule/cid/2194457": "2026-12-16",
+    "https://www.washingtonpost.com/weather/2026/12/15/this-year-winter-florida-wont-be-same/": "2026-12-16",
+    "https://www.tbsnews.net/bangla/bangladesh/news-details-579091": "2026-12-16",
+    "https://bdnews24.com/bangladesh/1wju114aw8": "2026-12-16",
+    "https://www.vogue.in/content/isha-ambani-paired-her-pink-one-shoulder-sari-gown-with-matching-earrings-from-her-mothers-collection": "2026-12-16",
+    "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-inaugurates-100th-music-festival-of-music-academy/article71819254.ece": "2026-12-16",
+    "https://www.amarujala.com/haryana/kaithal/five-day-film-festival-begins-under-the-beti-bachao-beti-padhao-save-the-daughter-educate-the-daughter-scheme-kaithal-news-c-245-1-kht1014-159291-2026-12-16": "2026-12-16",
+    "https://www.ndtv.com/world-news/india-to-buy-most-of-its-coal-from-us-trumps-big-500-billion-trade-claim-12470218": "2026-12-16",
+    "https://www.visualcapitalist.com/ranked-the-worlds-highest-and-lowest-unemployment-rates-by-city/": "2026-12-16",
+    "https://www.hindustantimes.com/entertainment/bollywood/priyanka-chopra-cheers-as-pranav-bhasins-we-were-here-makes-it-to-oscars-2027-shortlist-101797385268908.html": "2026-12-16"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1930,24 +1941,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-16T01:34:58.467Z",
-    "pending": [
-      "mohammed-siraj-s-continued-absence-morne-morkel-says-i-want",
-      "marcus-stoinis-out-of-bbl16-with-hamstring-injury",
-      "shah-rukh-khan-s-king-trailer-released-telugu-media-reports",
-      "india-vs-sri-lanka-2nd-odi-team-india-arrives-in-bengaluru",
-      "delhi-temperature-minimum-6-8-c-fog-and-cold-day-conditions",
-      "supriya-sule-s-third-front-proposal-draws-objection-from-ncp",
-      "chhattisgarh-assembly-vandalised-as-adivasi-protesters",
-      "oneplus-turbo-7-to-pack-10-000mah-battery-launches-17",
-      "white-tiger-nilavan-dies-at-vandalur-zoo-in-chennai",
-      "indian-textiles-and-apparel-get-a-tariff-edge-in-the-us",
-      "stocks-to-watch-on-16-december-hdfc-bank-maruti-suzuki-in"
-    ]
+    "last": "2026-12-16T03:02:34.034Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-16",
-    "count": 59,
-    "reports": 56
+    "count": 63,
+    "reports": 60
   }
 }
