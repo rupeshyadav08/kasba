@@ -1918,7 +1918,8 @@
     "https://www.amarujala.com/haryana/kaithal/five-day-film-festival-begins-under-the-beti-bachao-beti-padhao-save-the-daughter-educate-the-daughter-scheme-kaithal-news-c-245-1-kht1014-159291-2026-12-16": "2026-12-16",
     "https://www.ndtv.com/world-news/india-to-buy-most-of-its-coal-from-us-trumps-big-500-billion-trade-claim-12470218": "2026-12-16",
     "https://www.visualcapitalist.com/ranked-the-worlds-highest-and-lowest-unemployment-rates-by-city/": "2026-12-16",
-    "https://www.hindustantimes.com/entertainment/bollywood/priyanka-chopra-cheers-as-pranav-bhasins-we-were-here-makes-it-to-oscars-2027-shortlist-101797385268908.html": "2026-12-16"
+    "https://www.hindustantimes.com/entertainment/bollywood/priyanka-chopra-cheers-as-pranav-bhasins-we-were-here-makes-it-to-oscars-2027-shortlist-101797385268908.html": "2026-12-16",
+    "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-rollout-of-digital-systems-for-sabarimala-virtual-queue-module-562578": "2026-12-16"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1941,12 +1942,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-16T03:02:34.034Z",
+    "last": "2026-12-16T05:01:56.816Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-16",
-    "count": 63,
-    "reports": 60
+    "count": 64,
+    "reports": 61
   }
 }
