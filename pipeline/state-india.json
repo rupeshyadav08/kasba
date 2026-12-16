@@ -1888,7 +1888,18 @@
     "https://www.tamilmurasu.com.sg/tamilnadu/fake-educational-certificate-allegation-court-issues-order-minister": "2026-12-16",
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-16-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cu-11797381844466.html": "2026-12-16",
     "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-16-december-from-marketsmith-india-11797382368730.html": "2026-12-16",
-    "https://www.livemint.com/money/personal-finance/mutual-fund-sip-after-investor-s-death-what-happens-to-future-instalments-and-existing-investments-expert-explains-11797345699767.html": "2026-12-16"
+    "https://www.livemint.com/money/personal-finance/mutual-fund-sip-after-investor-s-death-what-happens-to-future-instalments-and-existing-investments-expert-explains-11797345699767.html": "2026-12-16",
+    "https://www.hindutamil.in/news/astrology/daily-horoscope/daily-horoscope-326": "2026-12-16",
+    "https://starnews.com.bd/country/31448/accused-in-18-cases-allegedly-snatched-from-db-police-in-cumillas-brahmanpara.html": "2026-12-16",
+    "https://www.ap7am.com/en/141496/i-want-to-protect-miyan-morne-morkel-explains-mohammed-sirajs-continued-absence": "2026-12-16",
+    "https://www.manoramaonline.com/district-news/kottayam/2026/12/14/ernakulam-kottayam-memu-train-update.html": "2026-12-16",
+    "https://www.sakshi.com/telugu-news/bhadradri/2988519": "2026-12-16",
+    "https://www.aajtak.in/sports/cricket/story/marcus-stoinis-is-out-for-all-of-bbl-16-with-a-hamstring-injury-as-multiple-injuries-ravage-the-club-aksp-dskc-2722524-2026-12-15": "2026-12-16",
+    "https://www.eenadu.net/telugu-news/movies/king-shahrukh-khan-trailer-released/0299/126228622": "2026-12-16",
+    "https://kannada.asianetnews.com/bengaluru-urban/ind-vs-sl-2nd-odi-virat-kohli-rohit-sharma-arrive-in-bengaluru-ahead-of-chinnaswamy-clash/articleshow-qm5hfcg": "2026-12-16",
+    "https://www.downtoearth.org.in/climate-change/daily-weather-tracker-fresh-snowfall-forecast-in-himalayas-as-cold-wave-and-fog-grip-northern-india": "2026-12-16",
+    "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-16-december-11797383668250.html": "2026-12-16",
+    "https://www.livemint.com/money/personal-finance/sgb-2020-21-series-iii-gold-bond-investors-to-gain-up-to-173-as-rbi-announces-premature-redemption-11797381060586.html": "2026-12-16"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1912,11 +1923,17 @@
   ],
   "deploy": {
     "last": "2026-12-16T01:34:58.467Z",
-    "pending": []
+    "pending": [
+      "mohammed-siraj-s-continued-absence-morne-morkel-says-i-want",
+      "marcus-stoinis-out-of-bbl16-with-hamstring-injury",
+      "shah-rukh-khan-s-king-trailer-released-telugu-media-reports",
+      "india-vs-sri-lanka-2nd-odi-team-india-arrives-in-bengaluru",
+      "delhi-temperature-minimum-6-8-c-fog-and-cold-day-conditions"
+    ]
   },
   "daily": {
     "date": "2026-12-16",
-    "count": 48,
-    "reports": 45
+    "count": 52,
+    "reports": 49
   }
 }
