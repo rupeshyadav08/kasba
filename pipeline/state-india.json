@@ -1979,7 +1979,17 @@
     "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-2nd-test-1528712/match-preview": "2026-12-17",
     "https://www.livemint.com/news/india/cm-kamal-yojana-up-withholds-salaries-of-30-employees-over-registration-delays-suspends-village-panchayat-officer-11797410004769.html": "2026-12-17",
     "https://www.dinamani.com/sports/cricket/2026/Dec/16/at-39-years-230-days-rohit-sharma-becomes-oldest-player-to-hit-back-to-back-odi-hundreds": "2026-12-17",
-    "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html": "2026-12-17"
+    "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html": "2026-12-17",
+    "https://www.violanation.com/fiorentina-match-coverage/23433/napoli-fiorentina-lineups-how-to-watch-online-stream": "2026-12-17",
+    "https://telugu.samayam.com/andhra-pradesh/news/andhra-pradesh-r-and-b-department-secretary-kona-sasidhar-on-tirupati-puri-vande-bharat-sleeper-train-in-collectors-meeting/articleshow/136779224.cms": "2026-12-17",
+    "https://www.bhaskar.com/sports/cricket/news/steve-smith-captain-adelaide-test-pat-cummins-injury-update-140000695.html": "2026-12-17",
+    "https://www.polimernews.com/indianews/possibility-of-severe-heatwaves-in-india-next-year-12915108": "2026-12-17",
+    "https://www.dinamani.com/sports/cricket/2026/Dec/16/ipl-auction-csk-buys-prashant-veerwho-was-released-for-rs-1420-crorefor-rs-30-lakh": "2026-12-17",
+    "https://www.espn.com/cricket/story/_/id/50803822/aus-vs-nz-2nd-tets-20260-27-new-zealand-bat-first-play-four-quicks-swepson-neser-australia": "2026-12-17",
+    "https://basketnews.com/news-261391-steve-kerr-gives-critical-steph-curry-update-after-new-alarming-injury-for-warriors.html": "2026-12-17",
+    "https://www.bbc.com/sport/cricket/live/cmzx972gz579t": "2026-12-17",
+    "https://www.hindustantimes.com/entertainment/bollywood/medha-rana-says-bollywood-parties-dont-help-actors-get-work-admits-feeling-disconnected-as-an-outsider-at-award-events-101797413886395.html": "2026-12-17",
+    "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-17-december-from-marketsmith-india-11797466677481.html": "2026-12-17"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2003,11 +2013,18 @@
   ],
   "deploy": {
     "last": "2026-12-17T00:32:58.283Z",
-    "pending": []
+    "pending": [
+      "napoli-vs-fiorentina-fiorentina-reach-coppa-italia-quarter",
+      "vande-bharat-sleeper-tirupati-puri-route-raised-at",
+      "new-zealand-vs-australia-cummins-out-of-adelaide-test-smith",
+      "india-weather-imd-sees-above-normal-winter-temperatures",
+      "ipl-mini-auction-csk-buy-prashant-veer-for-30-lakh",
+      "mitchell-swepson-in-focus-as-australia-plan-spin-options"
+    ]
   },
   "daily": {
     "date": "2026-12-17",
-    "count": 34,
-    "reports": 34
+    "count": 39,
+    "reports": 39
   }
 }
