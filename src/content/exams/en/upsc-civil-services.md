@@ -8,10 +8,10 @@ official: [{"label": "Union Public Service Commission (UPSC)", "url": "https://u
 steps: ["Open the official site upsc.gov.in.", "In \"What's New\" or the Examination section, open the latest notice for your exam.", "Search for your roll number or name in the result PDF.", "To apply, register on UPSC's online application portal."]
 faq: [{"q": "How many stages does the Civil Services exam have?", "a": "Three: the Preliminary exam, the Main exam and the Personality Test (interview)."}, {"q": "Who can take the Civil Services exam?", "a": "Graduates of a recognised university. Age limits and the number of attempts are given in the notification."}, {"q": "Where is the UPSC result published?", "a": "On upsc.gov.in as a PDF list. PIB also issues a release for the final result."}]
 order: 23
-updated: "2026-12-14"
-now: "UPSC has invited applications for direct recruitment to various posts in the Government of India under Advertisement 15/2026 — apply online at upsconline.nic.in from 12 December 2026 to 15 January 2027. The UPSC EPFO APFC exam 2026 admit card is out; download your call letter from the official UPSC website. ESIC has invited applications for 871 Insurance Medical Officer posts — apply at esic.gov.in by 1 February 2027."
-nowFacts: ["UPSC Recruitment Advertisement 15/2026: apply from 12 December 2026 to 15 January 2027","Application portal: upsconline.nic.in; detailed advertisement on upsc.gov.in","UPSC EPFO APFC 2026: admit card out, download call letter from UPSC website","ESIC IMO: 871 posts, last date to apply 1 February 2027","ESIC eligibility: name on UPSC CMSE-2025 list, maximum age 35 years; apply at esic.gov.in"]
-nowStory: "upsc-recruitment-2026-advertisement-15-2026-apply-by-15"
+updated: "2026-12-17"
+now: "UPSC has released the Engineering Services 2026 result — 469 candidates have been recommended for appointment, of whom 117 have provisional candidature and 128 are on the consolidated reserve list. Separately, apply under UPSC Recruitment Advertisement 15/2026 at upsconline.nic.in by 15 January 2027. ESIC is accepting applications for 871 Insurance Medical Officer posts at esic.gov.in until 1 February 2027."
+nowFacts: ["UPSC Engineering Services 2026 result out: 469 candidates recommended","Civil 216, Mechanical 84, Electrical 64, Electronics and Telecommunication 105 candidates","Candidature of 117 candidates provisional; consolidated reserve list of 128","UPSC Recruitment Advertisement 15/2026: apply by 15 January 2027 at upsconline.nic.in","ESIC IMO: 871 posts, last date 1 February 2027, apply at esic.gov.in"]
+nowStory: "upsc-engineering-services-2026-469-candidates-recommended"
 ---
 
 The **Union Public Service Commission (UPSC)** holds the Civil Services Examination every year to recruit for the IAS, IPS, IFS and other central services. It has three stages: prelims, mains and interview.
