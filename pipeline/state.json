@@ -5610,14 +5610,19 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351127": "2026-12-17",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351128": "2026-12-17",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351137": "2026-12-17",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-account-and-mutual-fund-folio-s-15932-of-2026-dated-december-14-2026-against-manish-mishra-pan-amppm6823l-anshu-mishra-pan-bmips3480h-dipak-dwiwedi-pan-atdpd4-_106351.html": "2026-12-17"
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-account-and-mutual-fund-folio-s-15932-of-2026-dated-december-14-2026-against-manish-mishra-pan-amppm6823l-anshu-mishra-pan-bmips3480h-dipak-dwiwedi-pan-atdpd4-_106351.html": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351175": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351157": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351153": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351171": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351174": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351146": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351173": "2026-12-17"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-17T13:37:29.733Z",
-    "pending": [
-      "upsc-engineering-services-2026-469-candidates-recommended"
-    ]
+    "last": "2026-12-17T18:42:36.115Z",
+    "pending": []
   },
   "sources": [
     "pib-hi",
@@ -5635,8 +5640,8 @@
     "cag"
   ],
   "daily": {
-    "date": "2026-12-17",
-    "count": 80,
-    "reports": 69
+    "date": "2026-12-18",
+    "count": 1,
+    "reports": 0
   }
 }
