@@ -2000,7 +2000,18 @@
     "https://www.hindustantimes.com/entertainment/bollywood/ananya-panday-gushes-over-suhana-khan-big-screen-debut-with-king-call-me-bae-season-2-why-she-no-longer-worries-about-public-opinion-prime-video-101797415318590.html": "2026-12-17",
     "https://www.livemint.com/market/india-tech-s-widest-lead-in-asia-since-2000-faces-accenture-test-11797470869798.html": "2026-12-17",
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-17-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cu-11797468273993.html": "2026-12-17",
-    "https://www.livemint.com/market/ipo/indias-2027-ipo-queue-five-big-names-investors-will-be-watching-11797421750296.html": "2026-12-17"
+    "https://www.livemint.com/market/ipo/indias-2027-ipo-queue-five-big-names-investors-will-be-watching-11797421750296.html": "2026-12-17",
+    "https://kannada.asianetnews.com/karnataka-districts/karnataka-ias-transfer-rohini-sindhuri-among-7-senior-ias-officers-transferred/articleshow-z8ddohl": "2026-12-17",
+    "https://www.etvbharat.com/kn/sports/rr-buys-bangladesh-pacer-nahid-rana-for-15-crore-at-ipl-auction-kas26121606836": "2026-12-17",
+    "https://www.thewall.in/international-news/sheikh-hasina-second-telephone-interview-the-wall-awami-league/tid/212079": "2026-12-17",
+    "https://www.eenadu.net/breaking-news/426014522": "2026-12-17",
+    "https://www.nytimes.com/2026/12/14/us/campbells-cream-of-onion-soup-discontinued.html": "2026-12-17",
+    "https://www.equitymaster.com/detail.asp?date=12/15/2026&story=6&title=Carlsberg-India-IPO-5-Things-to-Know-Before-Investing-in-the-IPO": "2026-12-17",
+    "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/": "2026-12-17",
+    "https://www.jagran.com/business/personal-finance-irdai-rules-what-if-your-insurance-company-goes-bankrupt-40470844.html": "2026-12-17",
+    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-jio-financial-hindalco-maruti-suzuki-shares-in-focus-on-thursday-dec-17-full-list-here-11797471172790.html": "2026-12-17",
+    "https://www.livemint.com/money/personal-finance/flight-cancellations-travel-insurance-claims-indigo-11797400075460.html": "2026-12-17",
+    "https://www.hindustantimes.com/technology/car-fog-lamps-10-led-options-with-different-designs-colours-and-lighting-technologies-for-cars-suvs-and-trucks-101797337325139.html": "2026-12-17"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2023,19 +2034,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-17T00:32:58.283Z",
-    "pending": [
-      "napoli-vs-fiorentina-fiorentina-reach-coppa-italia-quarter",
-      "vande-bharat-sleeper-tirupati-puri-route-raised-at",
-      "new-zealand-vs-australia-cummins-out-of-adelaide-test-smith",
-      "india-weather-imd-sees-above-normal-winter-temperatures",
-      "ipl-mini-auction-csk-buy-prashant-veer-for-30-lakh",
-      "mitchell-swepson-in-focus-as-australia-plan-spin-options"
-    ]
+    "last": "2026-12-17T02:03:33.900Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-17",
-    "count": 46,
-    "reports": 46
+    "count": 51,
+    "reports": 51
   }
 }
