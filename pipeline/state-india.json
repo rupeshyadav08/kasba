@@ -2042,7 +2042,8 @@
     "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/216.pdf": "2026-12-17",
     "https://www.hindustantimes.com/education/competitive-exams/iim-cat-final-answer-key-2026-releasing-on-december-18-at-iimcat-ac-in-here-s-how-to-download-101797506048367.html": "2026-12-17",
     "https://www.hindustantimes.com/entertainment/music/bts-jimin-donates-100-million-won-to-help-students-in-south-korea-continues-seven-year-scholarship-tradition-101797504516563.html": "2026-12-17",
-    "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/215_2.pdf": "2026-12-17"
+    "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/215_2.pdf": "2026-12-17",
+    "https://inshorts.com/en/news/delhi-police-busts-arms-unit-in-mustafabad--2-held-1797508390168": "2026-12-17"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2065,12 +2066,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-17T08:02:29.885Z",
+    "last": "2026-12-17T12:31:48.150Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-17",
-    "count": 71,
-    "reports": 67
+    "count": 72,
+    "reports": 68
   }
 }
