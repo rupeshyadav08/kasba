@@ -2045,7 +2045,8 @@
     "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/215_2.pdf": "2026-12-17",
     "https://inshorts.com/en/news/delhi-police-busts-arms-unit-in-mustafabad--2-held-1797508390168": "2026-12-17",
     "https://www.shiksha.com/news/science-cuet-pg-2027-notification-and-registration-live-updates-blogId-249498": "2026-12-17",
-    "https://uppbpb.gov.in/FilesUploaded/Notice/vig2_171220262857336c-c622-4933-a83f-b61bc0e73dec.pdf": "2026-12-17"
+    "https://uppbpb.gov.in/FilesUploaded/Notice/vig2_171220262857336c-c622-4933-a83f-b61bc0e73dec.pdf": "2026-12-17",
+    "https://www.hindustantimes.com/education/employment-news/mazagon-dock-shipbuilders-apprentice-recruitment-2026-apply-for-200-posts-at-mazagondockin-101797513358229.html": "2026-12-17"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2068,12 +2069,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-17T12:31:48.150Z",
+    "last": "2026-12-17T14:01:49.963Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-17",
-    "count": 72,
-    "reports": 68
+    "count": 79,
+    "reports": 69
   }
 }
