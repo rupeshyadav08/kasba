@@ -5541,7 +5541,24 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350599": "2026-12-16",
     "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac#gijsgp": "2026-12-17",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64208": "2026-12-17",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64207": "2026-12-17"
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64207": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350750": "2026-12-17",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64209": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350813": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350785": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350767": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350730": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350743": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350742": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350744": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350741": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350768": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350737": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350735": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350740": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350748": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350733": "2026-12-17",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64210": "2026-12-17"
   },
   "telegramOffset": 406796360,
   "deploy": {
@@ -5565,7 +5582,7 @@
   ],
   "daily": {
     "date": "2026-12-17",
-    "count": 61,
-    "reports": 61
+    "count": 63,
+    "reports": 63
   }
 }
