@@ -2029,7 +2029,8 @@
     "https://www.mathrubhumi.com/sports/cricket/nahid-rana-sold-rajasthan-royals-ipl-2026-auction-vzjghzb9": "2026-12-17",
     "https://bengali.abplive.com/photo-gallery/banking-and-service/ppf-investment-rs-5000-every-month-may-build-rs-1600000-in-government-scheme-1202280": "2026-12-17",
     "https://www.espn.in/nba/recap/_/gameId/401910107": "2026-12-17",
-    "https://www.newindianexpress.com/cities/bhubaneswar/2026/Dec/16/beat-policing-resumed-in-two-ps-on-pilot-basis-to-be-expanded-across-capital": "2026-12-17"
+    "https://www.newindianexpress.com/cities/bhubaneswar/2026/Dec/16/beat-policing-resumed-in-two-ps-on-pilot-basis-to-be-expanded-across-capital": "2026-12-17",
+    "https://www.thehindu.com/news/national/kerala/sabarimala-aravana-ice-cream-fusion-reels-on-social-media-stir-debate-draw-tdbs-ire/article71822357.ece": "2026-12-17"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2052,12 +2053,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-17T04:31:44.785Z",
+    "last": "2026-12-17T05:31:49.183Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-17",
-    "count": 61,
-    "reports": 61
+    "count": 62,
+    "reports": 62
   }
 }
