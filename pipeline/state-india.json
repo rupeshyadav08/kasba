@@ -2028,7 +2028,8 @@
     "https://www.anandabazar.com/horoscope/how-each-birth-number-people-are-going-to-be-effected-by-saturn-going-straight-on-11th-december-2026-dgtl/cid/1733249": "2026-12-17",
     "https://www.mathrubhumi.com/sports/cricket/nahid-rana-sold-rajasthan-royals-ipl-2026-auction-vzjghzb9": "2026-12-17",
     "https://bengali.abplive.com/photo-gallery/banking-and-service/ppf-investment-rs-5000-every-month-may-build-rs-1600000-in-government-scheme-1202280": "2026-12-17",
-    "https://www.espn.in/nba/recap/_/gameId/401910107": "2026-12-17"
+    "https://www.espn.in/nba/recap/_/gameId/401910107": "2026-12-17",
+    "https://www.newindianexpress.com/cities/bhubaneswar/2026/Dec/16/beat-policing-resumed-in-two-ps-on-pilot-basis-to-be-expanded-across-capital": "2026-12-17"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2052,11 +2053,13 @@
   ],
   "deploy": {
     "last": "2026-12-17T03:31:39.985Z",
-    "pending": []
+    "pending": [
+      "beat-policing-resumes-in-bhubaneswar-pilot-in-two-police"
+    ]
   },
   "daily": {
     "date": "2026-12-17",
-    "count": 60,
-    "reports": 60
+    "count": 61,
+    "reports": 61
   }
 }
