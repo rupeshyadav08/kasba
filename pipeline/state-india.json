@@ -2011,7 +2011,19 @@
     "https://www.jagran.com/business/personal-finance-irdai-rules-what-if-your-insurance-company-goes-bankrupt-40470844.html": "2026-12-17",
     "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-jio-financial-hindalco-maruti-suzuki-shares-in-focus-on-thursday-dec-17-full-list-here-11797471172790.html": "2026-12-17",
     "https://www.livemint.com/money/personal-finance/flight-cancellations-travel-insurance-claims-indigo-11797400075460.html": "2026-12-17",
-    "https://www.hindustantimes.com/technology/car-fog-lamps-10-led-options-with-different-designs-colours-and-lighting-technologies-for-cars-suvs-and-trucks-101797337325139.html": "2026-12-17"
+    "https://www.hindustantimes.com/technology/car-fog-lamps-10-led-options-with-different-designs-colours-and-lighting-technologies-for-cars-suvs-and-trucks-101797337325139.html": "2026-12-17",
+    "https://twolvesblog.com/lamelo-ball-and-wolves-chase-second-in-west-vs-lakers/": "2026-12-17",
+    "https://kannada.asianetnews.com/karnataka-districts/mandya-boy-manoj-patel-marries-american-girl-diane-elliot-hindu-tradition-neralekere-srirangapatna-sat/articleshow-51c0hro": "2026-12-17",
+    "https://www.telegraphindia.com/edugraph/news/bareilly-schools-closed-for-classes-up-to-8-on-december-15-16-amid-cold-wave-and-dense-fog/cid/2194514": "2026-12-17",
+    "https://www.valueresearchonline.com/stories/230522/svatantra-microfin-ipo-review/": "2026-12-17",
+    "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-preview": "2026-12-17",
+    "https://www.cricbuzz.com/live-cricket-scorecard/176459/csa-inv-xi-vs-eng-3-days-warm-up-match-england-tour-of-south-africa-2026-27": "2026-12-17",
+    "https://www.thehindu.com/news/national/maharashtra/maharashtra-government-announces-57557-crore-relief-package-for-drought-hit-farmers/article71818906.ece": "2026-12-17",
+    "https://www.eenadu.net/telugu-news/districts/amaravati-krishna-news/6/126229457": "2026-12-17",
+    "https://www.eenadu.net/telugu-news/sports/ipl-auction-2027-special-story-on-ap-spinner-bailapudi-yeswanth/0499/126229398": "2026-12-17",
+    "https://www.aajtak.in/religion/rashiphal/story/aaj-ka-rashifal-17-december-2026-mesh-to-meen-guruvaar-rashi-daily-horoscope-today-in-hindi-dskc-2723351-2026-12-17": "2026-12-17",
+    "https://www.livemint.com/money/personal-finance/8th-pay-commission-jpmorgan-sees-23-55-pay-hike-morgan-stanley-projects-10-20-what-employees-can-expect-in-arrears-11797470305080.html": "2026-12-17",
+    "https://www.livemint.com/money/uttarakhand-cabinet-approves-wage-revision-for-teachers-rs-20-000-financial-assistance-for-women-shg-members-details-11797469023962.html": "2026-12-17"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2035,11 +2047,19 @@
   ],
   "deploy": {
     "last": "2026-12-17T02:03:33.900Z",
-    "pending": []
+    "pending": [
+      "manoj-patel-of-mandya-marries-american-jasmine-diane-elliot",
+      "lucknow-weather-season-s-first-dense-fog-minimum-6-6-c",
+      "england-vs-south-africa-england-bowl-csa-xi-out-for-52-in",
+      "maharashtra-drought-relief-package-bank-of-maharashtra",
+      "vijayawada-manager-durga-bhavani-held-in-harinath-oil",
+      "ipl-auction-sunrisers-hyderabad-buy-bailapudi-yeswanth-for",
+      "8th-pay-commission-jpmorgan-sees-23-55-pay-hike-morgan"
+    ]
   },
   "daily": {
     "date": "2026-12-17",
-    "count": 51,
-    "reports": 51
+    "count": 58,
+    "reports": 58
   }
 }
