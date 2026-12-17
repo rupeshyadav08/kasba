@@ -2037,7 +2037,8 @@
     "https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2017-12-2026.pdf": "2026-12-17",
     "https://law.careers360.com/articles/clat-ug-and-pg-result-2027-consortium-of-nlus-live-updates": "2026-12-17",
     "https://www.livemint.com/market/stock-market-news/bonus-issue-dividend-on-cards-up-323-from-52-week-low-this-multibagger-small-cap-stock-board-to-meet-on-dec-23-11797498042928.html": "2026-12-17",
-    "https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2017-12-2026_1797500006.pdf": "2026-12-17"
+    "https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2017-12-2026_1797500006.pdf": "2026-12-17",
+    "https://www.hindustantimes.com/education/exam-results/ailet-2027-result-final-answer-key-out-at-nationallawuniversitydelhi-in-direct-links-to-check-here-101797503483750.html": "2026-12-17"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2065,7 +2066,7 @@
   },
   "daily": {
     "date": "2026-12-17",
-    "count": 65,
-    "reports": 64
+    "count": 66,
+    "reports": 65
   }
 }
