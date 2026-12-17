@@ -5563,11 +5563,19 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350844": "2026-12-17",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350841": "2026-12-17",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350882": "2026-12-17",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64211": "2026-12-17"
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64211": "2026-12-17",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_17122026.pdf": "2026-12-17",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/Results/SSA_2025_P1-ROLL_16122026.pdf": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350945": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350916": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350983": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350911": "2026-12-17",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350896": "2026-12-17",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64212": "2026-12-17"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-17T08:02:58.391Z",
+    "last": "2026-12-17T11:33:13.238Z",
     "pending": []
   },
   "sources": [
@@ -5587,7 +5595,7 @@
   ],
   "daily": {
     "date": "2026-12-17",
-    "count": 65,
-    "reports": 64
+    "count": 67,
+    "reports": 65
   }
 }
