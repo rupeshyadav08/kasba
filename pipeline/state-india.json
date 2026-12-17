@@ -1955,7 +1955,22 @@
     "https://www.hindustantimes.com/business/mappls-world-is-mapmyindia-s-ambitious-bet-on-ai-powered-3d-maps-101797429621850.html": "2026-12-16",
     "https://www.hindustantimes.com/business/meta-brings-muse-to-india-taking-on-openai-and-google-in-the-personal-ai-agent-race-101797414489979.html": "2026-12-16",
     "https://www.hindustantimes.com/business/ai-trained-on-indian-agriculture-will-go-global-in-2027-deepmind-s-manish-gupta-101797408463250.html": "2026-12-16",
-    "https://www.livemint.com/market/arabica-coffee-lower-as-exchange-stocks-climb-robusta-gains-11797455016180.html": "2026-12-16"
+    "https://www.livemint.com/market/arabica-coffee-lower-as-exchange-stocks-climb-robusta-gains-11797455016180.html": "2026-12-16",
+    "https://www.reuters.com/world/asia-pacific/ousted-pm-hasinas-planned-return-deepens-bangladesh-political-divide-2026-12-15/": "2026-12-17",
+    "https://www.hindutamil.in/news/sports/indian-cricket-team-should-not-rely-on-just-two-players-says-sunil-gavaskar": "2026-12-17",
+    "https://www.rediff.com/movies/special/10-best-hindi-songs-of-2026/20261216.htm": "2026-12-17",
+    "https://www.abola.pt/noticias/rodrigo-ramos-este-resultado-nao-apaga-o-que-fizemos-ate-aqui-2026121623071808515": "2026-12-17",
+    "https://www.thehindu.com/news/national/jammu-and-kashmir/4-militancy-victims-one-partitionsufferer-nominated-to-jk-assembly/article71823319.ece": "2026-12-17",
+    "https://www.telegraphindia.com/entertainment/marvel-superheroes-assemble-as-robert-downey-jr-receives-star-on-hollywood-walk-of-fame/cid/2194720": "2026-12-17",
+    "https://www.telegraphindia.com/entertainment/new-lord-of-the-rings-movie-to-clash-with-avengers-secret-wars-at-box-office-in-2027/cid/2194443": "2026-12-17",
+    "https://www.livemint.com/market/dollar-scales-new-highs-on-hawkish-fed-projections-fresh-us-data-11797453458839.html": "2026-12-17",
+    "https://www.livemint.com/market/us-stocks-jump-powered-by-tech-shares-11797451039924.html": "2026-12-17",
+    "https://www.livemint.com/money/personal-finance/sebi-tightens-rules-for-gold-etf-vaults-from-january-7-full-insurance-daily-valuation-physical-checks-11797440586670.html": "2026-12-17",
+    "https://www.livemint.com/money/family-misses-tamil-nadu-vote-after-taxi-journey-takes-13-hours-over-cng-stops-operator-ordered-to-pay-35k-11797429570984.html": "2026-12-17",
+    "https://www.livemint.com/money/it-dept-called-rs-3-69-cr-deposited-by-bangle-traders-in-woman-s-accounts-unexplained-income-why-itat-gave-relief-11797432582806.html": "2026-12-17",
+    "https://www.hindustantimes.com/technology/why-face-freezing-tiles-just-to-switch-on-the-geyser-these-5-speakers-can-turn-on-appliances-with-your-voice-command-101797444012085.html": "2026-12-17",
+    "https://www.hindustantimes.com/technology/indian-roads-can-throw-up-surprises-but-which-dashcam-brands-are-worth-trusting-with-your-safety-101797332431554.html": "2026-12-17",
+    "https://www.hindustantimes.com/technology/want-a-bigger-screen-without-overspending-these-55-inch-smart-tvs-are-worth-considering-101797325870628.html": "2026-12-17"
   },
   "telegramOffset": 0,
   "sources": [
@@ -1979,11 +1994,22 @@
   ],
   "deploy": {
     "last": "2026-12-16T23:20:50.765Z",
-    "pending": []
+    "pending": [
+      "sheikh-hasina-s-planned-return-deepens-bangladesh-divide",
+      "india-should-not-rely-on-just-two-batters-sunil-gavaskar",
+      "omar-abdullah-questions-j-k-lg-s-nomination-of-5-mlas",
+      "iron-man-star-robert-downey-jr-receives-hollywood-walk-of",
+      "avengers-secret-wars-confirmed-for-imax-release-on-17",
+      "dollar-index-hits-21-month-high-at-106-62-on-hawkish-fed",
+      "us-stocks-jump-powered-by-tech-shares",
+      "sebi-s-new-rules-full-insurance-for-gold-etf-vaults-from-7",
+      "tamil-nadu-taxi-delay-makes-family-miss-vote-operator",
+      "itat-agra-rejects-treating-3-69-crore-deposits-as"
+    ]
   },
   "daily": {
     "date": "2026-12-17",
-    "count": 20,
-    "reports": 20
+    "count": 30,
+    "reports": 30
   }
 }
