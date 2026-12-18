@@ -2075,7 +2075,24 @@
     "https://www.hindustantimes.com/business/uk-tobacco-group-imperial-brands-rejects-28-8-billion-takeover-bid-from-rivals-101797496639042.html": "2026-12-18",
     "https://www.hindustantimes.com/business/skoda-india-to-hike-vehicle-prices-by-up-to-3-from-january-1-following-hyundai-maruti-suzuki-101797495044935.html": "2026-12-18",
     "https://www.livemint.com/market/us-treasuries-plunge-as-haven-demand-wanes-and-stocks-climb-11797543024697.html": "2026-12-18",
-    "https://www.livemint.com/market/stocks-surge-nasdaq-jumps-nearly-4-as-tech-rally-heats-up-11797537541169.html": "2026-12-18"
+    "https://www.livemint.com/market/stocks-surge-nasdaq-jumps-nearly-4-as-tech-rally-heats-up-11797537541169.html": "2026-12-18",
+    "https://www.indiatv.in/paisa/personal-finance/sbi-has-raised-fd-interest-rates-bank-also-launched-a-special-777-day-scheme-check-what-returns-will-senior-citizens-get-2026-12-15-1259837": "2026-12-18",
+    "https://www.eenadu.net/telugu-news/sports/ishan-kishan-reveals-how-siraj-handled-being-benched/0401/126229787": "2026-12-18",
+    "https://inshorts.com/hi/news/prime-focus-%E0%A4%A8--3-1-%E0%A4%AC-%E0%A4%A8%E0%A4%B8-%E0%A4%B6-%E0%A4%AF%E0%A4%B0-%E0%A4%A6-%E0%A4%A8--%E0%A4%95--%E0%A4%90%E0%A4%B2-%E0%A4%A8-%E0%A4%95-%E0%A4%AF--1797391841426": "2026-12-18",
+    "https://tamil.economictimes.com/news/general/code-on-wages-salary-payout-deadlines-new-rules/articleshow/136813077.cms": "2026-12-18",
+    "https://chessbase.in/news/indian-youngsters-give-their-thoughts-on-gukesh-sindarov-world-championship-2026": "2026-12-18",
+    "https://www.manoramaonline.com/news/latest-news/2026/12/17/supreme-court-seeks-centre-response-legla-framework-male-sexual-assault.html": "2026-12-18",
+    "https://www.dinamani.com/tamilnadu/2026/Dec/17/villagers-near-nanguneri-stage-a-road-blockade-after-a-government-bus-fails-to-stop": "2026-12-18",
+    "https://www.aajtak.in/madhya-pradesh/story/mp-indore-high-court-verdict-pocso-act-settlement-not-account-to-fir-cancellation-lcln-rptc-2722527-2026-12-15": "2026-12-18",
+    "https://www.livemint.com/market/inverse-etfs-in-india-futures-and-options-trading-sebi-mutual-fund-rules-11797494349671.html": "2026-12-18",
+    "https://www.livemint.com/market/stock-market-news/stock-market-today-18-december-2026-11797506719827.html": "2026-12-18",
+    "https://www.livemint.com/market/hkmas-new-yuan-liquidity-facility-faces-cost-setup-hurdles-11797552753842.html": "2026-12-18",
+    "https://www.livemint.com/money/aditya-birla-health-rejects-man-s-claim-despite-medical-reports-consumer-commission-orders-rs-1-74-lakh-payout-11797529593057.html": "2026-12-18",
+    "https://www.livemint.com/money/fiveyear-fight-over-630-orpat-hand-blender-bought-on-flipkart-ends-with-9-interest-refund-and-4-000-payout-11797525695429.html": "2026-12-18",
+    "https://www.livemint.com/money/personal-finance/mirae-asset-mutual-fund-launches-nfo-check-closing-date-minimum-investment-fund-category-other-key-details-11797522779273.html": "2026-12-18",
+    "https://www.hindustantimes.com/technology/apple-macbooks-are-cheaper-right-now-with-up-to-rs-62-000-off-but-which-of-these-5-deals-should-you-grab-101797521117257.html": "2026-12-18",
+    "https://www.hindustantimes.com/technology/planning-a-winter-road-trip-5-portable-bluetooth-speakers-id-consider-buying-for-longer-battery-life-101797404580415.html": "2026-12-18",
+    "https://www.hindustantimes.com/technology/buying-a-storage-geyser-for-winter-5-things-id-check-before-spending-my-money-101797332985378.html": "2026-12-18"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2099,11 +2116,24 @@
   ],
   "deploy": {
     "last": "2026-12-18T00:08:03.282Z",
-    "pending": []
+    "pending": [
+      "hdfc-bank-raises-fd-interest-rates-effective-16-december",
+      "ishan-kishan-siraj-created-positive-atmosphere-in-dressing",
+      "tamil-nadu-park-workers-pay-demand-for-equal-wages-for-same",
+      "gukesh-vs-sindarov-world-championship-sindarov-is-the-new",
+      "supreme-court-asks-centre-about-legal-framework-for-male-on",
+      "tamil-nadu-government-buses-parked-without-tyres-as-talks",
+      "consent-no-ground-to-quash-fir-in-minor-s-case-says-mp-high",
+      "inverse-etfs-discussed-with-sebi-as-fund-houses-seek",
+      "aditya-birla-health-ordered-to-pay-1-74-lakh-in-rejected",
+      "orpat-hand-blender-case-630-refund-with-9-interest-and-4-000",
+      "mirae-asset-nifty-nbfc-etf-nfo-opens-18-december-closes-24",
+      "macbook-prices-cut-by-up-to-62-000-five-deals-listed-by-ht"
+    ]
   },
   "daily": {
     "date": "2026-12-18",
-    "count": 21,
-    "reports": 20
+    "count": 33,
+    "reports": 32
   }
 }
