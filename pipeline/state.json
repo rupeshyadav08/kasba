@@ -5680,15 +5680,24 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351619": "2026-12-18",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351628": "2026-12-18",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351632": "2026-12-18",
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351617": "2026-12-18"
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351617": "2026-12-18",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-suumaya-industries-limited_106376.html": "2026-12-18",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7202-of-2026-filed-by-v-kamatchisundaram_106374.html": "2026-12-18",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7200-and-7201-of-2026-filed-by-haribhajan-meena_106373.html": "2026-12-18",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7199-of-2026-filed-by-manoj-jain_106372.html": "2026-12-18",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7198-of-2026-filed-by-sanjaykumar-laxmanbhai-prajapati_106371.html": "2026-12-18",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7197-of-2026-filed-by-sanjaykumar-laxmanbhai-prajapati_106369.html": "2026-12-18",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7196-of-2026-filed-by-pulkit-prashant_106367.html": "2026-12-18",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7190-of-2026-filed-by-praveen-kumar-jain_106363.html": "2026-12-18",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7193-of-2026-filed-by-navnii-shenoy_106197.html": "2026-12-18",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7192-of-2026-filed-by-krishna-kumar-singh_106195.html": "2026-12-18",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7191-of-2026-filed-by-sawai-ram_106194.html": "2026-12-18",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7194-and-7195-of-2026-filed-by-vinod-kumar-jain_106192.html": "2026-12-18"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-18T14:04:26.789Z",
-    "pending": [
-      "employment-news-new-website-launched-e-edition-at-200-print",
-      "delhi-gandhi-shilp-bazaar-at-janpath-with-stalls-of-100"
-    ]
+    "last": "2026-12-18T18:26:57.502Z",
+    "pending": []
   },
   "sources": [
     "pib-hi",
