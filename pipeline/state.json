@@ -5673,12 +5673,22 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351530": "2026-12-18",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351550": "2026-12-18",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351556": "2026-12-18",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224": "2026-12-18"
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351634": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351631": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351629": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351619": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351628": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351632": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351617": "2026-12-18"
   },
   "telegramOffset": 406796360,
   "deploy": {
     "last": "2026-12-18T14:04:26.789Z",
-    "pending": []
+    "pending": [
+      "employment-news-new-website-launched-e-edition-at-200-print",
+      "delhi-gandhi-shilp-bazaar-at-janpath-with-stalls-of-100"
+    ]
   },
   "sources": [
     "pib-hi",
@@ -5697,7 +5707,7 @@
   ],
   "daily": {
     "date": "2026-12-18",
-    "count": 84,
+    "count": 86,
     "reports": 72
   }
 }
