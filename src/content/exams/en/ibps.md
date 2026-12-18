@@ -9,9 +9,9 @@ steps: ["Open the official site ibps.in.", "On the home page, open the link for 
 faq: [{"q": "Which recruitment does IBPS handle?", "a": "Probationary Officers (PO), clerks and specialist officers for public sector banks, and officers and office assistants for regional rural banks (RRBs)."}, {"q": "Does IBPS recruit for SBI?", "a": "No. State Bank of India (SBI) holds its own recruitment."}, {"q": "How many stages does an IBPS exam have?", "a": "Usually a preliminary and a main exam; officer posts such as PO also have an interview. The notification gives the exact rules."}]
 order: 31
 updated: "2026-12-18"
-now: "The IBPS Clerk Prelims result was declared on 17 December 2026, and candidates can check it on ibps.in till 24 December 2026. The IBPS SO Mains result was declared on 15 December 2026, with the scorecard available on ibps.in till 22 December 2026. The Clerk mains exam is on 27 December 2026."
-nowFacts: []
-nowStory: "ibps-clerk-prelims-result-2026-declared-at-ibps-in-check-by"
+now: "IBPS has released the RRB PO (Officer Scale-I) prelims scorecard on ibps.in; the exam was held on 21 and 22 November 2026. The Clerk Prelims result was declared on 17 December 2026 and can be checked on ibps.in till 24 December 2026. The Clerk mains exam is on 27 December 2026."
+nowFacts: ["RRB PO prelims scorecard: available on ibps.in (exam held 21-22 November 2026)","To download scorecard: registration/roll number and password or date of birth needed","Clerk Prelims result: declared 17 December 2026, on ibps.in till 24 December 2026","Clerk recruitment: 11,403 posts","Clerk mains exam: 27 December 2026"]
+nowStory: "ibps-rrb-po-prelims-scorecard-2026-out-at-ibps-in-how-to"
 ---
 
 The **Institute of Banking Personnel Selection (IBPS)** holds common recruitment exams (CRP) for public sector banks and regional rural banks: PO, clerk, specialist officer and RRB.
