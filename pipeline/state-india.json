@@ -2137,7 +2137,10 @@
     "https://www.livemint.com/money/bank-holiday-today-are-sbi-hdfc-branches-in-shillong-closed-for-death-anniversary-of-u-soso-tham-on-18-december-11797558438406.html": "2026-12-18",
     "https://www.hindustantimes.com/education/exam-results/upsc-ese-final-result-2026-declared-at-upsc-gov-in-direct-link-to-check-here-101797565835520.html": "2026-12-18",
     "https://www.hindustantimes.com/education/exam-results/ibps-clerk-prelims-result-2026-declared-at-ibps-in-direct-link-to-check-here-101797566884311.html": "2026-12-18",
-    "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-2026-ioc-board-meeting-date-announced-check-yield-history-11797567910484.html": "2026-12-18"
+    "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-2026-ioc-board-meeting-date-announced-check-yield-history-11797567910484.html": "2026-12-18",
+    "https://www.hindustantimes.com/education/news/sc-reserves-order-on-whether-hc-sc-practice-qualifies-for-civil-judge-exam-eligibility-101797568661005.html": "2026-12-18",
+    "https://www.hindustantimes.com/education/employment-news/chhattisgarh-to-fill-5-659-posts-in-police-jail-and-excise-departments-exam-on-april-4-next-year-101797568215595.html": "2026-12-18",
+    "https://www.livemint.com/money/personal-finance/opted-for-old-pension-scheme-in-2023-but-still-under-nps-railway-board-sets-final-15-day-deadline-for-pending-cases-11797566246491.html": "2026-12-18"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2160,12 +2163,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-18T02:35:00.128Z",
+    "last": "2026-12-18T05:27:28.450Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-18",
-    "count": 63,
-    "reports": 62
+    "count": 65,
+    "reports": 64
   }
 }
