@@ -8,10 +8,10 @@ official: [{"label": "India Meteorological Department (IMD)", "url": "https://ma
 steps: ["See your district's warning on mausam.imd.gov.in or the Mausam app.", "Yellow: be aware, orange: be prepared, red: take action (most severe).", "In dense fog, check your train or flight status before leaving; for trains call 139 or use NTES.", "Drive slowly with fog lights on; elderly people and children should stay warm in a cold wave."]
 faq: [{"q": "What do IMD's alert colours mean?", "a": "Yellow: watch the weather, orange: be prepared, red: take protective action at once."}, {"q": "Where can I see my district's alert?", "a": "District-wise warnings are on mausam.imd.gov.in and in the Mausam mobile app."}, {"q": "How do I check a train's status in fog?", "a": "Call 139 or check the latest timing on the railways' NTES app or website."}]
 order: 46
-updated: "2026-12-17"
-now: "Lucknow saw its first dense fog of the season on Wednesday, with a minimum of 6.6°C; Thursday's forecast is around 22°C maximum and 7°C minimum. An orange alert is in place for cold day to severe cold day conditions in 14 Uttar Pradesh districts, and visibility dropped to zero metres at Bareilly IAF, Kushinagar, Ayodhya and Gorakhpur. Dense to very dense fog is warned for many parts of north India till 19 December, and rain or snow is possible in Jammu and Kashmir, Ladakh, Himachal and Uttarakhand."
-nowFacts: ["Lucknow: Wednesday maximum 21°C, minimum 6.6°C; Thursday forecast around 22°C maximum and 7°C minimum","Coldest in UP: Etawah 4.2°C, Ayodhya 4.5°C","Orange alert for cold day to severe cold day conditions in 14 UP districts","Visibility zero metres at Bareilly IAF, Kushinagar, Ayodhya and Gorakhpur","Dense to very dense fog warning for many parts of north India till 19 December; rain or snow possible in Jammu and Kashmir, Ladakh, Himachal and Uttarakhand"]
-nowStory: "lucknow-weather-season-s-first-dense-fog-minimum-6-6-c"
+updated: "2026-12-18"
+now: "Delhi-NCR saw dense fog on 17 December with visibility falling close to zero, affecting traffic. Heavy snowfall in the hilly areas of Jammu and Kashmir and Himachal has left several routes closed. An orange alert is in place for cold day to severe cold day conditions in 14 Uttar Pradesh districts, and dense to very dense fog is warned for north India's plains till 19 December."
+nowFacts: ["Delhi-NCR: visibility close to zero on 17 December, traffic affected","Heavy snowfall in hilly areas of Jammu and Kashmir and Himachal, several routes closed","Orange alert for cold day to severe cold day conditions in 14 UP districts","Dense to very dense fog warning for north India's plains till 19 December"]
+nowStory: "cold-wave-dense-fog-in-delhi-ncr-heavy-snowfall-in-hills"
 ---
 
 From December to January, **dense fog** and **cold waves** are common in north India. The IMD issues district-wise **yellow, orange and red** warnings.
