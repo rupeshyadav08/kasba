@@ -2102,7 +2102,14 @@
     "https://www.bbc.com/news/articles/cqj9mmre7v1mo": "2026-12-18",
     "https://www.hindustantimes.com/entertainment/web-series/tantara-review-gong-yoo-song-hye-kyo-lead-a-melancholic-symphony-of-music-survival-and-shattered-dreams-in-korea-pre-kpop-era-101797526428560.html": "2026-12-18",
     "https://www.hindustantimes.com/entertainment/tamil-cinema/mysskin-says-very-good-as-fan-tells-him-his-latest-action-film-train-was-disappointing-101797510732638.html": "2026-12-18",
-    "https://www.livemint.com/market/japans-listed-company-count-set-for-biggest-drop-since-2013-11797554283619.html": "2026-12-18"
+    "https://www.livemint.com/market/japans-listed-company-count-set-for-biggest-drop-since-2013-11797554283619.html": "2026-12-18",
+    "https://www.dinamani.com/astrology/daily-predictions/2026/Dec/17/daily-predictions-4354": "2026-12-18",
+    "https://m.cricbuzz.com/live-cricket-scores/151228/nz-vs-aus-2nd-test-new-zealand-tour-of-australia-2026-27": "2026-12-18",
+    "https://www.bhaskar.com/sports/cricket/news/adelaide-test-new-zealand-latham-conway-cricket-match-live-update-140011713.html": "2026-12-18",
+    "https://kannada.asianetnews.com/cricket-sports/ipl-2027-sold-players-list-matheesha-pathirana-becomes-most-expensive-player-siddharth-jackpot/articleshow-bhpa17x": "2026-12-18",
+    "https://www.dinamani.com/sports/cricket/2026/Dec/17/i-stand-by-jansen-on-ipl-pullout-temba-bavuma-2": "2026-12-18",
+    "https://es-us.noticias.yahoo.com/deportes/andriy-lunin-alza-mano-reclama-112800142.html": "2026-12-18",
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-18-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cue-11797554036009.html": "2026-12-18"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2125,31 +2132,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-18T00:08:03.282Z",
-    "pending": [
-      "hdfc-bank-raises-fd-interest-rates-effective-16-december",
-      "ishan-kishan-siraj-created-positive-atmosphere-in-dressing",
-      "tamil-nadu-park-workers-pay-demand-for-equal-wages-for-same",
-      "gukesh-vs-sindarov-world-championship-sindarov-is-the-new",
-      "supreme-court-asks-centre-about-legal-framework-for-male-on",
-      "tamil-nadu-government-buses-parked-without-tyres-as-talks",
-      "consent-no-ground-to-quash-fir-in-minor-s-case-says-mp-high",
-      "inverse-etfs-discussed-with-sebi-as-fund-houses-seek",
-      "aditya-birla-health-ordered-to-pay-1-74-lakh-in-rejected",
-      "orpat-hand-blender-case-630-refund-with-9-interest-and-4-000",
-      "mirae-asset-nifty-nbfc-etf-nfo-opens-18-december-closes-24",
-      "macbook-prices-cut-by-up-to-62-000-five-deals-listed-by-ht",
-      "google-ai-in-schools-schools-can-turn-off-ai-features-after",
-      "cold-wave-dense-fog-in-delhi-ncr-heavy-snowfall-in-hills",
-      "andriy-lunin-real-madrid-goalkeeper-s-role-in-copa-del-rey",
-      "epstein-files-bill-becomes-law-as-us-congress-overrides",
-      "tantara-review-gong-yoo-song-hye-kyo-series-gets-a-mostly",
-      "mysskin-says-very-good-as-fan-calls-train-disappointing"
-    ]
+    "last": "2026-12-18T01:32:35.337Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-18",
-    "count": 39,
-    "reports": 38
+    "count": 42,
+    "reports": 41
   }
 }
