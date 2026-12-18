@@ -5655,11 +5655,29 @@
     "https://www.sebi.gov.in/legal/circulars/dec-2026/common-advertisement-code-for-specified-sebi-regulated-entities_106360.html": "2026-12-18",
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/order-in-respect-of-vijay-chemical-industries-india-p-ltd-issued-under-rc-3747-of-2021-drawn-against-chromatic-india-ltd_106357.html": "2026-12-18",
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/order-in-respect-of-gharda-chemicals-ltd-issued-under-rc-3747-of-2021-drawn-against-chromatic-india-ltd_106356.html": "2026-12-18",
-    "https://nta.ac.in/Download/Notice/Notice_20261218185711.pdf": "2026-12-18"
+    "https://nta.ac.in/Download/Notice/Notice_20261218185711.pdf": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351607": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351547": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351606": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351598": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351533": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351526": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351504": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351574": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351616": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351485": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351613": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351615": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351610": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351552": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351530": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351550": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351556": "2026-12-18",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224": "2026-12-18"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-18T13:33:52.029Z",
+    "last": "2026-12-18T14:04:26.789Z",
     "pending": []
   },
   "sources": [
@@ -5679,7 +5697,7 @@
   ],
   "daily": {
     "date": "2026-12-18",
-    "count": 79,
-    "reports": 70
+    "count": 84,
+    "reports": 72
   }
 }
