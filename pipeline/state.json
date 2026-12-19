@@ -5692,7 +5692,18 @@
     "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7193-of-2026-filed-by-navnii-shenoy_106197.html": "2026-12-18",
     "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7192-of-2026-filed-by-krishna-kumar-singh_106195.html": "2026-12-18",
     "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7191-of-2026-filed-by-sawai-ram_106194.html": "2026-12-18",
-    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7194-and-7195-of-2026-filed-by-vinod-kumar-jain_106192.html": "2026-12-18"
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7194-and-7195-of-2026-filed-by-vinod-kumar-jain_106192.html": "2026-12-18",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351745": "2026-12-19",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351670": "2026-12-19",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351655": "2026-12-19",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351694": "2026-12-19",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351660": "2026-12-19",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351648": "2026-12-19",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351665": "2026-12-19",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351693": "2026-12-19",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351690": "2026-12-19",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351645": "2026-12-19",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351647": "2026-12-19"
   },
   "telegramOffset": 406796360,
   "deploy": {
@@ -5715,8 +5726,8 @@
     "cag"
   ],
   "daily": {
-    "date": "2026-12-18",
-    "count": 86,
-    "reports": 72
+    "date": "2026-12-19",
+    "count": 45,
+    "reports": 45
   }
 }
