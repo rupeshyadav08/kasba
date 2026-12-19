@@ -2201,7 +2201,14 @@
     "https://telugu.samayam.com/andhra-pradesh/news/sajjala-ramakrishna-reddy-recent-comments-on-amaravati-in-interview/articleshow/136846838.cms": "2026-12-19",
     "https://www.eenadu.net/telugu-news/sports/kieron-pollard-announces-retirement/0499/126230867": "2026-12-19",
     "https://www.dinamani.com/sports/cricket/2026/Dec/17/100-wins-against-a-single-opponent-the-indian-team-creates-history-in-odi-cricket": "2026-12-19",
-    "https://www.livemint.com/market/wall-street-regulator-scraps-equities-trade-through-rule-11797638701533.html": "2026-12-19"
+    "https://www.livemint.com/market/wall-street-regulator-scraps-equities-trade-through-rule-11797638701533.html": "2026-12-19",
+    "https://www.bbc.com/hindi/articles/cmdx1176d03vo": "2026-12-19",
+    "https://www.aajtak.in/religion/news/story/mokshada-ekadashi-2026-date-bhadra-kaal-timing-shubh-muhurt-puja-vidhi-tvisu-dskc-2724757-2026-12-18": "2026-12-19",
+    "https://timesofindia.indiatimes.com/world/us/luigi-mangione-gets-over-35-years-in-prison-for-killing-unitedhealthcare-ceo-thompson/articleshow/136863620.cms": "2026-12-19",
+    "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/126230841": "2026-12-19",
+    "https://www.eenadu.net/breaking-news/426014593": "2026-12-19",
+    "https://www.aajtak.in/world/story/china-reaction-on-india-trade-deals-hattrick-eu-us-canada-pm-modi-ntc-drmt-dskc-2725072-2026-12-18": "2026-12-19",
+    "https://sports.yahoo.com/nba/articles/injury-updates-draymond-green-anthony-185605249.html": "2026-12-19"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2225,11 +2232,18 @@
   ],
   "deploy": {
     "last": "2026-12-19T00:04:02.301Z",
-    "pending": []
+    "pending": [
+      "mitchell-marsh-among-three-players-warned-of-action-over-ipl",
+      "mokshada-ekadashi-on-20-december-puja-muhurat-7-09-am-to-9",
+      "luigi-mangione-sentenced-to-over-35-years-in-prison-reports",
+      "apsrtc-to-deploy-900-new-buses-for-godavari-pushkaralu",
+      "telangana-mgnrega-field-assistants-to-get-12-670-salary-from",
+      "china-reacts-to-india-s-three-trade-deals-backs-free-trade"
+    ]
   },
   "daily": {
     "date": "2026-12-19",
-    "count": 35,
-    "reports": 35
+    "count": 41,
+    "reports": 41
   }
 }
