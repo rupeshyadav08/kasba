@@ -2208,7 +2208,17 @@
     "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/126230841": "2026-12-19",
     "https://www.eenadu.net/breaking-news/426014593": "2026-12-19",
     "https://www.aajtak.in/world/story/china-reaction-on-india-trade-deals-hattrick-eu-us-canada-pm-modi-ntc-drmt-dskc-2725072-2026-12-18": "2026-12-19",
-    "https://sports.yahoo.com/nba/articles/injury-updates-draymond-green-anthony-185605249.html": "2026-12-19"
+    "https://sports.yahoo.com/nba/articles/injury-updates-draymond-green-anthony-185605249.html": "2026-12-19",
+    "https://www.eenadu.net/breaking-news/426014599": "2026-12-19",
+    "https://www.sportsgambler.com/betting-tips/basketball/la-lakers-vs-minnesota-timberwolves-prediction-odds-6019947/": "2026-12-19",
+    "https://www.sakshi.com/telugu-news/sports/alex-hales-takes-legal-action-against-england-cricket-board-noc-issue-2989239": "2026-12-19",
+    "https://www.bbc.com/tamil/watch/cjn505zd2wpyo": "2026-12-19",
+    "https://www.aajtak.in/business/utility/story/aadhaar-email-update-free-deadline-31-december-2026-fee-app-process-my-aadhaar-app-dpmx-smsr-2723965-2026-12-18": "2026-12-19",
+    "https://www.nytimes.com/athletic/7872501/2026/12/18/endrick-real-madrid-mourinho-transfer-milan/": "2026-12-19",
+    "https://inshorts.com/hi/news/%E0%A4%B8-%E0%A4%9F-%E0%A4%B5-%E0%A4%B8-%E0%A4%AE-%E0%A4%A5-%E0%A4%95--%E0%A4%95-%E0%A4%9A-%E0%A4%A6-%E0%A4%96-%E0%A4%B9-%E0%A4%B0-%E0%A4%A8-%E0%A4%B0%E0%A4%B9-%E0%A4%97%E0%A4%88--%E0%A4%AE-%E0%A4%9A%E0%A4%B2-%E0%A4%B8-%E0%A4%9F-%E0%A4%B0-%E0%A4%95-%E0%A4%95--%E0%A4%AA%E0%A4%A4-%E0%A4%A8---%E0%A4%9C%E0%A4%AE%E0%A4%95%E0%A4%B0-%E0%A4%95--%E0%A4%A4-%E0%A4%B0-%E0%A4%AB-1797602271648": "2026-12-19",
+    "https://www.anandabazar.com/india/bangladesh-minister-humaiun-kobir-says-delhi-and-dhaka-discussing-pm-tarique-rahmans-possible-india-visit-ganges-treaty-dgtl/cid/1733694": "2026-12-19",
+    "https://www.bbc.com/hindi/articles/cq98xx7pnpgeo": "2026-12-19",
+    "https://www.livemint.com/money/personal-finance/foreign-assets-and-black-money-act-itat-rejects-automatic-penalties-stresses-proof-of-ownership-and-financial-interest-11797608164520.html": "2026-12-19"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2231,19 +2241,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-19T00:04:02.301Z",
-    "pending": [
-      "mitchell-marsh-among-three-players-warned-of-action-over-ipl",
-      "mokshada-ekadashi-on-20-december-puja-muhurat-7-09-am-to-9",
-      "luigi-mangione-sentenced-to-over-35-years-in-prison-reports",
-      "apsrtc-to-deploy-900-new-buses-for-godavari-pushkaralu",
-      "telangana-mgnrega-field-assistants-to-get-12-670-salary-from",
-      "china-reacts-to-india-s-three-trade-deals-backs-free-trade"
-    ]
+    "last": "2026-12-19T01:34:27.172Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-19",
-    "count": 41,
-    "reports": 41
+    "count": 45,
+    "reports": 45
   }
 }
