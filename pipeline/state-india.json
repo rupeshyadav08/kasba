@@ -2218,7 +2218,19 @@
     "https://inshorts.com/hi/news/%E0%A4%B8-%E0%A4%9F-%E0%A4%B5-%E0%A4%B8-%E0%A4%AE-%E0%A4%A5-%E0%A4%95--%E0%A4%95-%E0%A4%9A-%E0%A4%A6-%E0%A4%96-%E0%A4%B9-%E0%A4%B0-%E0%A4%A8-%E0%A4%B0%E0%A4%B9-%E0%A4%97%E0%A4%88--%E0%A4%AE-%E0%A4%9A%E0%A4%B2-%E0%A4%B8-%E0%A4%9F-%E0%A4%B0-%E0%A4%95-%E0%A4%95--%E0%A4%AA%E0%A4%A4-%E0%A4%A8---%E0%A4%9C%E0%A4%AE%E0%A4%95%E0%A4%B0-%E0%A4%95--%E0%A4%A4-%E0%A4%B0-%E0%A4%AB-1797602271648": "2026-12-19",
     "https://www.anandabazar.com/india/bangladesh-minister-humaiun-kobir-says-delhi-and-dhaka-discussing-pm-tarique-rahmans-possible-india-visit-ganges-treaty-dgtl/cid/1733694": "2026-12-19",
     "https://www.bbc.com/hindi/articles/cq98xx7pnpgeo": "2026-12-19",
-    "https://www.livemint.com/money/personal-finance/foreign-assets-and-black-money-act-itat-rejects-automatic-penalties-stresses-proof-of-ownership-and-financial-interest-11797608164520.html": "2026-12-19"
+    "https://www.livemint.com/money/personal-finance/foreign-assets-and-black-money-act-itat-rejects-automatic-penalties-stresses-proof-of-ownership-and-financial-interest-11797608164520.html": "2026-12-19",
+    "https://www.manoramaonline.com/music/music-news/2026/12/18/ks-chithra-shares-emotional-birthday-note-for-late-daughter-nandana.html": "2026-12-19",
+    "https://www.apple.com/in/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/": "2026-12-19",
+    "https://www.aajtak.in/business/utility/story/silver-big-crash-gold-sharp-fall-18k-22k-and-24k-rates-update-tutd-dskc-2724664-2026-12-18": "2026-12-19",
+    "https://malayalam.economictimes.com/markets/stocks/stock-jumps-from-0-43-paisa-to-rs-110-rs-1-lakh-turned-to-rs-25600000-in-5-years/articleshow/136854103.cms": "2026-12-19",
+    "https://www.aajtak.in/business/news/story/india-us-eu-canada-trade-deal-piyush-goyal-on-rahul-gandhi-blame-tutd-dskc-2724800-2026-12-18": "2026-12-19",
+    "https://ndtv.in/business-news/kotak-mahindra-bank-gets-rbi-approval-to-acquire-up-to-9-99-percent-stake-in-indusind-bank-12485496": "2026-12-19",
+    "https://sports.yahoo.com/cricket/articles/south-africa-women-fined-10-164400795.html": "2026-12-19",
+    "https://www.aajtak.in/auto/news/photo/honda-alpha-ev-maintenance-cost-service-details-auam-2725065-2026-12-18": "2026-12-19",
+    "https://www.chinimandi.com/sugarcane-farmers-protest-in-aligarh-ends-after-12-days-they-will-now-meet-with-the-sugarcane-commissioner-and-chief-minister-yogi-adityanath-in-hindi/": "2026-12-19",
+    "https://www.livemint.com/market/stock-market-news/anthropic-shares-jump-12-market-cap-tops-2-trillion-ahead-of-nasdaq-100-inclusion-why-analysts-see-more-upside-ahead-11797643464565.html": "2026-12-19",
+    "https://www.livemint.com/market/stock-market-news/incred-holdings-vs-poonawalla-fincorp-incred-holdings-ipo-nbfc-stock-11797593929380.html": "2026-12-19",
+    "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-19-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797563145154.html": "2026-12-19"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2242,11 +2254,22 @@
   ],
   "deploy": {
     "last": "2026-12-19T01:34:27.172Z",
-    "pending": []
+    "pending": [
+      "vancouver-vs-new-england-revolution-face-whitecaps-in-mls",
+      "gold-and-silver-rates-today-gold-falls-1-300-silver-2-900-on",
+      "stock-market-fall-sensex-below-83-000-nifty-at-25-450",
+      "piyush-goyal-accuses-congress-on-china-trade-deal-speaks-on",
+      "kotak-mahindra-bank-gets-rbi-approval-to-buy-up-to-9-99",
+      "south-africa-women-s-cricket-team-fined-for-slow-over-rate",
+      "honda-alpha-ev-service-cost-up-to-10-000-km-lower-than",
+      "aligarh-sugarcane-farmers-end-12-day-protest-to-meet-cm-yogi",
+      "anthropic-shares-jump-12-market-cap-tops-2-trillion",
+      "gold-silver-prices-19-december-24k-gold-1-25-580-in-delhi"
+    ]
   },
   "daily": {
     "date": "2026-12-19",
-    "count": 45,
-    "reports": 45
+    "count": 55,
+    "reports": 55
   }
 }
