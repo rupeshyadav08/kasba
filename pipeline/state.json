@@ -5748,7 +5748,12 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352085": "2026-12-20",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352083": "2026-12-20",
     "https://nta.ac.in/Download/Notice/Notice_20261220153030.pdf": "2026-12-20",
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352139": "2026-12-20"
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352139": "2026-12-20",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352160": "2026-12-20",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352179": "2026-12-20",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352147": "2026-12-20",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352141": "2026-12-20",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352159": "2026-12-20"
   },
   "telegramOffset": 406796360,
   "deploy": {
@@ -5772,7 +5777,7 @@
   ],
   "daily": {
     "date": "2026-12-20",
-    "count": 68,
-    "reports": 63
+    "count": 70,
+    "reports": 65
   }
 }
