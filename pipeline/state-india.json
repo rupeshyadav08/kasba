@@ -2298,7 +2298,13 @@
     "https://www.eenadu.net/telugu-news/sports/team-india-beats-srilanka-in-2nd-odi/0499/126231619": "2026-12-20",
     "https://www.eenadu.net/telugu-news/movies/this-week-ott-release-in-telugu-movies-list/0209/126230546": "2026-12-20",
     "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-100-central-bank-of-india-bajaj-housing-finance-gmr-airports-by-sumeet-bagadia-target-price-11797680380444.html": "2026-12-20",
-    "https://www.livemint.com/money/personal-finance/bank-of-maharashtra-cyber-fraud-bcci-maharashtra-accounts-lose-92-crore-key-lessons-for-bank-customers-explained-11797711106444.html": "2026-12-20"
+    "https://www.livemint.com/money/personal-finance/bank-of-maharashtra-cyber-fraud-bcci-maharashtra-accounts-lose-92-crore-key-lessons-for-bank-customers-explained-11797711106444.html": "2026-12-20",
+    "https://www.aajtak.in/religion/news/story/kharmas-2026-date-shubh-muhurt-maha-punyakaal-timing-shubh-muhurt-puja-vidhi-tvisu-dskc-2722378-2026-12-16": "2026-12-20",
+    "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930": "2026-12-20",
+    "https://www.jansatta.com/khel/arjun-tendulkar-out-siddharth-june-aiden-markram-opener-nicholas-pooran-ambati-rayudu-picks-lucknow-super-giants-playing-11-for-ipl-2027-prince-yadav-kuldeep-yadav/4824288/": "2026-12-20",
+    "https://www.indiatv.in/tech/tech-news/vivo-y32-india-price-leak-ahead-of-launch-with-8000mah-battery-2026-12-16-1260076": "2026-12-20",
+    "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying": "2026-12-20",
+    "https://www.eenadu.net/breaking-news/426014648": "2026-12-20"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2321,23 +2327,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-20T00:04:13.167Z",
-    "pending": [
-      "tiruparankundram-hill-crpf-issues-23-restrictions-for",
-      "bigg-boss-telugu-10-celebrities-visit-house-before-grand",
-      "4th-children-s-world-telugu-conference-begins-in-ongole",
-      "joburg-super-kings-duan-jansen-out-injured-james-vince",
-      "vijay-hazare-trophy-andhra-beat-bihar-by-89-runs-pant-hits",
-      "joe-root-out-for-19-as-england-reach-342-9-on-day-one",
-      "kirti-azad-vs-mahua-moitra-row-began-with-delimitation-vote",
-      "shubman-gill-172-kohli-107-india-beat-sri-lanka-by-9-wickets",
-      "ott-releases-18-films-and-series-streaming-on-friday-says",
-      "bank-of-maharashtra-cyber-fraud-92-crore-allegedly-taken"
-    ]
+    "last": "2026-12-20T01:32:52.878Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-20",
-    "count": 37,
-    "reports": 37
+    "count": 40,
+    "reports": 40
   }
 }
