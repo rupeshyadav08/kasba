@@ -2330,7 +2330,13 @@
     "https://www.hindustantimes.com/sports/football/arsenals-steady-climb-to-top-and-manchester-uniteds-freefall-set-up-a-very-different-premier-league-clash-101797679554652.html": "2026-12-20",
     "https://www.livemint.com/market/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting-11797733301597.html": "2026-12-20",
     "https://www.livemint.com/money/builder-fails-to-deliver-flat-on-time-how-a-kolkata-couple-secured-refund-and-compensation-through-consumer-commission-11797732326575.html": "2026-12-20",
-    "https://www.livemint.com/money/bank-holiday-today-sbi-hdfc-icici-axis-branches-closed-weekend-sunday-20-december-check-week-ahead-christmas-rbi-calenda-11797732055491.html": "2026-12-20"
+    "https://www.livemint.com/money/bank-holiday-today-sbi-hdfc-icici-axis-branches-closed-weekend-sunday-20-december-check-week-ahead-christmas-rbi-calenda-11797732055491.html": "2026-12-20",
+    "https://kannada.asianetnews.com/cricket-sports/rishabh-pant-century-vijay-hazare-trophy-delhi-vs-rajasthan-2027-odi-world-cup-kvn/articleshow-70yn9wt": "2026-12-20",
+    "https://www.vikatan.com/agriculture/seeds-inside-tissue-paper-multi-crop-seed-rope-machine-attention-at-trichy-agri-expo": "2026-12-20",
+    "https://www.eenadu.net/videos/playvideo/cctv-visuals-of-bihar-truck-accident/6/83236": "2026-12-20",
+    "https://www.aajtak.in/technology/tech-news/story/iqoo-16s-price-in-india-launch-date-7650mah-battery-camera-features-ttecm-dskc-2724993-2026-12-18": "2026-12-20",
+    "https://sandesh.com/cricket/news/shoaib-akhtar-sachin-tendulkar-pakistan-dressing-room-secret": "2026-12-20",
+    "https://www.v6velugu.com/top-5-multibagger-stocks-of-2026-shares-that-delivered-up-to-175percent-returns": "2026-12-20"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2354,11 +2360,16 @@
   ],
   "deploy": {
     "last": "2026-12-20T02:33:40.220Z",
-    "pending": []
+    "pending": [
+      "pasumai-vikatan-agri-expo-seed-rope-machine-draws-attention",
+      "iqoo-16s-to-launch-at-60-000-70-000-with-50mp-periscope",
+      "shoaib-akhtar-pakistan-dressing-room-had-a-rule-not-to",
+      "stock-market-2026-five-shares-that-returned-up-to-175-says"
+    ]
   },
   "daily": {
     "date": "2026-12-20",
-    "count": 56,
-    "reports": 56
+    "count": 60,
+    "reports": 60
   }
 }
