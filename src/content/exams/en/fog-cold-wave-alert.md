@@ -8,10 +8,10 @@ official: [{"label": "India Meteorological Department (IMD)", "url": "https://ma
 steps: ["See your district's warning on mausam.imd.gov.in or the Mausam app.", "Yellow: be aware, orange: be prepared, red: take action (most severe).", "In dense fog, check your train or flight status before leaving; for trains call 139 or use NTES.", "Drive slowly with fog lights on; elderly people and children should stay warm in a cold wave."]
 faq: [{"q": "What do IMD's alert colours mean?", "a": "Yellow: watch the weather, orange: be prepared, red: take protective action at once."}, {"q": "Where can I see my district's alert?", "a": "District-wise warnings are on mausam.imd.gov.in and in the Mausam mobile app."}, {"q": "How do I check a train's status in fog?", "a": "Call 139 or check the latest timing on the railways' NTES app or website."}]
 order: 46
-updated: "2026-12-18"
-now: "Delhi-NCR saw dense fog on 17 December with visibility falling close to zero, affecting traffic. Heavy snowfall in the hilly areas of Jammu and Kashmir and Himachal has left several routes closed. An orange alert is in place for cold day to severe cold day conditions in 14 Uttar Pradesh districts, and dense to very dense fog is warned for north India's plains till 19 December."
-nowFacts: ["Delhi-NCR: visibility close to zero on 17 December, traffic affected","Heavy snowfall in hilly areas of Jammu and Kashmir and Himachal, several routes closed","Orange alert for cold day to severe cold day conditions in 14 UP districts","Dense to very dense fog warning for north India's plains till 19 December"]
-nowStory: "cold-wave-dense-fog-in-delhi-ncr-heavy-snowfall-in-hills"
+updated: "2026-12-20"
+now: "According to the IMD alert issued on 20 December, dense fog is likely over Uttar Pradesh during 20-25 December, with dense to very dense fog during 20-24 December. Bihar is likely to see dense fog during 20-26 December, with very dense fog likely on 20 and 21 December. Delhi-NCR is likely to see fog in the morning hours on 21 and 22 December."
+nowFacts: ["UP: dense fog till 25 December, dense to very dense fog likely during 20-24 December","Bihar: dense fog till 26 December, very dense fog likely on 20-21 December","Delhi-NCR: fog likely in the morning on 21 and 22 December","Severe cold day conditions likely in isolated pockets of UP on 20 December","On 20 December, visibility was 20 metres at Bhagalpur and 50 metres at Patna in Bihar"]
+nowStory: "imd-alert-dense-fog-in-up-till-25-december-in-bihar-till-26"
 ---
 
 From December to January, **dense fog** and **cold waves** are common in north India. The IMD issues district-wise **yellow, orange and red** warnings.
