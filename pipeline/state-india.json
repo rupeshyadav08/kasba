@@ -2316,7 +2316,21 @@
     "https://www.ndtv.com/india-news/punjab-election-2027-watch-aap-akali-dal-fierce-face-off-on-punjab-crime-at-ndtv-power-play-12485718": "2026-12-20",
     "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/virat-kohli-surpasses-viv-richards-rohit-sharma-joins-sachin-tendulkar-in-elite-club-12487975": "2026-12-20",
     "https://www.livemint.com/money/personal-finance/why-investors-should-take-sector-heavy-bets-with-caution-11797594928024.html": "2026-12-20",
-    "https://www.hindustantimes.com/technology/5-everyday-kitchen-gadgets-under-2-000-worth-gifting-this-christmas-101797603846544.html": "2026-12-20"
+    "https://www.hindustantimes.com/technology/5-everyday-kitchen-gadgets-under-2-000-worth-gifting-this-christmas-101797603846544.html": "2026-12-20",
+    "https://www.dinamalar.com/news/tamil-nadu-news/maji-mla-chakrapani-returns-to-aiadmk/4406127": "2026-12-20",
+    "https://www.eenadu.net/telugu-news/business/mukesh-stake-in-reliance-industries/0101/126231524": "2026-12-20",
+    "https://bisara7a.com/archives/316682": "2026-12-20",
+    "https://www.vavel.com/en-us/nba/2026/12/19/1284433-nuggets-vs-lakers-live-score-updates-stats-and-nba-play-by-play.html": "2026-12-20",
+    "https://www.indiatv.in/religion/festivals-mokshada-ekadashi-vrat-katha-mokshada-ekadashi-mythology-story-in-hindi-ekadashi-fast-story-2026-12-19-1260558": "2026-12-20",
+    "https://sportsbook.fanduel.com/basketball/nba/chicago-bulls-@-dallas-mavericks-36446938": "2026-12-20",
+    "https://www.aninews.in/news/national/general-news/pune-acb-seizes-cash-gold-and-silver-worth-rs-669-crore-in-corruption-case-three-government-officials-booked20261219215212/": "2026-12-20",
+    "https://www.dailythanthi.com/sports/cricket/virat-kohli-pakistan-super-league-invitation": "2026-12-20",
+    "https://m.economictimes.com/news/new-updates/bihar-momo-seller-finds-diamond-worth-over-rs-10-lakh-4-74-carat-jackpot-could-help-him-finish-house-fund-daughters-education/articleshow/136869038.cms": "2026-12-20",
+    "https://www.hindustantimes.com/entertainment/telugu-cinema/samantha-ruth-prabhu-shares-intimate-glimpse-into-pregnancy-journey-as-son-dev-turns-one-month-old-raj-nidimoru-101797688721892.html": "2026-12-20",
+    "https://www.hindustantimes.com/sports/football/arsenals-steady-climb-to-top-and-manchester-uniteds-freefall-set-up-a-very-different-premier-league-clash-101797679554652.html": "2026-12-20",
+    "https://www.livemint.com/market/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting-11797733301597.html": "2026-12-20",
+    "https://www.livemint.com/money/builder-fails-to-deliver-flat-on-time-how-a-kolkata-couple-secured-refund-and-compensation-through-consumer-commission-11797732326575.html": "2026-12-20",
+    "https://www.livemint.com/money/bank-holiday-today-sbi-hdfc-icici-axis-branches-closed-weekend-sunday-20-december-check-week-ahead-christmas-rbi-calenda-11797732055491.html": "2026-12-20"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2339,23 +2353,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-20T01:32:52.878Z",
-    "pending": [
-      "telangana-tahsildar-caught-by-acb-in-bribe-case-reports-say",
-      "satya-nadella-s-11-member-copilot-cowork-team-sparks-debate",
-      "pm-kisan-samman-nidhi-up-plans-extra-4-000-for-2-5-crore",
-      "saint-pierre-milizac-vs-psg-psg-win-6-0-in-coupe-de-france",
-      "two-brothers-kidnapped-for-2-5-crore-ransom-four-arrested",
-      "kummanam-rajasekharan-ldf-and-udf-back-extremism-in-kerala",
-      "jasprit-bumrah-two-wickets-in-one-over-against-sri-lanka",
-      "bhagwant-mann-says-drugs-entering-punjab-from-gujarat",
-      "kohli-goes-past-viv-richards-rohit-joins-21-000-run-club",
-      "sectoral-funds-drew-16-532-crore-in-2026-mint-flags-timing"
-    ]
+    "last": "2026-12-20T02:33:40.220Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-20",
-    "count": 50,
-    "reports": 50
+    "count": 56,
+    "reports": 56
   }
 }
