@@ -5741,11 +5741,17 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352023": "2026-12-20",
     "https://nta.ac.in/Download/Notice/Notice_20261220115912.pdf": "2026-12-20",
     "https://www.bcci.tv/news/article/india-u19-women-to-play-t20-series-against-south-africa-ahead-of-world-cup": "2026-12-20",
-    "https://www.bcci.tv/news/article/bcci-statement-on-bank-of-maharashtra-cyber-attack": "2026-12-20"
+    "https://www.bcci.tv/news/article/bcci-statement-on-bank-of-maharashtra-cyber-attack": "2026-12-20",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352122": "2026-12-20",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352108": "2026-12-20",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352109": "2026-12-20",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352085": "2026-12-20",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352083": "2026-12-20",
+    "https://nta.ac.in/Download/Notice/Notice_20261220153030.pdf": "2026-12-20"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-20T07:33:18.298Z",
+    "last": "2026-12-20T13:33:19.502Z",
     "pending": []
   },
   "sources": [
@@ -5765,7 +5771,7 @@
   ],
   "daily": {
     "date": "2026-12-20",
-    "count": 63,
-    "reports": 61
+    "count": 68,
+    "reports": 63
   }
 }
