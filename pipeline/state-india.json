@@ -2341,7 +2341,8 @@
     "https://www.thehindu.com/news/national/clat-2027-candidates-demand-re-test-after-allegations-of-answer-key-errors/article71832574.ece": "2026-12-20",
     "https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2020-12-2026.pdf": "2026-12-20",
     "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-shares-in-focus-on-mon-dec-21-ahead-of-board-meet-for-share-buyback-ftse-inclusion-buy-or-sell-11797760775218.html": "2026-12-20",
-    "https://english.mathrubhumi.com/news/kerala/kerala-lottery-result-today-december-20-2026-samrudhi-sm-86-kb0qbe98": "2026-12-20"
+    "https://english.mathrubhumi.com/news/kerala/kerala-lottery-result-today-december-20-2026-samrudhi-sm-86-kb0qbe98": "2026-12-20",
+    "https://theprint.in/india/punjab-police-foiled-several-terror-plots-over-past-50-days-arrested-25-operatives-dgp/3131924/": "2026-12-20"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2364,12 +2365,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-20T10:46:07.537Z",
+    "last": "2026-12-20T13:01:45.223Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-20",
-    "count": 65,
-    "reports": 62
+    "count": 66,
+    "reports": 63
   }
 }
