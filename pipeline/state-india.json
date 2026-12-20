@@ -2304,7 +2304,19 @@
     "https://www.jansatta.com/khel/arjun-tendulkar-out-siddharth-june-aiden-markram-opener-nicholas-pooran-ambati-rayudu-picks-lucknow-super-giants-playing-11-for-ipl-2027-prince-yadav-kuldeep-yadav/4824288/": "2026-12-20",
     "https://www.indiatv.in/tech/tech-news/vivo-y32-india-price-leak-ahead-of-launch-with-8000mah-battery-2026-12-16-1260076": "2026-12-20",
     "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying": "2026-12-20",
-    "https://www.eenadu.net/breaking-news/426014648": "2026-12-20"
+    "https://www.eenadu.net/breaking-news/426014648": "2026-12-20",
+    "https://tv9telugu.com/telangana/kohir-tahsildar-supriya-caught-red-handed-by-acb-while-accepting-rs-20000-bribe-1983722.html": "2026-12-20",
+    "https://www.livemint.com/companies/news/only-built-the-cherry-on-top-former-employee-questions-nadellas-11-member-copilot-cowork-team-11797729770128.html": "2026-12-20",
+    "https://www.aajtak.in/agriculture/agriculture-rural-news/story/up-yogi-government-plan-new-kisan-yojana-like-pm-kisan-scheme-tutd-dskc-2725002-2026-12-18": "2026-12-20",
+    "https://www.lequipe.fr/Football/match-direct/coupe-de-france/2026-2027/milizac-psg-live/706157": "2026-12-20",
+    "https://theprint.in/india/posing-as-special-operations-team-gang-kidnaps-two-brothers-for-rs-2-5-crore-ransom-four-arrested/3130488/": "2026-12-20",
+    "https://www.mathrubhumi.com/news/kerala/kummanam-rajasekharan-ldf-udf-extremism-gtnr0rnp": "2026-12-20",
+    "https://tv9gujarati.com/sports/cricket-news/breaking-news-ind-vs-sl-odi-jasprit-bumrah-game-changing-maiden-over-2-wicket-video-1568124.html": "2026-12-20",
+    "https://www.aajtak.in/religion/news/story/mokshada-ekadashi-2026-vishnu-puja-shubh-muhurat-vidhi-bhadra-time-tviss-dskc-2726029-2026-12-20": "2026-12-20",
+    "https://www.ndtv.com/india-news/punjab-election-2027-watch-aap-akali-dal-fierce-face-off-on-punjab-crime-at-ndtv-power-play-12485718": "2026-12-20",
+    "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/virat-kohli-surpasses-viv-richards-rohit-sharma-joins-sachin-tendulkar-in-elite-club-12487975": "2026-12-20",
+    "https://www.livemint.com/money/personal-finance/why-investors-should-take-sector-heavy-bets-with-caution-11797594928024.html": "2026-12-20",
+    "https://www.hindustantimes.com/technology/5-everyday-kitchen-gadgets-under-2-000-worth-gifting-this-christmas-101797603846544.html": "2026-12-20"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2328,11 +2340,22 @@
   ],
   "deploy": {
     "last": "2026-12-20T01:32:52.878Z",
-    "pending": []
+    "pending": [
+      "telangana-tahsildar-caught-by-acb-in-bribe-case-reports-say",
+      "satya-nadella-s-11-member-copilot-cowork-team-sparks-debate",
+      "pm-kisan-samman-nidhi-up-plans-extra-4-000-for-2-5-crore",
+      "saint-pierre-milizac-vs-psg-psg-win-6-0-in-coupe-de-france",
+      "two-brothers-kidnapped-for-2-5-crore-ransom-four-arrested",
+      "kummanam-rajasekharan-ldf-and-udf-back-extremism-in-kerala",
+      "jasprit-bumrah-two-wickets-in-one-over-against-sri-lanka",
+      "bhagwant-mann-says-drugs-entering-punjab-from-gujarat",
+      "kohli-goes-past-viv-richards-rohit-joins-21-000-run-club",
+      "sectoral-funds-drew-16-532-crore-in-2026-mint-flags-timing"
+    ]
   },
   "daily": {
     "date": "2026-12-20",
-    "count": 40,
-    "reports": 40
+    "count": 50,
+    "reports": 50
   }
 }
