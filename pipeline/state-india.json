@@ -2280,7 +2280,16 @@
     "https://www.barcablaugranes.com/barcelona-la-liga/141393/hansi-flick-hails-barcelona-after-real-sociedad": "2026-12-20",
     "https://www.slashfilm.com/2348484/avengers-doomsday-thor-death-explained/": "2026-12-20",
     "https://www.livemint.com/market/china-national-team-changes-stock-buying-strategy-citic-says-11797716105552.html": "2026-12-20",
-    "https://www.livemint.com/market/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-11797711918179.html": "2026-12-20"
+    "https://www.livemint.com/market/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-11797711918179.html": "2026-12-20",
+    "https://www.bbc.com/tamil/articles/cm5y1y57d9y9o": "2026-12-20",
+    "https://www.indiatv.in/rashifal/weekly-horoscope-21st-to-27th-december-2026-5-lucky-zodiac-signs-business-job-me-milegi-tarakki-2026-12-19-1260551": "2026-12-20",
+    "https://www.realmadrid.com/en-US/news/football/first-team/squad-call/convocatoria-del-real-madrid-frente-al-deportivo-19-12-2026": "2026-12-20",
+    "https://www.eenadu.net/telugu-news/sports/rohit-sharma-eyes-unique-odi-record-that-no-indian-cricketer-has-ever-achieved/0401/126230645": "2026-12-20",
+    "https://telugu.asianetnews.com/gallery/entertainment/sree-vishnu-and-priyadarshi-in-bigg-boss-telugu-10-house-c3ufqc1": "2026-12-20",
+    "https://www.autoblog.com/features/audi-a6-vs-bmw-5-series-vs-mercedes-e-class-reliability": "2026-12-20",
+    "https://www.deccanchronicle.com/southern-states/andhra-pradesh/world-childrens-telugu-conferences-begin-in-ongole-2015595": "2026-12-20",
+    "https://sportstar.thehindu.com/cricket/sa20-2027-duan-jansen-ruled-out-injury-what-happened-joburg-super-kings-latest/article71830888.ece": "2026-12-20",
+    "https://www.livemint.com/market/japan-lays-groundwork-for-revival-of-its-tiny-options-market-11797726398620.html": "2026-12-20"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2304,11 +2313,16 @@
   ],
   "deploy": {
     "last": "2026-12-20T00:04:13.167Z",
-    "pending": []
+    "pending": [
+      "tiruparankundram-hill-crpf-issues-23-restrictions-for",
+      "bigg-boss-telugu-10-celebrities-visit-house-before-grand",
+      "4th-children-s-world-telugu-conference-begins-in-ongole",
+      "joburg-super-kings-duan-jansen-out-injured-james-vince"
+    ]
   },
   "daily": {
     "date": "2026-12-20",
-    "count": 27,
-    "reports": 27
+    "count": 31,
+    "reports": 31
   }
 }
