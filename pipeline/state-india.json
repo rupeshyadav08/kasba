@@ -2413,7 +2413,16 @@
     "https://www.hindustantimes.com/entertainment/hollywood/timothe-chalamet-goes-off-script-during-saturday-night-live-closing-with-anti-ai-message-urges-those-in-power-to-introduce-safeguards-dune-part-three-101797815915587.html": "2026-12-21",
     "https://www.livemint.com/market/soybeans-rise-for-4th-session-on-brazilian-weather-demand-11797816445941.html": "2026-12-21",
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-21-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11797813901060.html": "2026-12-21",
-    "https://www.livemint.com/market/gold-price-volatility-threatens-to-derail-gold-loan-nbfc-growth-11797738804783.html": "2026-12-21"
+    "https://www.livemint.com/market/gold-price-volatility-threatens-to-derail-gold-loan-nbfc-growth-11797738804783.html": "2026-12-21",
+    "https://kannada.economictimes.com/markets/gold-silver-rate/gold-price-slips-5th-consecutive-day-silver-price-unchanged-18-december-2026/articleshow/136839686.cms": "2026-12-21",
+    "https://www.aajtak.in/sports/cricket/story/updated-wtc-points-table-after-englands-thumping-win-over-south-africa-in-1st-test-aksp-dskc-2726786-2026-12-20": "2026-12-21",
+    "https://timesofindia.indiatimes.com/business/india-business/tata-sons-may-induct-chandra-as-additional-director-if-agm-deadline-missed/articleshow/136903931.cms": "2026-12-21",
+    "https://www.narendramodi.in/prime-minister-narendra-modi-condoles-the-passing-of-senior-journalist-shri-prashant-mishra-611278": "2026-12-21",
+    "https://www.cnbctv18.com/market/stock-market-live-updates-sensex-nifty-50-today-bank-of-maharashtra-patanjali-drl-aurobindo-oil-belrise-lupin-share-price-liveblog-20057804.htm": "2026-12-21",
+    "https://www.manoramanews.com/special-programs/latest/2026/12/19/thiruvananthapuram-dcc-general-secretary-arrested-for-minor-assault.html": "2026-12-21",
+    "https://www.hindustantimes.com/sports/football/mauricio-pochettino-says-manchester-uniteds-premier-league-position-is-a-disaster-101797817192293.html": "2026-12-21",
+    "https://www.hindustantimes.com/sports/football/kylian-mbappe-scores-twice-as-real-madrid-down-depor-to-hold-barcelona-gap-101797816857383.html": "2026-12-21",
+    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-patanjali-foods-nse-kotak-mahindra-shares-in-focus-on-monday-dec-21-full-list-here-11797817022807.html": "2026-12-21"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2445,12 +2454,16 @@
       "sreesanth-asks-sanju-samson-to-step-in-for-malayali-players",
       "timothe-e-chalamet-asks-for-ai-guardrails-in-saturday-night",
       "soybeans-rise-for-fourth-straight-session-up-0-8-on-chicago",
-      "gold-loan-nbfcs-face-pressure-as-gold-price-swings-threaten"
+      "gold-loan-nbfcs-face-pressure-as-gold-price-swings-threaten",
+      "gold-rate-steady-at-1-27-lakh-on-20-december-report-says",
+      "england-beat-south-africa-by-218-runs-move-closer-to-india",
+      "tata-sons-tata-trusts-to-seek-approvals-before-backing-sp",
+      "prashant-mishra-death-pm-modi-condoles-senior-journalist-s"
     ]
   },
   "daily": {
     "date": "2026-12-21",
-    "count": 45,
-    "reports": 45
+    "count": 49,
+    "reports": 49
   }
 }
