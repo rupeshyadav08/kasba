@@ -2450,7 +2450,8 @@
     "https://ummid.com/news/2026/12/20/rrb-ntpc-cen-06-2026-cbt-1-admit-card-out-link-to-download.html": "2026-12-21",
     "https://www.hindustantimes.com/education/employment-news/ippb-recruitment-2027-apply-for-285-assistant-manager-and-junior-associate-posts-at-ippbonline-bank-in-details-here-101797837563061.html": "2026-12-21",
     "https://www.hindustantimes.com/education/features/how-to-find-the-right-scholarship-for-higher-education-a-guide-for-students-101797838053292.html": "2026-12-21",
-    "https://www.hindustantimes.com/india-news/clat-2027-counselling-process-on-hold-amid-row-over-final-answer-key-and-results-national-law-university-supreme-court-delhi-high-court-101797839666011.html": "2026-12-21"
+    "https://www.hindustantimes.com/india-news/clat-2027-counselling-process-on-hold-amid-row-over-final-answer-key-and-results-national-law-university-supreme-court-delhi-high-court-101797839666011.html": "2026-12-21",
+    "https://www.ndtv.com/india-news/sonia-gandhis-first-reaction-after-fir-against-her-over-voter-list-row-12492752": "2026-12-21"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2473,10 +2474,8 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-21T07:31:58.686Z",
-    "pending": [
-      "ippb-recruitment-2027-apply-for-285-assistant-manager-and"
-    ]
+    "last": "2026-12-21T09:02:07.200Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-21",
