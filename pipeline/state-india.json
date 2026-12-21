@@ -2452,7 +2452,8 @@
     "https://www.hindustantimes.com/education/features/how-to-find-the-right-scholarship-for-higher-education-a-guide-for-students-101797838053292.html": "2026-12-21",
     "https://www.hindustantimes.com/india-news/clat-2027-counselling-process-on-hold-amid-row-over-final-answer-key-and-results-national-law-university-supreme-court-delhi-high-court-101797839666011.html": "2026-12-21",
     "https://www.ndtv.com/india-news/sonia-gandhis-first-reaction-after-fir-against-her-over-voter-list-row-12492752": "2026-12-21",
-    "https://www.hindustantimes.com/education/board-exams/bihar-board-10th-timetable-2027-bseb-matric-exam-datesheet-released-check-schedule-here-101797846699287.html": "2026-12-21"
+    "https://www.hindustantimes.com/education/board-exams/bihar-board-10th-timetable-2027-bseb-matric-exam-datesheet-released-check-schedule-here-101797846699287.html": "2026-12-21",
+    "https://www.hindustantimes.com/education/board-exams/assam-board-hs-exam-2027-timetable-ahsec-class-12-revised-datesheet-released-check-schedule-here-101797851804900.html": "2026-12-21"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2475,12 +2476,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-21T10:31:50.334Z",
+    "last": "2026-12-21T12:01:42.633Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-21",
-    "count": 69,
-    "reports": 68
+    "count": 70,
+    "reports": 69
   }
 }
