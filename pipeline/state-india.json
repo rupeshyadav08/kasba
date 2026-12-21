@@ -2400,7 +2400,20 @@
     "https://www.livemint.com/market/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays-11797814018744.html": "2026-12-21",
     "https://www.livemint.com/market/banks-and-tech-lift-australian-shares-nz-hits-record-high-11797813774035.html": "2026-12-21",
     "https://www.livemint.com/market/bse-flexes-its-pricing-power-is-there-more-steam-left-11797743083205.html": "2026-12-21",
-    "https://www.hindustantimes.com/technology/waterproof-cctv-cameras-with-night-vision-8-options-for-round-the-clock-outdoor-security-and-surveillance-coverage-101797576607099.html": "2026-12-21"
+    "https://www.hindustantimes.com/technology/waterproof-cctv-cameras-with-night-vision-8-options-for-round-the-clock-outdoor-security-and-surveillance-coverage-101797576607099.html": "2026-12-21",
+    "https://www.bbc.com/hindi/live/cmlywye08wpet": "2026-12-21",
+    "https://www.aajtak.in/india/news/story/parliament-winter-session-nda-opposition-sir-chhattisgarh-adivasi-protest-sonia-gandhi-fir-ntc-vhrw-dskc-2726887-2026-12-21": "2026-12-21",
+    "https://www.aajtak.in/sports/cricket/story/india-team-refuses-to-accept-u19-womens-asia-cup-trophy-from-mohsin-naqvi-after-win-aksp-dskc-2726771-2026-12-20": "2026-12-21",
+    "https://www.manoramaonline.com/news/latest-news/2026/12/19/dcc-general-secretary-arrested-sexually-assaulting-minor-boy-thiruvananthapuram.html": "2026-12-21",
+    "https://www.manoramaonline.com/karshakasree/features/2026/12/18/el-nino-impact-on-indian-agriculture-climate-change.html": "2026-12-21",
+    "https://www.bbc.com/tamil/articles/cm9d7d6858llo": "2026-12-21",
+    "https://www.hindutamil.in/news/sports/shubman-gill-and-kohli-brilliant-batting-india-wins-odi-series-versus-sri-lanka": "2026-12-21",
+    "https://www.aajtak.in/live-score/cricket/new-zealand-women-bangladesh-women-live-cricket-scorecard-271663": "2026-12-21",
+    "https://www.manoramaonline.com/sports/cricket/2026/12/19/sreesanth-urges-sanju-samson-ipl-kerala-cricket-players-request.html": "2026-12-21",
+    "https://www.hindustantimes.com/entertainment/hollywood/timothe-chalamet-goes-off-script-during-saturday-night-live-closing-with-anti-ai-message-urges-those-in-power-to-introduce-safeguards-dune-part-three-101797815915587.html": "2026-12-21",
+    "https://www.livemint.com/market/soybeans-rise-for-4th-session-on-brazilian-weather-demand-11797816445941.html": "2026-12-21",
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-21-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11797813901060.html": "2026-12-21",
+    "https://www.livemint.com/market/gold-price-volatility-threatens-to-derail-gold-loan-nbfc-growth-11797738804783.html": "2026-12-21"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2424,11 +2437,20 @@
   ],
   "deploy": {
     "last": "2026-12-21T01:05:58.924Z",
-    "pending": []
+    "pending": [
+      "parliament-winter-session-begins-today-congress-seeks",
+      "suryakumar-yadav-india-u19-women-refuse-mohsin-naqvi-s-asia",
+      "thiruvananthapuram-dcc-general-secretary-arrested-over",
+      "el-nino-india-may-lose-1-2-lakh-crore-rabi-sowing-down",
+      "sreesanth-asks-sanju-samson-to-step-in-for-malayali-players",
+      "timothe-e-chalamet-asks-for-ai-guardrails-in-saturday-night",
+      "soybeans-rise-for-fourth-straight-session-up-0-8-on-chicago",
+      "gold-loan-nbfcs-face-pressure-as-gold-price-swings-threaten"
+    ]
   },
   "daily": {
     "date": "2026-12-21",
-    "count": 37,
-    "reports": 37
+    "count": 45,
+    "reports": 45
   }
 }
