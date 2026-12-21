@@ -5817,11 +5817,12 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352631": "2026-12-21",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352698": "2026-12-21",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233": "2026-12-21",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64232": "2026-12-21"
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64232": "2026-12-21",
+    "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf": "2026-12-21"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-21T17:17:25.172Z",
+    "last": "2026-12-21T21:53:11.020Z",
     "pending": []
   },
   "sources": [
@@ -5840,8 +5841,8 @@
     "cag"
   ],
   "daily": {
-    "date": "2026-12-21",
-    "count": 78,
-    "reports": 72
+    "date": "2026-12-22",
+    "count": 1,
+    "reports": 0
   }
 }
