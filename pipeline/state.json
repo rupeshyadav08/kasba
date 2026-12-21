@@ -5769,11 +5769,43 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352305": "2026-12-21",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352272": "2026-12-21",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352322": "2026-12-21",
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352324": "2026-12-21"
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352324": "2026-12-21",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352563": "2026-12-21",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352595": "2026-12-21",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352520": "2026-12-21",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352514": "2026-12-21",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352502": "2026-12-21",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352600": "2026-12-21",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352611": "2026-12-21",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352541": "2026-12-21",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352544": "2026-12-21",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352435": "2026-12-21",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352537": "2026-12-21",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352489": "2026-12-21",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352509": "2026-12-21",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352606": "2026-12-21",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352590": "2026-12-21",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352534": "2026-12-21",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352498": "2026-12-21",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352486": "2026-12-21",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352443": "2026-12-21",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352433": "2026-12-21",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64231": "2026-12-21",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64230": "2026-12-21",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13794&Mode=0": "2026-12-21",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7205-of-2026-filed-by-nitin-goel_106401.html": "2026-12-21",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7204-of-2026-filed-by-dharmesh-mukesh-sarwan_106399.html": "2026-12-21",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7203-of-2026-filed-by-utkarsh-chheda_106397.html": "2026-12-21",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-21-12-2026-against-rajesh-nath-pan-edrpr4810k-and-shubham-rai-pan-dxspr9776l-defaulters-in-the-matter-of-unregistered-investment-advisory-under-recovery-certificate-_106395.html": "2026-12-21",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-21-12-2026-against-niranjan-d-agarwal-pan-adfpa1858g-defaulter-in-the-matter-of-kalahridhaan-trendz-limited-under-recovery-certificate-no-9308-of-2026_106393.html": "2026-12-21",
+    "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html": "2026-12-21",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/judgment-dated-18-12-2026-passed-by-the-hon-ble-sebi-special-court-mumbai-in-sebi-special-case-no-35-of-2015-sebi-v-prakash-fotran-softech-ltd-and-anr-_106403.html": "2026-12-21",
+    "https://nta.ac.in/Download/Notice/Notice_20261221181802.pdf": "2026-12-21",
+    "https://nta.ac.in/Download/Notice/Notice_20261221170648.pdf": "2026-12-21"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-21T09:07:08.849Z",
+    "last": "2026-12-21T13:35:12.768Z",
     "pending": []
   },
   "sources": [
@@ -5793,7 +5825,7 @@
   ],
   "daily": {
     "date": "2026-12-21",
-    "count": 68,
-    "reports": 67
+    "count": 73,
+    "reports": 69
   }
 }
