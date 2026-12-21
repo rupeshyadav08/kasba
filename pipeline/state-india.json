@@ -2447,7 +2447,8 @@
     "https://www.hindustantimes.com/education/competitive-exams/cmat-2027-registration-date-extended-till-december-23-apply-at-cmatntanicin-101797830731054.html": "2026-12-21",
     "https://www.hindustantimes.com/education/admissions/ailet-counselling-2027-nlu-delhi-releases-schedule-registration-ends-on-december-28-at-nationallawuniversitydelhiin-101797833009543.html": "2026-12-21",
     "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-hit-fresh-52-week-low-as-rs-965-crore-buyback-put-on-hold-check-next-board-meeting-date-11797830091507.html": "2026-12-21",
-    "https://ummid.com/news/2026/12/20/rrb-ntpc-cen-06-2026-cbt-1-admit-card-out-link-to-download.html": "2026-12-21"
+    "https://ummid.com/news/2026/12/20/rrb-ntpc-cen-06-2026-cbt-1-admit-card-out-link-to-download.html": "2026-12-21",
+    "https://www.hindustantimes.com/education/employment-news/ippb-recruitment-2027-apply-for-285-assistant-manager-and-junior-associate-posts-at-ippbonline-bank-in-details-here-101797837563061.html": "2026-12-21"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2471,11 +2472,13 @@
   ],
   "deploy": {
     "last": "2026-12-21T07:31:58.686Z",
-    "pending": []
+    "pending": [
+      "ippb-recruitment-2027-apply-for-285-assistant-manager-and"
+    ]
   },
   "daily": {
     "date": "2026-12-21",
-    "count": 65,
-    "reports": 65
+    "count": 66,
+    "reports": 66
   }
 }
