@@ -2486,7 +2486,17 @@
     "https://www.espn.in/football/story/_/id/50839437/manchester-united-lose-arsenal-bottom-table": "2026-12-22",
     "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-22-december-11797869818567.html": "2026-12-22",
     "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-22-december-from-marketsmith-india-11797868634693.html": "2026-12-22",
-    "https://www.livemint.com/market/ipo/sagar-defence-ipo-can-its-technology-justify-a-premium-valuation-11797854726648.html": "2026-12-22"
+    "https://www.livemint.com/market/ipo/sagar-defence-ipo-can-its-technology-justify-a-premium-valuation-11797854726648.html": "2026-12-22",
+    "https://kannada.asianetnews.com/entertainment/rapper-yung-dsa-became-bigg-boss-20-winner-fans-unhappy-with-qazi-touqeer-not-winning-suc/articleshow-qly3nct": "2026-12-22",
+    "https://www.bbc.com/news/articles/crjee28d0pn8o": "2026-12-22",
+    "https://www.dinamalar.com/news/tamil-nadu-news/dmk-mla-vasantham-karthikeyan-ordered-to-surrender-jan-4/4409423": "2026-12-22",
+    "https://www.aajtak.in/sports/cricket/story/ipl-2027-bcci-rapp-1188-players-mayank-agarwal-karun-nair-bmsp-dskc-2727557-2026-12-21": "2026-12-22",
+    "https://www.asianetnews.com/kerala-news/centre-may-provide-25000-metric-tonnes-of-rice-for-distribution-under-a-scheme-named-anna-bhadratha-articleshow-gm7r8o9": "2026-12-22",
+    "https://www.aajtak.in/india/haryana/story/gurugram-ild-grand-society-fire-woman-dies-videos-ntc-vhrw-dskc-2727726-2026-12-22": "2026-12-22",
+    "https://kannada.asianetnews.com/karnataka-districts/cm-dk-shivakumar-unveils-new-kannada-flag-during-karnataka-assembly-special-session/articleshow-ylvwsl4": "2026-12-22",
+    "https://ddnews.gov.in/prime-minister-modi-is-in-varanasi-today-to-disburse-the-first-installment-of-rs-10000-to-women-2500-female-students-will-receive-scooters/": "2026-12-22",
+    "https://www.mathrubhumi.com/sports/cricket/shreyas-iyer-reacts-to-t20i-vs-odi-question-sri-lanka-series-tla47bv7": "2026-12-22",
+    "https://www.hindustantimes.com/entertainment/web-series/ananya-panday-has-risen-to-the-occasion-despite-biases-and-harsh-criticism-says-call-me-bae-2-director-collin-d-cunha-interview-101797778750651.html": "2026-12-22"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2510,11 +2520,20 @@
   ],
   "deploy": {
     "last": "2026-12-22T00:32:34.518Z",
-    "pending": []
+    "pending": [
+      "bigg-boss-20-winner-rapper-yung-dsa-wins-qazi-touqeer-runner",
+      "vasantham-karthikeyan-ordered-to-surrender-by-4-january",
+      "mayank-agarwal-among-8-indian-players-in-bcci-s-ipl-2027",
+      "anna-bhadratha-scheme-centre-may-give-kerala-25-000-metric",
+      "gurugram-ild-grand-society-fire-woman-dies-after-falling",
+      "pm-modi-in-varanasi-today-10-000-first-instalment-for-women",
+      "shreyas-iyer-not-dropped-from-odi-team-says-india-captain",
+      "call-me-bae-2-director-says-ananya-panday-rose-to-the"
+    ]
   },
   "daily": {
     "date": "2026-12-22",
-    "count": 34,
-    "reports": 33
+    "count": 42,
+    "reports": 41
   }
 }
