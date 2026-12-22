@@ -2542,7 +2542,8 @@
     "https://www.hindustantimes.com/entertainment/tv/pune-police-files-fir-against-bigg-boss-20-winner-yung-dsa-fans-after-they-disrupt-traffic-burst-firecrackers-and-perform-dangerous-vehicle-stunts-101797925874384.html": "2026-12-22",
     "https://www.hindustantimes.com/education/employment-news/nlc-apprentice-recruitment-2026-registration-for-544-posts-begins-on-december-23-at-nlcindia-in-check-details-101797930050779.html": "2026-12-22",
     "https://www.hindustantimes.com/education/news/nandannilekani-led-task-force-met-nta-officials-over-8-times-since-july-discussion-on-mode-and-error-free-neet-101797930765227.html": "2026-12-22",
-    "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/cr.pdf": "2026-12-22"
+    "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/cr.pdf": "2026-12-22",
+    "https://www.hindustantimes.com/education/competitive-exams/icai-ca-may-2027-exam-datesheet-released-at-icai-org-check-final-inter-and-foundation-course-exam-dates-101797936293117.html": "2026-12-22"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2566,11 +2567,13 @@
   ],
   "deploy": {
     "last": "2026-12-22T10:31:56.525Z",
-    "pending": []
+    "pending": [
+      "icai-ca-may-2027-datesheet-out-final-exams-3-13-may-inter-4"
+    ]
   },
   "daily": {
     "date": "2026-12-22",
-    "count": 71,
-    "reports": 70
+    "count": 72,
+    "reports": 71
   }
 }
