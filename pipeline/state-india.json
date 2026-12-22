@@ -2543,7 +2543,8 @@
     "https://www.hindustantimes.com/education/employment-news/nlc-apprentice-recruitment-2026-registration-for-544-posts-begins-on-december-23-at-nlcindia-in-check-details-101797930050779.html": "2026-12-22",
     "https://www.hindustantimes.com/education/news/nandannilekani-led-task-force-met-nta-officials-over-8-times-since-july-discussion-on-mode-and-error-free-neet-101797930765227.html": "2026-12-22",
     "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/cr.pdf": "2026-12-22",
-    "https://www.hindustantimes.com/education/competitive-exams/icai-ca-may-2027-exam-datesheet-released-at-icai-org-check-final-inter-and-foundation-course-exam-dates-101797936293117.html": "2026-12-22"
+    "https://www.hindustantimes.com/education/competitive-exams/icai-ca-may-2027-exam-datesheet-released-at-icai-org-check-final-inter-and-foundation-course-exam-dates-101797936293117.html": "2026-12-22",
+    "https://www.hindustantimes.com/entertainment/tamil-cinema/fahadh-faasil-asareeri-rated-21-by-singapore-certification-board-fans-surprised-by-c-prem-kumar-violence-and-gore-turn-101797939014457.html": "2026-12-22"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2566,12 +2567,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-22T12:01:29.882Z",
+    "last": "2026-12-22T13:02:01.370Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-22",
-    "count": 72,
-    "reports": 71
+    "count": 73,
+    "reports": 72
   }
 }
