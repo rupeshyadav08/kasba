@@ -2478,7 +2478,15 @@
     "https://www.livemint.com/money/personal-finance/aditya-birla-sl-pension-fund-launches-nps-swasthya-with-30-lakh-health-cover-eligibility-and-benefits-explained-11797871576054.html": "2026-12-22",
     "https://www.hindustantimes.com/technology/keep-your-attention-on-the-people-in-the-room-while-these-5-ai-voice-recorders-capture-meetings-and-prepare-notes-for-later-101797866266944.html": "2026-12-22",
     "https://www.hindustantimes.com/technology/no-watch-face-no-notifications-just-health-tracking-is-google-fitbit-air-the-wearable-you-need-101797845199035.html": "2026-12-22",
-    "https://www.hindustantimes.com/technology/cold-winter-mornings-call-for-coffee-these-coffee-machines-make-multiple-types-of-coffee-101797590733976.html": "2026-12-22"
+    "https://www.hindustantimes.com/technology/cold-winter-mornings-call-for-coffee-these-coffee-machines-make-multiple-types-of-coffee-101797590733976.html": "2026-12-22",
+    "https://www.ndtv.com/india-news/chilling-cctv-video-of-dtc-bus-running-over-commuters-in-deadly-delhi-crash-12495170": "2026-12-22",
+    "https://www.yahoo.com/entertainment/celebrity/fashion/articles/charli-xcx-bares-her-bra-204035942.html": "2026-12-22",
+    "https://www.espn.com/nba/story/_/id/50851513/nike-terminates-partnership-rockets-star-kevin-durant": "2026-12-22",
+    "https://www.team-bhp.com/news/maruti-suzuki-y43-compact-suv-spotted-testing": "2026-12-22",
+    "https://www.espn.in/football/story/_/id/50839437/manchester-united-lose-arsenal-bottom-table": "2026-12-22",
+    "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-22-december-11797869818567.html": "2026-12-22",
+    "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-22-december-from-marketsmith-india-11797868634693.html": "2026-12-22",
+    "https://www.livemint.com/market/ipo/sagar-defence-ipo-can-its-technology-justify-a-premium-valuation-11797854726648.html": "2026-12-22"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2501,12 +2509,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-21T21:55:08.609Z",
+    "last": "2026-12-22T00:32:34.518Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-22",
-    "count": 30,
-    "reports": 29
+    "count": 34,
+    "reports": 33
   }
 }
