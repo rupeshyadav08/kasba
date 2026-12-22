@@ -2528,7 +2528,8 @@
     "https://www.hindustantimes.com/entertainment/bollywood/koffee-with-karan-season-9-samay-raina-roasts-malaika-arora-farah-khan-says-the-comedians-dance-will-make-her-seek-therapy-101797903765716.html": "2026-12-22",
     "https://www.hindustantimes.com/sports/football/roberto-martinez-takes-over-as-usa-coach-101797904048588.html": "2026-12-22",
     "https://www.hindustantimes.com/sports/football/tenman-aston-villa-hold-firm-as-alysson-double-sinks-chelsea-101797903773483.html": "2026-12-22",
-    "https://www.livemint.com/market/centuryold-private-debt-market-doubles-in-three-years-on-ai-11797905566434.html": "2026-12-22"
+    "https://www.livemint.com/market/centuryold-private-debt-market-doubles-in-three-years-on-ai-11797905566434.html": "2026-12-22",
+    "https://www.thehindu.com/news/national/kerala/idukki-collector-told-to-restrict-forest-path-trek-to-sabarimala-based-on-kerala-hc-directive/article71841498.ece": "2026-12-22"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2551,12 +2552,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-22T02:33:20.861Z",
+    "last": "2026-12-22T05:01:42.578Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-22",
-    "count": 61,
-    "reports": 60
+    "count": 62,
+    "reports": 61
   }
 }
