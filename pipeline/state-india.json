@@ -2508,7 +2508,16 @@
     "https://www.jagran.com/bihar/gaya-ishwar-chaudhary-halt-paddy-transportation-boosts-railway-revenue-40475791.html": "2026-12-22",
     "https://www.hindustantimes.com/entertainment/telugu-cinema/rashmika-mandanna-struggles-to-walk-as-she-arrives-at-mysaa-trailer-launch-despite-a-back-injury-says-she-s-on-painkillers-101797856936540.html": "2026-12-22",
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-22-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11797900363560.html": "2026-12-22",
-    "https://www.livemint.com/money/uttar-pradesh-cm-kamal-yojana-pm-modi-yogi-adityanath-first-instalment-date-time-december-22-varanasi-11797899858500.html": "2026-12-22"
+    "https://www.livemint.com/money/uttar-pradesh-cm-kamal-yojana-pm-modi-yogi-adityanath-first-instalment-date-time-december-22-varanasi-11797899858500.html": "2026-12-22",
+    "https://www.aajtak.in/sports/cricket/story/javed-miandad-slams-pcb-over-mitchell-marsh-77-crore-psl-deal-bmsp-dskc-2727526-2026-12-21": "2026-12-22",
+    "https://www.anandabazar.com/west-bengal/kunal-ghosh-went-to-parliament-ritabrata-banerjee-slams-dgtl/cid/1734601": "2026-12-22",
+    "https://www.anandabazar.com/sports/cricket/t20i-captain-shreyas-iyer-hit-back-at-a-reporter-after-being-asked-whether-the-upcoming-series-was-crucial-for-him-dgtl/cid/1734612": "2026-12-22",
+    "https://www.eenadu.net/telugu-news/business/minister-nirmala-sitharaman-says-to-banks-on-bad-gold-loans-donot-rush-to-auction-give-customers-ti/0199/126232963": "2026-12-22",
+    "https://www.eenadu.net/videos/playvideo/the-soul-of-yellamma-lyrical-song/2/83284": "2026-12-22",
+    "https://www.v6velugu.com/health-insurance-premiums-doubled-over-the-past-four-years": "2026-12-22",
+    "https://www.aajtak.in/short-videos/video/numerology-daily-horoscope-predictions-for-numbers-1-to-9-ytvd-2727030-2026-12-21": "2026-12-22",
+    "https://www.narendramodi.in/hi/prime-minister-narendra-modi-condoles-the-loss-of-lives-in-sangam-vihar-delhi": "2026-12-22",
+    "https://www.eenadu.net/breaking-news/426014753": "2026-12-22"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2532,11 +2541,18 @@
   ],
   "deploy": {
     "last": "2026-12-22T01:33:15.017Z",
-    "pending": []
+    "pending": [
+      "pakistan-super-league-javed-miandad-objects-to-mitchell",
+      "kunal-ghosh-in-delhi-meeting-with-samik-bhattacharya-sparks",
+      "gold-loan-nirmala-sitharaman-asks-banks-not-to-rush",
+      "prabhas-launches-the-soul-of-yellamma-song-from-yellamma",
+      "senior-citizen-health-insurance-premiums-up-to-50-higher",
+      "delhi-sangam-vihar-dtc-bus-accident-8-dead-families-grieve"
+    ]
   },
   "daily": {
     "date": "2026-12-22",
-    "count": 49,
-    "reports": 48
+    "count": 55,
+    "reports": 54
   }
 }
