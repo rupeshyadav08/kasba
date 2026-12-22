@@ -9,9 +9,9 @@ steps: ["Open the official site neet.nta.nic.in.", "Under Latest News, open the 
 faq: [{"q": "What is NEET UG for?", "a": "Admission to MBBS, BDS, AYUSH and some other medical courses. It is the single national entrance exam for them."}, {"q": "Who conducts NEET UG?", "a": "The National Testing Agency (NTA)."}, {"q": "Who conducts NEET counselling?", "a": "The Medical Counselling Committee (MCC) handles All India Quota seats. Each state's own body handles state quota seats."}]
 order: 41
 updated: "2026-12-22"
-now: "The NEET-UG 2026 exam was cancelled on 12 May over paper leak allegations, and the re-test was held on 21 June with nearly 20 lakh candidates appearing. According to Ministry of Education figures, the NTA received ₹345 crore in application fees and has refunded ₹294.83 crore to 19,32,508 candidates. No exam fee was charged for the re-test."
-nowFacts: ["NEET-UG 2026 exam cancelled on 12 May; re-test held on 21 June with nearly 20 lakh candidates","NTA received ₹345 crore in application fees (Ministry of Education figures)","NTA refunded ₹294.83 crore to 19,32,508 candidates","Refund portal was open from 22 May to 31 July","No exam fee was charged for the re-test"]
-nowStory: "neet-ug-2026-nta-refunded-294-83-crore-to-19-32-lakh"
+now: "NEET UG 2027 will be held on 2 May, with work underway to make it leak-proof. The Nandan Nilekani-led task force has met NTA officials eight to 10 times in the last five months. NTA told the Supreme Court on 11 December that it is ready to conduct the exam in any mode, and the mode will be decided in consultation with the Health Ministry."
+nowFacts: ["NEET UG 2027 exam will be held on 2 May","Task force met NTA officials eight to 10 times in the last five months","NTA affidavit to Supreme Court on 11 December: ready to conduct exam in either mode","Exam mode to be decided in consultation with the Ministry of Health and Family Welfare","Task force was announced by Prime Minister Narendra Modi on 26 July"]
+nowStory: "neet-ug-2027-nandan-nilekani-task-force-met-nta-officials-8"
 ---
 
 **NEET (UG)** is the national entrance exam for MBBS, BDS and AYUSH courses in medical colleges. It is conducted by the **National Testing Agency (NTA)**.

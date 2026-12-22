@@ -2540,7 +2540,8 @@
     "https://www.hindustantimes.com/education/board-exams/bihar-board-12th-exam-2027-timetable-bseb-higher-secondary-datesheet-released-check-schedule-here-101797924525359.html": "2026-12-22",
     "https://www.livemint.com/market/stock-market-news/rvnl-dividend-2026-stock-with-over-400-returns-in-5-yrs-fixed-board-meeting-date-to-announce-amount-check-record-date-11797924790794.html": "2026-12-22",
     "https://www.hindustantimes.com/entertainment/tv/pune-police-files-fir-against-bigg-boss-20-winner-yung-dsa-fans-after-they-disrupt-traffic-burst-firecrackers-and-perform-dangerous-vehicle-stunts-101797925874384.html": "2026-12-22",
-    "https://www.hindustantimes.com/education/employment-news/nlc-apprentice-recruitment-2026-registration-for-544-posts-begins-on-december-23-at-nlcindia-in-check-details-101797930050779.html": "2026-12-22"
+    "https://www.hindustantimes.com/education/employment-news/nlc-apprentice-recruitment-2026-registration-for-544-posts-begins-on-december-23-at-nlcindia-in-check-details-101797930050779.html": "2026-12-22",
+    "https://www.hindustantimes.com/education/news/nandannilekani-led-task-force-met-nta-officials-over-8-times-since-july-discussion-on-mode-and-error-free-neet-101797930765227.html": "2026-12-22"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2564,11 +2565,13 @@
   ],
   "deploy": {
     "last": "2026-12-22T09:31:52.056Z",
-    "pending": []
+    "pending": [
+      "neet-ug-2027-nandan-nilekani-task-force-met-nta-officials-8"
+    ]
   },
   "daily": {
     "date": "2026-12-22",
-    "count": 70,
-    "reports": 69
+    "count": 71,
+    "reports": 70
   }
 }
