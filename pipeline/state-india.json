@@ -2538,7 +2538,8 @@
     "https://www.hindustantimes.com/education/news/telangana-youth-caught-using-ai-edited-hall-ticket-to-impersonate-candidate-in-police-exam-in-kukatpally-101797917774561.html": "2026-12-22",
     "https://www.hindustantimes.com/education/competitive-exams/cuet-pg-2027-registration-begins-at-nta-gov-in-exams-cuet-pg-direct-link-exam-dates-here-101797919294223.html": "2026-12-22",
     "https://www.hindustantimes.com/education/board-exams/bihar-board-12th-exam-2027-timetable-bseb-higher-secondary-datesheet-released-check-schedule-here-101797924525359.html": "2026-12-22",
-    "https://www.livemint.com/market/stock-market-news/rvnl-dividend-2026-stock-with-over-400-returns-in-5-yrs-fixed-board-meeting-date-to-announce-amount-check-record-date-11797924790794.html": "2026-12-22"
+    "https://www.livemint.com/market/stock-market-news/rvnl-dividend-2026-stock-with-over-400-returns-in-5-yrs-fixed-board-meeting-date-to-announce-amount-check-record-date-11797924790794.html": "2026-12-22",
+    "https://www.hindustantimes.com/entertainment/tv/pune-police-files-fir-against-bigg-boss-20-winner-yung-dsa-fans-after-they-disrupt-traffic-burst-firecrackers-and-perform-dangerous-vehicle-stunts-101797925874384.html": "2026-12-22"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2562,11 +2563,13 @@
   ],
   "deploy": {
     "last": "2026-12-22T08:02:08.332Z",
-    "pending": []
+    "pending": [
+      "pune-police-file-fir-against-bigg-boss-20-winner-yung-dsa-s"
+    ]
   },
   "daily": {
     "date": "2026-12-22",
-    "count": 68,
-    "reports": 67
+    "count": 69,
+    "reports": 68
   }
 }
