@@ -2591,7 +2591,18 @@
     "https://www.livemint.com/money/personal-finance/where-did-mutual-fund-sip-investors-invest-in-2026-how-flexi-small-and-mid-cap-funds-attracted-equity-inflows-11797955976041.html": "2026-12-23",
     "https://www.hindustantimes.com/technology/my-work-from-home-desk-needs-a-second-screen-and-these-27-inch-monitors-fit-the-budget-101797938786031.html": "2026-12-23",
     "https://www.hindustantimes.com/technology/5-smart-air-purifiers-under-15-000-with-real-time-aqi-displays-built-for-severe-north-india-winter-smog-101797841022515.html": "2026-12-23",
-    "https://www.hindustantimes.com/technology/want-to-see-your-food-while-it-cooks-all-glass-air-fryers-offer-a-different-approach-101797847861725.html": "2026-12-23"
+    "https://www.hindustantimes.com/technology/want-to-see-your-food-while-it-cooks-all-glass-air-fryers-offer-a-different-approach-101797847861725.html": "2026-12-23",
+    "https://www.dinamalar.com/news/india-tamil-news/first-t20i-india-won-by-5-wickets/4410953": "2026-12-23",
+    "https://www.facebook.com/RTVTeluguDigital/videos/%E0%B0%89%E0%B0%AA%E0%B1%8D%E0%B0%AA%E0%B0%B2%E0%B1%8D%E0%B0%B2%E0%B1%8B-%E0%B0%A8%E0%B0%B5%E0%B0%B5%E0%B0%A7%E0%B1%81%E0%B0%B5%E0%B1%81-%E0%B0%85%E0%B0%A6%E0%B1%83%E0%B0%B6%E0%B1%8D%E0%B0%AF%E0%B0%82-%E0%B0%AE%E0%B0%82%E0%B0%97%E0%B0%B3%E0%B0%B8%E0%B1%82%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%82-%E0%B0%B5%E0%B0%A6%E0%B0%BF%E0%B0%B2%E0%B1%87%E0%B0%B8%E0%B0%BF-3-%E0%B0%AA%E0%B1%87%E0%B0%9C%E0%B1%80%E0%B0%B2-%E0%B0%B2%E0%B1%86%E0%B0%9F%E0%B0%B0%E0%B1%8D-uppal-hyderabad-newlym/2397574894426329/": "2026-12-23",
+    "https://www.eenadu.net/telugu-news/sports/india-won-on-sri-lanka-in-1st-t20/0499/126233572": "2026-12-23",
+    "https://www.bhaskar.com/local/uttar-pradesh/shahjahanpur/bijlipura/news/shahjahanpur-mahotsav-film-screening-somendra-singh-honoured-140061872.html": "2026-12-23",
+    "https://www.amarujala.com/uttar-pradesh/budaun/raid-on-sugarcane-procurement-center-allegations-of-short-weighing-badaun-news-c-123-1-bdn1037-180619-2026-12-23": "2026-12-23",
+    "https://www.thanthitv.com/news/politics/mk-stalin-the-post-of-governor-is-merely-a-decorative-doll-stalins-fiery-remark": "2026-12-23",
+    "https://www.anandabazar.com/sports/cricket/india-beats-sri-lanka-by-5-wickets-in-first-t20i-dgtl/cid/1734826": "2026-12-23",
+    "https://www.anandabazar.com/india/delhi-remains-silent-regarding-sheikh-hasinas-announcement-of-her-return-prnt/cid/1734863": "2026-12-23",
+    "https://www.ndtv.com/offbeat/mumbai-creator-finds-rapido-rider-who-lost-phone-in-pothole-gifts-him-brand-new-smartphone-12499623": "2026-12-23",
+    "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-23-december-from-marketsmith-india-11797959806989.html": "2026-12-23",
+    "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-23-december-11797959840612.html": "2026-12-23"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2615,11 +2626,17 @@
   ],
   "deploy": {
     "last": "2026-12-23T00:04:03.325Z",
-    "pending": []
+    "pending": [
+      "india-vs-sri-lanka-first-t20-india-win-by-5-wickets-lead",
+      "woman-goes-missing-in-hyderabad-s-uppal-a-month-after",
+      "budaun-sugarcane-purchase-centres-raided-over-short-weighing",
+      "tamil-nadu-stalin-calls-governor-s-post-a-decorative-doll",
+      "sheikh-hasina-says-she-may-return-to-bangladesh-between-25"
+    ]
   },
   "daily": {
     "date": "2026-12-23",
-    "count": 31,
-    "reports": 31
+    "count": 36,
+    "reports": 36
   }
 }
