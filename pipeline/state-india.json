@@ -2646,7 +2646,8 @@
     "https://www.hindustantimes.com/education/news/andhra-cm-announces-recruitment-of-3-000-teachers-ai-tutors-in-schools-101797997823962.html": "2026-12-23",
     "https://thecommunemag.com/christ-is-a-part-of-my-lifes-journey-my-eyes-well-up-thinking-of-him-says-travancore-devaswom-board-chief-k-jayakumar-as-devotees-suffer-in-sabarimala/": "2026-12-23",
     "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Integrated-72nd-Pre-CCE-Exam_BPSC-20261222-3umnvi.pdf": "2026-12-23",
-    "https://www.hindustantimes.com/education/competitive-exams/cmat-2027-extended-registration-window-closes-today-at-cmat-nta-nic-in-exam-on-february-11-101797999850784.html": "2026-12-23"
+    "https://www.hindustantimes.com/education/competitive-exams/cmat-2027-extended-registration-window-closes-today-at-cmat-nta-nic-in-exam-on-february-11-101797999850784.html": "2026-12-23",
+    "https://www.hindustantimes.com/education/employment-news/rrb-je-cbt-2-exam-dates-announced-to-be-held-in-january-check-exam-pattern-101798005004245.html": "2026-12-23"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2670,11 +2671,13 @@
   ],
   "deploy": {
     "last": "2026-12-23T05:31:54.262Z",
-    "pending": []
+    "pending": [
+      "rrb-je-cbt-2-exam-on-19-january-2027-150-questions"
+    ]
   },
   "daily": {
     "date": "2026-12-23",
-    "count": 63,
-    "reports": 63
+    "count": 64,
+    "reports": 64
   }
 }
