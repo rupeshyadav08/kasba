@@ -2635,7 +2635,13 @@
     "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-jio-financial-vedanta-aluminium-bse-shares-in-focus-on-wednesday-dec-23-full-list-here-11797989733769.html": "2026-12-23",
     "https://www.livemint.com/market/cryptocurrency/bitcoin-jumps-8-as-anthropic-explores-quantum-proof-cryptography-what-investors-need-to-know-11797988794299.html": "2026-12-23",
     "https://www.livemint.com/money/personal-finance/new-year-gift-for-pensioners-this-state-govt-approves-more-retirement-dues-payments-to-reach-bank-accounts-in-jan-2027-11797987219866.html": "2026-12-23",
-    "https://www.hindustantimes.com/technology/pocketsized-cameras-with-compact-designs-sharp-imaging-and-versatile-features-for-travel-vlogging-and-everyday-photography-101797595771916.html": "2026-12-23"
+    "https://www.hindustantimes.com/technology/pocketsized-cameras-with-compact-designs-sharp-imaging-and-versatile-features-for-travel-vlogging-and-everyday-photography-101797595771916.html": "2026-12-23",
+    "https://www.cricbuzz.com/live-cricket-scores/185810/thai-vs-uz-1st-t20i-uzbekistan-tour-of-thailand-2026": "2026-12-23",
+    "https://navbharatlive.com/uttar-pradesh/noida/dense-fog-triggers-multi-vehicle-collision-on-dadri-bypass-greater-noida-many-injured-ags10": "2026-12-23",
+    "https://www.btpm.org/local/2026-12-22/buffalo-prepares-to-ring-in-2027-with-39th-annual-new-years-eve-ball-drop": "2026-12-23",
+    "https://www.metrovaartha.com/news/mumbai/00b0jpficw": "2026-12-23",
+    "https://navbharatlive.com/business/sagar-defence-ipo-defence-story-or-exit-window-for-promoters-and-big-investors-kns18": "2026-12-23",
+    "https://www.ndtv.com/business-news/investors-lose-rs-7-lakh-crore-in-4-hours-why-are-stock-markets-crashing-today-12497960": "2026-12-23"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2659,11 +2665,16 @@
   ],
   "deploy": {
     "last": "2026-12-23T02:05:17.486Z",
-    "pending": []
+    "pending": [
+      "greater-noida-several-vehicles-collide-on-dadri-bypass-in",
+      "air-india-check-in-at-mumbai-airport-now-closes-75-minutes",
+      "sagar-defence-engineering-ipo-10-subscribed-on-day-one-sebi",
+      "share-market-crash-investors-lose-8-lakh-crore-in-4-hours"
+    ]
   },
   "daily": {
     "date": "2026-12-23",
-    "count": 56,
-    "reports": 56
+    "count": 60,
+    "reports": 60
   }
 }
