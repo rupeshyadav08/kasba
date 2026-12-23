@@ -2645,7 +2645,8 @@
     "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-2026-ioc-board-meeting-today-to-announce-amount-per-share-record-date-11797993582483.html": "2026-12-23",
     "https://www.hindustantimes.com/education/news/andhra-cm-announces-recruitment-of-3-000-teachers-ai-tutors-in-schools-101797997823962.html": "2026-12-23",
     "https://thecommunemag.com/christ-is-a-part-of-my-lifes-journey-my-eyes-well-up-thinking-of-him-says-travancore-devaswom-board-chief-k-jayakumar-as-devotees-suffer-in-sabarimala/": "2026-12-23",
-    "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Integrated-72nd-Pre-CCE-Exam_BPSC-20261222-3umnvi.pdf": "2026-12-23"
+    "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Integrated-72nd-Pre-CCE-Exam_BPSC-20261222-3umnvi.pdf": "2026-12-23",
+    "https://www.hindustantimes.com/education/competitive-exams/cmat-2027-extended-registration-window-closes-today-at-cmat-nta-nic-in-exam-on-february-11-101797999850784.html": "2026-12-23"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2668,14 +2669,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-23T04:31:49.646Z",
-    "pending": [
-      "sabarimala-crowd-crisis-nhrc-issues-notice-to-kerala-chief"
-    ]
+    "last": "2026-12-23T05:31:54.262Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-23",
-    "count": 62,
-    "reports": 62
+    "count": 63,
+    "reports": 63
   }
 }
