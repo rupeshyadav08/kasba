@@ -2575,7 +2575,23 @@
     "https://www.livemint.com/market/us-yields-subdued-as-oil-climb-offsets-drop-in-stocks-11797968560014.html": "2026-12-22",
     "https://www.livemint.com/market/commodities/gold-silver-prices-fall-on-mcx-why-are-bullion-rates-declining-key-factors-investors-should-watch-11797958398424.html": "2026-12-22",
     "https://www.livemint.com/market/ipo/sebi-to-examine-fund-managers-compliance-with-mutual-fund-rules-in-sagar-defence-ipo-11797949089342.html": "2026-12-22",
-    "https://www.livemint.com/money/how-charging-30-for-a-carry-bag-cost-red-tape-15-000-plus-11-000-in-consumer-court-litigation-expenses-know-case-11797960516167.html": "2026-12-22"
+    "https://www.livemint.com/money/how-charging-30-for-a-carry-bag-cost-red-tape-15-000-plus-11-000-in-consumer-court-litigation-expenses-know-case-11797960516167.html": "2026-12-22",
+    "https://navbharatlive.com/uttar-pradesh/up-budget-after-kamal-yojana-cm-kisan-kalyan-5000-rupees-for-farmers-kns18": "2026-12-23",
+    "https://www.hindutamil.in/news/astrology/daily-horoscope/daily-horoscope-330": "2026-12-23",
+    "https://www.rollingstone.com/music/music-news/sky-ferreira-charli-xcx-chains-of-love-demo-1235682294/": "2026-12-23",
+    "https://www.eenadu.net/telugu-news/movies/chiranjeevi-kamal-haasan-combo-megaverse-next-episode-promo-released/0201/126233350": "2026-12-23",
+    "https://www.barandbench.com/news/bombay-high-court-slams-bmc-for-insensitive-approach-in-mumbai-fish-market-relocation-row": "2026-12-23",
+    "https://www.eenadu.net/telugu-news/telangana/sc-railway-temporarily-cancelled-14-daily-trains/1801/126233337": "2026-12-23",
+    "https://www.cricinfo.com/series/icc-women-s-championship-2025-26-2029-1525333/new-zealand-women-vs-bangladesh-women-2nd-odi-1539525/full-scorecard": "2026-12-23",
+    "https://www.sporttv.pt/noticias/920639/-contra-a-corrente-do-jogo-yanis-begraoui-abre-o-marcador-para-o-estoril": "2026-12-23",
+    "https://www.hindustantimes.com/entertainment/music/50-cent-is-pardoned-by-new-york-gov-hochul-for-old-drug-convictions-101797973145604.html": "2026-12-23",
+    "https://www.livemint.com/market/gold-drop-extends-as-traders-weigh-energy-driven-inflation-risks-11797977297084.html": "2026-12-23",
+    "https://www.livemint.com/market/bitcoin-rallies-after-anthropic-research-on-quantum-threat-11797976079200.html": "2026-12-23",
+    "https://www.livemint.com/money/personal-finance/gold-price-fall-may-slow-muthoot-manappuram-iifl-finance-loan-growth-to-13-15-in-fy27-jefferies-11797959926558.html": "2026-12-23",
+    "https://www.livemint.com/money/personal-finance/where-did-mutual-fund-sip-investors-invest-in-2026-how-flexi-small-and-mid-cap-funds-attracted-equity-inflows-11797955976041.html": "2026-12-23",
+    "https://www.hindustantimes.com/technology/my-work-from-home-desk-needs-a-second-screen-and-these-27-inch-monitors-fit-the-budget-101797938786031.html": "2026-12-23",
+    "https://www.hindustantimes.com/technology/5-smart-air-purifiers-under-15-000-with-real-time-aqi-displays-built-for-severe-north-india-winter-smog-101797841022515.html": "2026-12-23",
+    "https://www.hindustantimes.com/technology/want-to-see-your-food-while-it-cooks-all-glass-air-fryers-offer-a-different-approach-101797847861725.html": "2026-12-23"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2598,12 +2614,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-22T20:55:58.572Z",
+    "last": "2026-12-23T00:04:03.325Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-23",
-    "count": 20,
-    "reports": 20
+    "count": 31,
+    "reports": 31
   }
 }
