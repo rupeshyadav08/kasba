@@ -2727,7 +2727,17 @@
     "https://www.hindustantimes.com/entertainment/telugu-cinema/vijay-deverakonda-told-rashmika-mandanna-that-her-approach-to-shooting-mysaa-underwater-scenes-wasnt-normal-worried-about-her-health-101798029173624.html": "2026-12-24",
     "https://www.hindustantimes.com/entertainment/web-series/lisa-mishra-on-ananya-panday-call-me-bae-season-2-women-joy-being-dismissed-as-frivolous-and-the-growing-threat-of-ai-deepfakes-101798030751190.html": "2026-12-24",
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-24-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11798072657412.html": "2026-12-24",
-    "https://www.livemint.com/money/personal-finance/demonetisation-cash-deposits-itat-pune-grants-5-lakh-relief-but-sustains-35-96-lakh-addition-over-unexplained-funds-11797963945355.html": "2026-12-24"
+    "https://www.livemint.com/money/personal-finance/demonetisation-cash-deposits-itat-pune-grants-5-lakh-relief-but-sustains-35-96-lakh-addition-over-unexplained-funds-11797963945355.html": "2026-12-24",
+    "https://www.downtoearth.org.in/climate-change/daily-weather-tracker-fresh-snowfall-forecast-in-himalayas-as-dense-fog-grips-northern-india": "2026-12-24",
+    "https://news.bet365.com/en-us/article/tyrese-maxey-player-props-vs-rockets-points-rebounds-assists-more/2026122313330823593": "2026-12-24",
+    "https://www.dinamani.com/sports/cricket/2026/Dec/23/aussies-sweat-on-injuries-sam-konstas-back-in-the-test-squad-changes-for-the-melbourne-test": "2026-12-24",
+    "https://www.amarujala.com/uttar-pradesh/basti/sugarcane-procurement-centers-inspected-farmers-concerns-inquired-about-basti-news-c-207-1-bst1005-174991-2026-12-24": "2026-12-24",
+    "https://www.polimernews.com/tamilnadunews/relief-for-farmers-1000-crore-allocated-in-the-first-phase-12939764": "2026-12-24",
+    "https://newsonair.gov.in/death-toll-of-indians-in-sharjah-road-accident-rises-to-11-consulate-extends-assistance/": "2026-12-24",
+    "https://www.wsj.com/politics/policy/house-democrats-target-trump-allies-including-susie-wiless-daughters-cde2c63b": "2026-12-24",
+    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tcs-bel-eicher-motors-shares-in-focus-on-thursday-dec-24-full-list-here-11798075097014.html": "2026-12-24",
+    "https://www.livemint.com/money/personal-finance/gen-z-takes-repeat-loans-faster-than-millennials-yet-has-lower-debt-and-fewer-defaults-cibil-finds-11798075304207.html": "2026-12-24",
+    "https://www.livemint.com/money/personal-finance/bank-holiday-today-24-december-thursday-sbi-hdfc-branches-shut-in-3-states-for-christmas-eve-check-reopening-date-11798073355784.html": "2026-12-24"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2751,11 +2761,20 @@
   ],
   "deploy": {
     "last": "2026-12-24T01:33:25.937Z",
-    "pending": []
+    "pending": [
+      "dense-fog-grips-delhi-ncr-and-north-india-rain-and-snow",
+      "australia-test-team-sam-konstas-returns-several-players-out",
+      "sugarcane-weighing-disputes-basti-centres-inspected-shamli",
+      "tamil-nadu-declares-24-districts-drought-hit-1-000-crore-for",
+      "sharjah-road-accident-death-toll-of-indians-rises-to-11-14",
+      "stock-market-tcs-bel-eicher-motors-shares-in-focus-on",
+      "cibil-report-gen-z-takes-repeat-loans-faster-than",
+      "bank-holiday-today-sbi-hdfc-branches-shut-in-mizoram"
+    ]
   },
   "daily": {
     "date": "2026-12-24",
-    "count": 38,
-    "reports": 37
+    "count": 46,
+    "reports": 45
   }
 }
