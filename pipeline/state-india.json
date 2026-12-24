@@ -2765,7 +2765,9 @@
     "https://www.hindustantimes.com/education/employment-news/rbi-grade-a-officer-recruitment-2026-last-date-today-to-apply-at-rbi-org-in-direct-link-here-101798088531970.html": "2026-12-24",
     "https://www.hindustantimes.com/education/competitive-exams/ctet-answer-key-2026-when-will-cbse-ctet-provisional-key-release-check-past-trends-here-101798090568689.html": "2026-12-24",
     "https://www.hindustantimes.com/education/exam-results/icai-ca-result-2026-expected-to-be-announced-in-first-week-of-january-ex-ccm-dhiraj-khandelwal-101798092080772.html": "2026-12-24",
-    "https://www.livemint.com/market/stock-market-news/sudarshan-chemical-buyback-board-approves-rs-210-crore-share-repurchase-check-price-other-key-details-11798094511652.html": "2026-12-24"
+    "https://www.livemint.com/market/stock-market-news/sudarshan-chemical-buyback-board-approves-rs-210-crore-share-repurchase-check-price-other-key-details-11798094511652.html": "2026-12-24",
+    "https://www.hindustantimes.com/education/news/bits-pilani-receives-1-million-alumni-pledge-to-fund-women-s-scholarship-boost-ai-research-101798096432996.html": "2026-12-24",
+    "https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-board-meeting-soon-to-announce-cash-reward-for-shareholders-record-date-fixed-11798096172697.html": "2026-12-24"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2788,12 +2790,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-24T07:02:12.237Z",
+    "last": "2026-12-24T08:02:13.944Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-24",
-    "count": 67,
-    "reports": 66
+    "count": 69,
+    "reports": 68
   }
 }
