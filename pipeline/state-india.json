@@ -2709,7 +2709,15 @@
     "https://www.livemint.com/market/copper-slips-as-traders-weigh-uncertainty-over-us-chip-curbs-11798056798362.html": "2026-12-24",
     "https://indianexpress.com/article/sports/cricket/haris-rauf-psl-pay-disparity-local-players-international-signings-11018231/": "2026-12-24",
     "https://www.thehindu.com/news/national/telangana/union-seeks-fare-regulation-for-app-based-transport-in-telangana/article71849260.ece": "2026-12-24",
-    "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-24-december-from-marketsmith-india-11798036463186.html": "2026-12-24"
+    "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-24-december-from-marketsmith-india-11798036463186.html": "2026-12-24",
+    "https://www.aajtak.in/business/utility/photo/aadhaar-card-free-email-id-update-uidai-service-by-31-december-tutd-2728787-2026-12-23": "2026-12-24",
+    "https://www.dinamalar.com/news/tamil-nadu-news/disclosure-of-property-details-of-government-employees-ends-on-the-31st/4411567": "2026-12-24",
+    "https://yourstory.com/2026/12/gabit-launches-new-health-and-fitness-wearable-gabit-band": "2026-12-24",
+    "https://canadiancyclist.com/index.php/photos/4299/2018-mtb-xc-championships/135465": "2026-12-24",
+    "https://movieweb.com/ballerina-ana-de-armas-streaming-hit-prime-video-2026/": "2026-12-24",
+    "https://www.nbcnews.com/tech/tech-news/hollywood-silicon-valley-calls-rein-ai-are-growing-louder-rcna615768": "2026-12-24",
+    "https://www.livemint.com/market/india-retains-top-rank-among-em-peers-as-rupee-equities-recover-in-november-11798016147530.html": "2026-12-24",
+    "https://www.hindustantimes.com/technology/dualchannel-vs-3-channel-dashcams-when-does-recording-inside-your-car-actually-make-sense-101797936788896.html": "2026-12-24"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2735,12 +2743,16 @@
     "last": "2026-12-24T00:02:59.637Z",
     "pending": [
       "psl-spending-on-overseas-stars-multan-sultans-owner-gohar",
-      "rapido-and-app-based-taxis-telangana-night-strike-from-24-to"
+      "rapido-and-app-based-taxis-telangana-night-strike-from-24-to",
+      "government-employees-property-details-last-date-31-december",
+      "gabit-band-launched-screenless-fitness-band-priced-at-13-500",
+      "ana-de-armas-ballerina-is-a-streaming-hit-on-prime-video",
+      "india-retains-top-rank-in-mint-s-em-tracker-as-rupee"
     ]
   },
   "daily": {
     "date": "2026-12-24",
-    "count": 27,
-    "reports": 26
+    "count": 31,
+    "reports": 30
   }
 }
