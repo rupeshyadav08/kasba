@@ -2717,7 +2717,17 @@
     "https://movieweb.com/ballerina-ana-de-armas-streaming-hit-prime-video-2026/": "2026-12-24",
     "https://www.nbcnews.com/tech/tech-news/hollywood-silicon-valley-calls-rein-ai-are-growing-louder-rcna615768": "2026-12-24",
     "https://www.livemint.com/market/india-retains-top-rank-among-em-peers-as-rupee-equities-recover-in-november-11798016147530.html": "2026-12-24",
-    "https://www.hindustantimes.com/technology/dualchannel-vs-3-channel-dashcams-when-does-recording-inside-your-car-actually-make-sense-101797936788896.html": "2026-12-24"
+    "https://www.hindustantimes.com/technology/dualchannel-vs-3-channel-dashcams-when-does-recording-inside-your-car-actually-make-sense-101797936788896.html": "2026-12-24",
+    "https://www.aajtak.in/india/himachal-pradesh/story/kullu-extreme-cold-grips-himachal-pradesh-hills-as-rivers-and-natural-water-sources-start-freezing-weather-update-lcly-strc-2728538-2026-12-23": "2026-12-24",
+    "https://www.eenadu.net/telugu-news/world/people-to-keep-cash-at-home-amid-growing-threat-of-ai-attacks/0899/126233092": "2026-12-24",
+    "https://www.bbc.com/tamil/articles/c6y994z93gzpo": "2026-12-24",
+    "https://www.dinamani.com/trade/2026/Dec/22/gold-price-continues-to-fall": "2026-12-24",
+    "https://shafaq.com/en/Iraq/PMF-commander-rejects-reported-demands-over-tanker-attacks": "2026-12-24",
+    "https://www.bloomberg.com/news/articles/2026-12-22/indian-banks-face-worst-cash-crunch-since-2010-on-tax-drain": "2026-12-24",
+    "https://www.hindustantimes.com/entertainment/telugu-cinema/vijay-deverakonda-told-rashmika-mandanna-that-her-approach-to-shooting-mysaa-underwater-scenes-wasnt-normal-worried-about-her-health-101798029173624.html": "2026-12-24",
+    "https://www.hindustantimes.com/entertainment/web-series/lisa-mishra-on-ananya-panday-call-me-bae-season-2-women-joy-being-dismissed-as-frivolous-and-the-growing-threat-of-ai-deepfakes-101798030751190.html": "2026-12-24",
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-24-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11798072657412.html": "2026-12-24",
+    "https://www.livemint.com/money/personal-finance/demonetisation-cash-deposits-itat-pune-grants-5-lakh-relief-but-sustains-35-96-lakh-addition-over-unexplained-funds-11797963945355.html": "2026-12-24"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2740,19 +2750,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-24T00:02:59.637Z",
-    "pending": [
-      "psl-spending-on-overseas-stars-multan-sultans-owner-gohar",
-      "rapido-and-app-based-taxis-telangana-night-strike-from-24-to",
-      "government-employees-property-details-last-date-31-december",
-      "gabit-band-launched-screenless-fitness-band-priced-at-13-500",
-      "ana-de-armas-ballerina-is-a-streaming-hit-on-prime-video",
-      "india-retains-top-rank-in-mint-s-em-tracker-as-rupee"
-    ]
+    "last": "2026-12-24T01:33:25.937Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-24",
-    "count": 31,
-    "reports": 30
+    "count": 38,
+    "reports": 37
   }
 }
