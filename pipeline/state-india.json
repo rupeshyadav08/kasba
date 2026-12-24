@@ -2773,7 +2773,8 @@
     "https://www.hindustantimes.com/education/employment-news/uiicl-assistant-recruitment-2026-apply-for-400-posts-at-uiic-co-in-check-details-101798101966361.html": "2026-12-24",
     "https://www.onmanorama.com/news/kerala/2026/12/24/karunya-plus-kn-655-lottery-results-kerala-1-crore-first-prize-list-winners-live.html": "2026-12-24",
     "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/802-23.pdf": "2026-12-24",
-    "https://www.hindustantimes.com/education/competitive-exams/how-to-build-a-winning-xat-exam-day-strategy-time-allocation-question-selection-and-accuracy-101798111041995.html": "2026-12-24"
+    "https://www.hindustantimes.com/education/competitive-exams/how-to-build-a-winning-xat-exam-day-strategy-time-allocation-question-selection-and-accuracy-101798111041995.html": "2026-12-24",
+    "https://www.hindustantimes.com/entertainment/tamil-cinema/ajith-kumar-fans-create-huge-ruckus-as-he-shoots-daredevil-in-chennai-actor-leaves-spot-with-police-101798109774350.html": "2026-12-24"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2796,12 +2797,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-24T10:31:33.195Z",
+    "last": "2026-12-24T12:31:49.456Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-24",
-    "count": 72,
-    "reports": 70
+    "count": 73,
+    "reports": 71
   }
 }
