@@ -2764,7 +2764,8 @@
     "https://www.hindustantimes.com/education/competitive-exams/xat-exam-city-slip-2026-releasing-today-at-xatonline-in-here-s-how-to-check-city-intimation-slip-101798085663694.html": "2026-12-24",
     "https://www.hindustantimes.com/education/employment-news/rbi-grade-a-officer-recruitment-2026-last-date-today-to-apply-at-rbi-org-in-direct-link-here-101798088531970.html": "2026-12-24",
     "https://www.hindustantimes.com/education/competitive-exams/ctet-answer-key-2026-when-will-cbse-ctet-provisional-key-release-check-past-trends-here-101798090568689.html": "2026-12-24",
-    "https://www.hindustantimes.com/education/exam-results/icai-ca-result-2026-expected-to-be-announced-in-first-week-of-january-ex-ccm-dhiraj-khandelwal-101798092080772.html": "2026-12-24"
+    "https://www.hindustantimes.com/education/exam-results/icai-ca-result-2026-expected-to-be-announced-in-first-week-of-january-ex-ccm-dhiraj-khandelwal-101798092080772.html": "2026-12-24",
+    "https://www.livemint.com/market/stock-market-news/sudarshan-chemical-buyback-board-approves-rs-210-crore-share-repurchase-check-price-other-key-details-11798094511652.html": "2026-12-24"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2787,14 +2788,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-24T05:01:43.933Z",
-    "pending": [
-      "rbi-grade-a-officer-recruitment-2026-last-date-today-to"
-    ]
+    "last": "2026-12-24T07:02:12.237Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-24",
-    "count": 66,
-    "reports": 65
+    "count": 67,
+    "reports": 66
   }
 }
