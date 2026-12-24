@@ -2696,7 +2696,17 @@
     "https://www.livemint.com/money/personal-finance/pnbs-444-day-special-fd-check-interest-rates-for-general-senior-and-super-senior-citizens-11798039675943.html": "2026-12-23",
     "https://www.hindustantimes.com/technology/from-breakfast-to-dinner-how-much-of-your-daily-indian-food-can-an-air-fryer-cook-101798013559574.html": "2026-12-23",
     "https://www.hindustantimes.com/technology/does-your-tv-actually-support-dolby-atmos-or-is-it-just-downmixing-heres-how-to-check-before-buying-a-soundbar-101797960470507.html": "2026-12-23",
-    "https://www.hindustantimes.com/technology/hard-water-ruining-your-washing-machine-front-load-vs-top-load-machines-built-to-handle-indian-tds-levels-101797928008557.html": "2026-12-23"
+    "https://www.hindustantimes.com/technology/hard-water-ruining-your-washing-machine-front-load-vs-top-load-machines-built-to-handle-indian-tds-levels-101797928008557.html": "2026-12-23",
+    "https://www.eenadu.net/telugu-news/sports/india-vs-sri-lanka-2nd-t20-today/0499/126234295": "2026-12-24",
+    "https://m.economictimes.com/entertainment/hollywood/the-housemaids-secret-paul-feig-teases-extra-surprises-in-sydney-sweeneys-sequel-reveals-release-date-and-cast/articleshow/136967028.cms": "2026-12-24",
+    "https://www.travelandleisure.com/pedro-pascal-has-lived-in-same-la-airbnb-since-2020-12377266": "2026-12-24",
+    "https://pagesix.com/2026/12/22/celebrity-news/kylie-jenners-boyfriend-timothee-chalamet-and-her-ex-travis-scott-have-no-relationship-at-all/": "2026-12-24",
+    "https://www.aajtak.in/sports/cricket/story/marco-jansen-ipl-controversy-temba-bavuma-test-performance-bmsp-dskc-2727251-2026-12-21": "2026-12-24",
+    "https://malayalam.samayam.com/sports/football/football-news/cristiano-ronaldo-likely-to-miss-golden-boot-in-saudi-pro-league-again-7-goal-distance-from-to-standing-player/articleshow/136975732.cms": "2026-12-24",
+    "https://www.aninews.in/news/entertainment/bollywood/akshay-kumar-r-madhavan-add-a-dash-of-fun-to-anil-kapoor8217s-70th-birthday-bash-as-they-arrive-holding-balloons20261223230354/": "2026-12-24",
+    "https://www.livemint.com/market/grains-and-soybeans-rise-as-trade-remains-light-ahead-of-holiday-11798059368324.html": "2026-12-24",
+    "https://www.livemint.com/market/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts-11798058818579.html": "2026-12-24",
+    "https://www.livemint.com/market/copper-slips-as-traders-weigh-uncertainty-over-us-chip-curbs-11798056798362.html": "2026-12-24"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2719,12 +2729,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-23T19:48:28.389Z",
+    "last": "2026-12-24T00:02:59.637Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-24",
-    "count": 19,
-    "reports": 19
+    "count": 25,
+    "reports": 24
   }
 }
