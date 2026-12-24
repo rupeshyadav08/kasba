@@ -2750,7 +2750,16 @@
     "https://www.ndtv.com/india-news/weather-forecast-december-24-dense-fog-alert-in-delhi-ncr-rain-and-snowfall-likely-in-north-india-12505319": "2026-12-24",
     "https://www.hindustantimes.com/entertainment/hollywood/no-name-all-legend-the-lasting-legacy-of-clint-eastwood-101798077734368.html": "2026-12-24",
     "https://www.hindustantimes.com/entertainment/bollywood/inside-anil-kapoor-70th-birthday-bash-shah-rukh-khan-hugs-king-co-star-akshay-kumar-and-r-madhavan-crack-up-guests-as-they-arrive-with-balloons-101798076273837.html": "2026-12-24",
-    "https://www.livemint.com/market/stock-market-news/us-markets-today-why-anthropic-nvidia-broadcom-and-other-ai-stocks-rebound-amid-santa-rally-explained-with-4-factors-11798077333035.html": "2026-12-24"
+    "https://www.livemint.com/market/stock-market-news/us-markets-today-why-anthropic-nvidia-broadcom-and-other-ai-stocks-rebound-amid-santa-rally-explained-with-4-factors-11798077333035.html": "2026-12-24",
+    "https://www.livemint.com/market/stock-market-news/rvnl-dividend-2026-railway-psu-board-meeting-today-to-announce-amount-fix-record-date-11798079817945.html": "2026-12-24",
+    "https://www.aajtak.in/entertainment/bollywood-news/photo/anil-kapoor-70th-birthday-party-shah-rukh-khan-king-pose-aishwarya-rai-holds-abhishek-bachchan-hand-akshay-and-madhavan-with-balloons-tmovg-2729255-2026-12-24": "2026-12-24",
+    "https://www.manoramanews.com/kerala/latest/2026/12/23/sabarimala-crowd-crisis-contradictory-pilgrim-count-cm-police-home-minister-figures.html": "2026-12-24",
+    "https://www.espn.in/nba/story/_/id/50835675/shorthanded-lakers-rely-total-team-effort-victory": "2026-12-24",
+    "https://www.espn.in/nba/recap/_/gameId/401910163": "2026-12-24",
+    "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Dec/23/telugunews2026dec22balakrishna-dont-believe-the-negative-campaign-about-dada": "2026-12-24",
+    "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home": "2026-12-24",
+    "https://www.bostonglobe.com/2026/12/23/sports/celtics-trail-blazers-preview-december-23/": "2026-12-24",
+    "https://www.aajtak.in/india/haryana/story/jind-district-jail-three-undertrial-prisoners-escape-haryana-lcldm-smsr-2728751-2026-12-23": "2026-12-24"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2774,11 +2783,18 @@
   ],
   "deploy": {
     "last": "2026-12-24T02:34:18.828Z",
-    "pending": []
+    "pending": [
+      "rvnl-dividend-2026-board-meets-today-to-consider-interim",
+      "anil-kapoor-turns-70-stars-attend-birthday-party-king",
+      "heat-vs-bulls-miami-beat-chicago-128-122-as-powell-s-40",
+      "balakrishna-on-dada-don-t-believe-the-negative-campaign",
+      "sheikh-hasina-plans-saturday-return-dhaka-says-no-awami",
+      "three-undertrial-prisoners-escape-jind-district-jail-in"
+    ]
   },
   "daily": {
     "date": "2026-12-24",
-    "count": 55,
-    "reports": 54
+    "count": 61,
+    "reports": 60
   }
 }
