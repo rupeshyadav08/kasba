@@ -2767,7 +2767,9 @@
     "https://www.hindustantimes.com/education/exam-results/icai-ca-result-2026-expected-to-be-announced-in-first-week-of-january-ex-ccm-dhiraj-khandelwal-101798092080772.html": "2026-12-24",
     "https://www.livemint.com/market/stock-market-news/sudarshan-chemical-buyback-board-approves-rs-210-crore-share-repurchase-check-price-other-key-details-11798094511652.html": "2026-12-24",
     "https://www.hindustantimes.com/education/news/bits-pilani-receives-1-million-alumni-pledge-to-fund-women-s-scholarship-boost-ai-research-101798096432996.html": "2026-12-24",
-    "https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-board-meeting-soon-to-announce-cash-reward-for-shareholders-record-date-fixed-11798096172697.html": "2026-12-24"
+    "https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-board-meeting-soon-to-announce-cash-reward-for-shareholders-record-date-fixed-11798096172697.html": "2026-12-24",
+    "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/803-23.pdf": "2026-12-24",
+    "https://www.hindustantimes.com/education/success-stories/inspired-by-12th-fail-gourab-karmakar-secures-air-2-in-upsc-ese-shares-his-success-mantra-101798099798117.html": "2026-12-24"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2790,12 +2792,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-24T08:02:13.944Z",
+    "last": "2026-12-24T09:02:27.241Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-24",
-    "count": 69,
-    "reports": 68
+    "count": 70,
+    "reports": 69
   }
 }
