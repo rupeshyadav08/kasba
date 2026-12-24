@@ -2760,7 +2760,8 @@
     "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home": "2026-12-24",
     "https://www.bostonglobe.com/2026/12/23/sports/celtics-trail-blazers-preview-december-23/": "2026-12-24",
     "https://www.aajtak.in/india/haryana/story/jind-district-jail-three-undertrial-prisoners-escape-haryana-lcldm-smsr-2728751-2026-12-23": "2026-12-24",
-    "https://www.hindustantimes.com/education/news/nmc-asks-medical-colleges-to-submit-neet-ss-2025-admission-details-by-jan-8-101798084358591.html": "2026-12-24"
+    "https://www.hindustantimes.com/education/news/nmc-asks-medical-colleges-to-submit-neet-ss-2025-admission-details-by-jan-8-101798084358591.html": "2026-12-24",
+    "https://www.hindustantimes.com/education/competitive-exams/xat-exam-city-slip-2026-releasing-today-at-xatonline-in-here-s-how-to-check-city-intimation-slip-101798085663694.html": "2026-12-24"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2783,14 +2784,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-24T04:01:30.270Z",
-    "pending": [
-      "neet-ss-2025-nmc-asks-medical-colleges-to-submit-admission"
-    ]
+    "last": "2026-12-24T05:01:43.933Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-24",
-    "count": 62,
-    "reports": 61
+    "count": 63,
+    "reports": 62
   }
 }
