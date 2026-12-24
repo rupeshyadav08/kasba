@@ -2737,7 +2737,20 @@
     "https://www.wsj.com/politics/policy/house-democrats-target-trump-allies-including-susie-wiless-daughters-cde2c63b": "2026-12-24",
     "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tcs-bel-eicher-motors-shares-in-focus-on-thursday-dec-24-full-list-here-11798075097014.html": "2026-12-24",
     "https://www.livemint.com/money/personal-finance/gen-z-takes-repeat-loans-faster-than-millennials-yet-has-lower-debt-and-fewer-defaults-cibil-finds-11798075304207.html": "2026-12-24",
-    "https://www.livemint.com/money/personal-finance/bank-holiday-today-24-december-thursday-sbi-hdfc-branches-shut-in-3-states-for-christmas-eve-check-reopening-date-11798073355784.html": "2026-12-24"
+    "https://www.livemint.com/money/personal-finance/bank-holiday-today-24-december-thursday-sbi-hdfc-branches-shut-in-3-states-for-christmas-eve-check-reopening-date-11798073355784.html": "2026-12-24",
+    "https://www.dinamalar.com/news/india-tamil-news/tamil-nadu-tops-in-road-accidents-in-the-country-union-minister-informs-in-parliament/4411666": "2026-12-24",
+    "https://www.thehindu.com/news/national/ladakh/ladakhs-nubra-valley-flanked-by-pakistan-china-gets-15-acre-defence-land-for-civilian-airport/article71849778.ece": "2026-12-24",
+    "https://www.netsdaily.com/nets-game-previews/118045/brooklyn-nets-san-antonio-spurs-preview-score-victor-wembanyama": "2026-12-24",
+    "https://wgme.com/news/local/salvation-army-hosts-24-hour-red-kettle-blitz-to-close-80k-fundraising-gap": "2026-12-24",
+    "https://www.thehindu.com/business/Industry/nayara-energy-cuts-petrol-price-by-5-diesel-by-3/article71847625.ece": "2026-12-24",
+    "https://www.nakkheeran.in/special-articles/tvk-has-turned-the-task-of-whitewashing-into-a-troublesome-chore-criticism-by-ila-pugazhendhi-12937771": "2026-12-24",
+    "https://www.eenadu.net/telugu-news/india/police-rescue-33-buffaloes-hidden-inside-bus-in-bengal/0701/126234096": "2026-12-24",
+    "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/22/negative-score-for-retracted-papers-in-nirf-ranks-upheld": "2026-12-24",
+    "https://navbharatlive.com/business/gst-registration-rules-turnover-limit-small-business-exemption-kns18": "2026-12-24",
+    "https://www.ndtv.com/india-news/weather-forecast-december-24-dense-fog-alert-in-delhi-ncr-rain-and-snowfall-likely-in-north-india-12505319": "2026-12-24",
+    "https://www.hindustantimes.com/entertainment/hollywood/no-name-all-legend-the-lasting-legacy-of-clint-eastwood-101798077734368.html": "2026-12-24",
+    "https://www.hindustantimes.com/entertainment/bollywood/inside-anil-kapoor-70th-birthday-bash-shah-rukh-khan-hugs-king-co-star-akshay-kumar-and-r-madhavan-crack-up-guests-as-they-arrive-with-balloons-101798076273837.html": "2026-12-24",
+    "https://www.livemint.com/market/stock-market-news/us-markets-today-why-anthropic-nvidia-broadcom-and-other-ai-stocks-rebound-amid-santa-rally-explained-with-4-factors-11798077333035.html": "2026-12-24"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2760,21 +2773,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-24T01:33:25.937Z",
-    "pending": [
-      "dense-fog-grips-delhi-ncr-and-north-india-rain-and-snow",
-      "australia-test-team-sam-konstas-returns-several-players-out",
-      "sugarcane-weighing-disputes-basti-centres-inspected-shamli",
-      "tamil-nadu-declares-24-districts-drought-hit-1-000-crore-for",
-      "sharjah-road-accident-death-toll-of-indians-rises-to-11-14",
-      "stock-market-tcs-bel-eicher-motors-shares-in-focus-on",
-      "cibil-report-gen-z-takes-repeat-loans-faster-than",
-      "bank-holiday-today-sbi-hdfc-branches-shut-in-mizoram"
-    ]
+    "last": "2026-12-24T02:34:18.828Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-24",
-    "count": 46,
-    "reports": 45
+    "count": 55,
+    "reports": 54
   }
 }
