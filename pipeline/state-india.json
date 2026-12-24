@@ -2759,7 +2759,8 @@
     "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Dec/23/telugunews2026dec22balakrishna-dont-believe-the-negative-campaign-about-dada": "2026-12-24",
     "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home": "2026-12-24",
     "https://www.bostonglobe.com/2026/12/23/sports/celtics-trail-blazers-preview-december-23/": "2026-12-24",
-    "https://www.aajtak.in/india/haryana/story/jind-district-jail-three-undertrial-prisoners-escape-haryana-lcldm-smsr-2728751-2026-12-23": "2026-12-24"
+    "https://www.aajtak.in/india/haryana/story/jind-district-jail-three-undertrial-prisoners-escape-haryana-lcldm-smsr-2728751-2026-12-23": "2026-12-24",
+    "https://www.hindustantimes.com/education/news/nmc-asks-medical-colleges-to-submit-neet-ss-2025-admission-details-by-jan-8-101798084358591.html": "2026-12-24"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2783,11 +2784,13 @@
   ],
   "deploy": {
     "last": "2026-12-24T04:01:30.270Z",
-    "pending": []
+    "pending": [
+      "neet-ss-2025-nmc-asks-medical-colleges-to-submit-admission"
+    ]
   },
   "daily": {
     "date": "2026-12-24",
-    "count": 61,
-    "reports": 60
+    "count": 62,
+    "reports": 61
   }
 }
