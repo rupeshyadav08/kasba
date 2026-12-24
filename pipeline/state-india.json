@@ -2706,7 +2706,10 @@
     "https://www.aninews.in/news/entertainment/bollywood/akshay-kumar-r-madhavan-add-a-dash-of-fun-to-anil-kapoor8217s-70th-birthday-bash-as-they-arrive-holding-balloons20261223230354/": "2026-12-24",
     "https://www.livemint.com/market/grains-and-soybeans-rise-as-trade-remains-light-ahead-of-holiday-11798059368324.html": "2026-12-24",
     "https://www.livemint.com/market/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts-11798058818579.html": "2026-12-24",
-    "https://www.livemint.com/market/copper-slips-as-traders-weigh-uncertainty-over-us-chip-curbs-11798056798362.html": "2026-12-24"
+    "https://www.livemint.com/market/copper-slips-as-traders-weigh-uncertainty-over-us-chip-curbs-11798056798362.html": "2026-12-24",
+    "https://indianexpress.com/article/sports/cricket/haris-rauf-psl-pay-disparity-local-players-international-signings-11018231/": "2026-12-24",
+    "https://www.thehindu.com/news/national/telangana/union-seeks-fare-regulation-for-app-based-transport-in-telangana/article71849260.ece": "2026-12-24",
+    "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-24-december-from-marketsmith-india-11798036463186.html": "2026-12-24"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2730,11 +2733,14 @@
   ],
   "deploy": {
     "last": "2026-12-24T00:02:59.637Z",
-    "pending": []
+    "pending": [
+      "psl-spending-on-overseas-stars-multan-sultans-owner-gohar",
+      "rapido-and-app-based-taxis-telangana-night-strike-from-24-to"
+    ]
   },
   "daily": {
     "date": "2026-12-24",
-    "count": 25,
-    "reports": 24
+    "count": 27,
+    "reports": 26
   }
 }
