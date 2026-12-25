@@ -2800,7 +2800,21 @@
     "https://www.hindustantimes.com/business/indias-first-telecom-manufacturing-zone-set-for-groundbreaking-in-gwalior-101798103710154.html": "2026-12-24",
     "https://www.hindustantimes.com/business/air-india-to-expand-mumbai-international-airport-network-to-43-routes-from-april-2027-101798101996729.html": "2026-12-24",
     "https://www.hindustantimes.com/business/nifty-sensex-open-flat-ahead-of-christmas-amid-subdued-investment-elevated-us-bond-yields-101798086389062.html": "2026-12-24",
-    "https://www.livemint.com/market/wall-street-higher-dollar-dips-as-trump-to-sign-chip-crackdown-11798141290077.html": "2026-12-24"
+    "https://www.livemint.com/market/wall-street-higher-dollar-dips-as-trump-to-sign-chip-crackdown-11798141290077.html": "2026-12-24",
+    "https://theprint.in/india/above-normal-night-temperatures-in-haryana-punjab/3135261/": "2026-12-25",
+    "https://www.thehindu.com/videos/delhi-dense-fog-flight-cancellations-mount-as-poor-visibility-affects-air-and-road-travel/article71852565.ece": "2026-12-25",
+    "https://www.amarujala.com/cricket/cricket-news/ajit-agarkar-says-removing-suryakumar-yadav-as-t20i-captain-after-world-cup-win-was-tough-decision-2026-12-24": "2026-12-25",
+    "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html": "2026-12-25",
+    "https://www.dailyexcelsior.com/div-com-reviews-arrangements-in-view-of-adverse-weather-forecast/": "2026-12-25",
+    "https://www.vaticannews.va/it/papa/news/2026-12/papa-leone-xiv-messa-notte-natale.html": "2026-12-25",
+    "https://www.espn.in/boxing/story/_/id/50861824/jake-paul-cedric-doumbe-live-updates-results-analysis": "2026-12-25",
+    "https://www.vogue.com.au/brides/weddings/liv-pollock-and-dacre-montgomery-sydney-wedding/image-gallery/61b365836e7ab41872959b92f7aa67c2": "2026-12-25",
+    "https://www.livemint.com/market/japan-stock-foreign-inflows-set-for-13-year-high-in-2026-11798156478754.html": "2026-12-25",
+    "https://www.livemint.com/market/oil-steadies-with-little-sign-of-harm-to-hormuz-flows-11798142325891.html": "2026-12-25",
+    "https://www.livemint.com/money/personal-finance/epfo-changes-2026-27-higher-wage-ceiling-easier-pf-withdrawals-and-proposed-swp-facility-explained-11798133743305.html": "2026-12-25",
+    "https://www.livemint.com/money/personal-finance/does-your-homemaker-wife-need-term-insurance-why-only-breadwinner-s-life-cover-may-not-be-enough-to-protect-the-family-11798134204780.html": "2026-12-25",
+    "https://www.livemint.com/money/personal-finance/best-mid-cap-mutual-funds-quant-delivers-23-96-five-year-returns-while-nippon-india-leads-benchmark-outperformance-11798129547594.html": "2026-12-25",
+    "https://www.hindustantimes.com/technology/budget-drip-coffee-makers-with-glass-carafes-easy-brewing-and-practical-features-for-everyday-coffee-prep-at-home-101797930529022.html": "2026-12-25"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2823,12 +2837,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-24T12:31:49.456Z",
+    "last": "2026-12-25T00:05:08.977Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-25",
-    "count": 20,
-    "reports": 20
+    "count": 30,
+    "reports": 30
   }
 }
