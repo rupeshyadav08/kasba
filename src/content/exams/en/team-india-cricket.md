@@ -9,9 +9,9 @@ steps: ["See official squad and schedule notices on the BCCI website bcci.tv.", 
 faq: [{"q": "Where is Team India announced?", "a": "BCCI announces squads and changes through press releases on bcci.tv. Kasba's story appears on this page as soon as it does."}, {"q": "Where do I buy match tickets?", "a": "Only on the official ticket platform named by BCCI or the match organiser; do not pay on any other link."}, {"q": "Will I get live scores here?", "a": "No. This page is based on official BCCI and ICC notices: squads, schedules, rankings and decisions."}]
 order: 48
 updated: "2026-12-25"
-now: "Ajit Agarkar called removing Suryakumar Yadav as T20 captain the toughest decision of his tenure. He said India won their third T20 World Cup under Suryakumar, but a new phase was needed to prepare for the 2028 World Cup. Suryakumar was removed as captain and also dropped from the team, with Shreyas Iyer given the T20 captaincy."
-nowFacts: ["Suryakumar Yadav removed as T20 captain; Shreyas Iyer is the new T20 captain","Agarkar: a new phase was needed to prepare for the 2028 World Cup","India won their third T20 World Cup title under Suryakumar's captaincy","Suryakumar: 3,272 runs in 113 T20 internationals, average 36.35, strike rate 162.98","Suryakumar was ICC T20I Cricketer of the Year in 2022 and 2023"]
-nowStory: "suryakumar-yadav-agarkar-says-he-was-removed-as-t20-captain"
+now: "India beat Sri Lanka by 30 runs in Cuttack to take the three-match T20 series 2-0. Ishan Kishan made 82 and broke the record for most international T20 runs in a calendar year. Earlier, Shreyas Iyer was named T20 captain after Suryakumar Yadav was removed from the captaincy and dropped from the team."
+nowFacts: ["India beat Sri Lanka by 30 runs to win the T20 series 2-0 (Cuttack)","Ishan Kishan: 82 off 54 balls; 1,343 runs in 2026, passing Rizwan's 1,326","Tilak Varma made 30 and completed 100 sixes in international T20s","The match was India's 2,000th in international cricket","Shreyas Iyer is T20 captain; Suryakumar Yadav removed as captain and dropped"]
+nowStory: "ishan-kishan-breaks-rizwan-s-record-as-india-seal-t20-series"
 ---
 
 This page covers official notices on **India's men's, women's and Under-19 cricket teams**: squad announcements, player changes, series and tournament schedules, ICC rankings and disciplinary decisions.

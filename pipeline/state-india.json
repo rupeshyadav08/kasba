@@ -2814,7 +2814,13 @@
     "https://www.livemint.com/money/personal-finance/epfo-changes-2026-27-higher-wage-ceiling-easier-pf-withdrawals-and-proposed-swp-facility-explained-11798133743305.html": "2026-12-25",
     "https://www.livemint.com/money/personal-finance/does-your-homemaker-wife-need-term-insurance-why-only-breadwinner-s-life-cover-may-not-be-enough-to-protect-the-family-11798134204780.html": "2026-12-25",
     "https://www.livemint.com/money/personal-finance/best-mid-cap-mutual-funds-quant-delivers-23-96-five-year-returns-while-nippon-india-leads-benchmark-outperformance-11798129547594.html": "2026-12-25",
-    "https://www.hindustantimes.com/technology/budget-drip-coffee-makers-with-glass-carafes-easy-brewing-and-practical-features-for-everyday-coffee-prep-at-home-101797930529022.html": "2026-12-25"
+    "https://www.hindustantimes.com/technology/budget-drip-coffee-makers-with-glass-carafes-easy-brewing-and-practical-features-for-everyday-coffee-prep-at-home-101797930529022.html": "2026-12-25",
+    "https://kannada.asianetnews.com/cricket-sports/yashasvi-jaiswal-snubbed-despite-106-166-133-vaibhav-suryavanshi-debate/articleshow-cmtaghb": "2026-12-25",
+    "https://www.andhrajyothy.com/2026/sports/ishan-kishan-breaks-mohammad-rizwans-record-for-most-t20i-runs-in-a-calendar-year-sgr-1588883.html": "2026-12-25",
+    "https://ntvtelugu.com/news/vb-g-ram-g-50-additional-employment-days-drought-states-1048395.html": "2026-12-25",
+    "https://navbharatlive.com/business/pf-calculation-3000-monthly-contribution-retirement-fund-kns18": "2026-12-25",
+    "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/24/tamil-nadu-cabinet-backs-proposal-for-separate-state-flag-vijay-to-take-a-call": "2026-12-25",
+    "https://www.drishtiias.com/hindi/daily-updates/daily-news-editorials/indian-agriculture-self-sufficiency-to-sustainable-resilience": "2026-12-25"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2838,11 +2844,17 @@
   ],
   "deploy": {
     "last": "2026-12-25T00:05:08.977Z",
-    "pending": []
+    "pending": [
+      "yashasvi-jaiswal-three-centuries-in-a-row-in-vijay-hazare",
+      "ishan-kishan-breaks-rizwan-s-record-as-india-seal-t20-series",
+      "vb-g-ram-g-50-extra-mgnrega-days-for-5-drought-hit-states",
+      "moradabad-epf-deducted-from-wages-but-not-credited-staff-say",
+      "tamil-nadu-cabinet-backs-separate-state-flag-proposal-vijay"
+    ]
   },
   "daily": {
     "date": "2026-12-25",
-    "count": 30,
-    "reports": 30
+    "count": 35,
+    "reports": 35
   }
 }
