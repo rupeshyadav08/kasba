@@ -2861,7 +2861,8 @@
     "https://www.hindustantimes.com/sports/football/relegationhaunted-manchester-united-seek-festive-cheer-101798164575236.html": "2026-12-25",
     "https://www.livemint.com/market/stock-market-news/cybersecurity-stocks-india-best-cybersecurity-stocks-11798115316395.html": "2026-12-25",
     "https://www.livemint.com/market/mark-to-market/eighth-pay-panel-is-the-next-consumption-trigger-icra-s-aditi-nayar-11798092727803.html": "2026-12-25",
-    "https://www.gsmarena.com/new_leak_confirms_galaxy_s27_s27_s27_pro_and_s27_ultra_specs-news-76060.php": "2026-12-25"
+    "https://www.gsmarena.com/new_leak_confirms_galaxy_s27_s27_s27_pro_and_s27_ultra_specs-news-76060.php": "2026-12-25",
+    "https://www.hindustantimes.com/india-news/43-papers-dropped-from-cuet-pg-2027-after-ntareview-101798138654216.html": "2026-12-25"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2884,12 +2885,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-25T03:02:03.218Z",
+    "last": "2026-12-25T04:32:08.349Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-25",
-    "count": 60,
-    "reports": 60
+    "count": 61,
+    "reports": 61
   }
 }
