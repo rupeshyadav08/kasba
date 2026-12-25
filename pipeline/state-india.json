@@ -2860,7 +2860,8 @@
     "https://www.eenadu.net/telugu-news/telangana/general/1899/126234530": "2026-12-25",
     "https://www.hindustantimes.com/sports/football/relegationhaunted-manchester-united-seek-festive-cheer-101798164575236.html": "2026-12-25",
     "https://www.livemint.com/market/stock-market-news/cybersecurity-stocks-india-best-cybersecurity-stocks-11798115316395.html": "2026-12-25",
-    "https://www.livemint.com/market/mark-to-market/eighth-pay-panel-is-the-next-consumption-trigger-icra-s-aditi-nayar-11798092727803.html": "2026-12-25"
+    "https://www.livemint.com/market/mark-to-market/eighth-pay-panel-is-the-next-consumption-trigger-icra-s-aditi-nayar-11798092727803.html": "2026-12-25",
+    "https://www.gsmarena.com/new_leak_confirms_galaxy_s27_s27_s27_pro_and_s27_ultra_specs-news-76060.php": "2026-12-25"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2883,29 +2884,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-25T01:34:38.178Z",
-    "pending": [
-      "gold-and-silver-fall-gold-down-1-273-silver-2-712-on-mcx",
-      "reality-movie-review-kiran-abbavaram-s-film-releases-on-25",
-      "madhepura-farmer-bitten-by-snake-carries-it-in-bag-to",
-      "banking-cyber-attack-bank-of-india-csb-bank-report-security",
-      "sankranti-apsrtc-to-run-7-554-special-buses-from-8-january",
-      "2026-was-box-office-s-best-year-of-the-decade-north-america",
-      "anthropic-stock-hits-52-week-high-up-91-73-in-a-month",
-      "bank-holiday-banks-shut-25-27-december-more-closures-on-30",
-      "8th-pay-commission-icra-estimates-30-40-salary-hike-for",
-      "rbi-new-rules-partial-compensation-for-small-losses-from-1",
-      "shriya-sharma-marries-in-goa-wedding-photos-shared-online",
-      "polavaram-project-got-8-322-62-crore-central-grant-in-2024",
-      "coimbatore-it-employee-killed-police-search-for-boyfriend",
-      "srinagar-weather-night-temperature-2-0-c-gulmarg-coldest-at",
-      "sabitha-indra-reddy-allegations-in-assembly-over-ring-road",
-      "8th-pay-commission-may-boost-income-of-5-million-employees-6"
-    ]
+    "last": "2026-12-25T03:02:03.218Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-25",
-    "count": 58,
-    "reports": 58
+    "count": 60,
+    "reports": 60
   }
 }
