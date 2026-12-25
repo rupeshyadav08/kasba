@@ -2862,7 +2862,9 @@
     "https://www.livemint.com/market/stock-market-news/cybersecurity-stocks-india-best-cybersecurity-stocks-11798115316395.html": "2026-12-25",
     "https://www.livemint.com/market/mark-to-market/eighth-pay-panel-is-the-next-consumption-trigger-icra-s-aditi-nayar-11798092727803.html": "2026-12-25",
     "https://www.gsmarena.com/new_leak_confirms_galaxy_s27_s27_s27_pro_and_s27_ultra_specs-news-76060.php": "2026-12-25",
-    "https://www.hindustantimes.com/india-news/43-papers-dropped-from-cuet-pg-2027-after-ntareview-101798138654216.html": "2026-12-25"
+    "https://www.hindustantimes.com/india-news/43-papers-dropped-from-cuet-pg-2027-after-ntareview-101798138654216.html": "2026-12-25",
+    "https://www.adda247.com/exams/railway/rrb-ntpc-ug-city-intimation-slip-2026/": "2026-12-25",
+    "https://www.tribuneindia.com/news/punjab/looking-back-terror-drug-crackdown-stand-out-but-gang-violence-still-tests-punjab-police/": "2026-12-25"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2886,11 +2888,14 @@
   ],
   "deploy": {
     "last": "2026-12-25T04:32:08.349Z",
-    "pending": []
+    "pending": [
+      "rrb-ntpc-ug-exam-city-intimation-slip-2026-out",
+      "punjab-police-3-267-kg-heroin-seized-in-2026-33-terror"
+    ]
   },
   "daily": {
     "date": "2026-12-25",
-    "count": 61,
-    "reports": 61
+    "count": 63,
+    "reports": 63
   }
 }
