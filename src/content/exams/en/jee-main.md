@@ -9,9 +9,9 @@ steps: ["Open the official site jeemain.nta.nic.in.", "Under Latest News or Cand
 faq: [{"q": "What is JEE Main for?", "a": "Admission to B.E./B.Tech, B.Arch and B.Planning at NITs, IIITs and other centrally funded technical institutions."}, {"q": "How is JEE Main different from JEE Advanced?", "a": "JEE Main comes first and is conducted by NTA. For IIT admission, candidates then take JEE Advanced, conducted by one of the IITs."}, {"q": "How many times a year is JEE Main held?", "a": "Usually in two sessions. If you sit both, the better score counts."}]
 order: 42
 updated: "2026-12-25"
-now: "JEE Main 2027 Session 1 will be held on 20, 21, 22, 23, 24 and 28 January 2027. NTA has opened the application withdrawal facility from 24 to 28 December 2026; withdrawing gives an 80% fee refund and no Session 1 admit card will be issued. The correction window for the Hatti community (Sirmaur, Himachal) is open till 25 December, allowing them to change category from General to Scheduled Tribe."
-nowFacts: ["JEE Main 2027 Session 1: 20, 21, 22, 23, 24 and 28 January 2027","Application withdrawal window: 24–28 December 2026, 80% fee refund","After withdrawal, no Session 1 admit card; withdrawal is final","Hatti community (Sirmaur, Himachal) correction window: till 25 December, General to ST","Official website: jeemain.nta.nic.in"]
-nowStory: "jee-main-2027-session-1-application-withdrawal-open-till-28"
+now: "JEE Main 2027 Session 1 drew 14.80 lakh registrations, an all-time high. The exam will be held on 20, 21, 22, 23, 24 and 28 January 2027. The application withdrawal facility is open from 24 to 28 December 2026; withdrawing gives an 80% fee refund and no Session 1 admit card will be issued."
+nowFacts: ["JEE Main 2027 Session 1: 14.80 lakh registrations, an all-time high","Exam: 20, 21, 22, 23, 24 and 28 January 2027","Application withdrawal window: 24–28 December 2026, 80% fee refund","After withdrawal, no Session 1 admit card; withdrawal is final","Official website: jeemain.nta.nic.in"]
+nowStory: "jee-main-2027-14-80-lakh-registrations-for-session-1-nta"
 ---
 
 **JEE (Main)** is the national entrance exam for engineering colleges, conducted by the **National Testing Agency (NTA)**. It also decides who is eligible for JEE Advanced, the exam for the IITs.
