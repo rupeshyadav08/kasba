@@ -2926,7 +2926,19 @@
     "https://navbharatlive.com/chhattisgarh/chhattisgarh-weather-update-temperature-rise-aid23": "2026-12-26",
     "https://navbharatlive.com/sports/cricket/what-is-boxing-day-test-history-tradition-aus-vs-nz-sa-vs-eng-2026-rdu99": "2026-12-26",
     "https://www.gsmarena.com/nothing_phone_4c_to_launch_next_week_design_teased-news-76049.php": "2026-12-26",
-    "https://www.eenadu.net/telugu-news/india/no-spot-bookings-at-sabarimala/0799/126235837": "2026-12-26"
+    "https://www.eenadu.net/telugu-news/india/no-spot-bookings-at-sabarimala/0799/126235837": "2026-12-26",
+    "https://www.cricket.com.au/news/4628041/live-blog-scores-video-highlights-wicket-replays-updates-latest-news-australia-new-zealand-third-test-xi-mcg-melbourne": "2026-12-26",
+    "https://www.dailythanthi.com/sports/cricket/sameer-rizvi-17-sixes-vijay-hazare-record": "2026-12-26",
+    "https://www.mediaoneonline.com/kerala/kerala-rain-alert-348878": "2026-12-26",
+    "https://www.polimernews.com/tamilnadunews/the-52474-crore-green-ammonia-plant-planned-for-tamil-nadu-12947289": "2026-12-26",
+    "https://www.aajtak.in/defence-news/story/bharat-forge-amca-stealth-fighter-prototype-bid-15000-crore-first-flight-2029-dskc-2730877-2026-12-25": "2026-12-26",
+    "https://www.aajtak.in/short-videos/video/heavy-fog-alert-issued-for-delhi-ncr-and-north-india-from-december-28-to-30-ytvd-2730755-2026-12-25": "2026-12-26",
+    "https://www.punjabitribuneonline.com/news/chandigarh/punjab-weather-alert-weather-mood-has-changed-in-punjab-warning-of-heavy-rain-and-hailstorm-till-december-27/": "2026-12-26",
+    "https://www.eenadu.net/telugu-news/sports/ishan-kishan-about-better-batting/0499/126235715": "2026-12-26",
+    "https://www.ndtv.com/business-news/bank-of-maharashtra-rs-92-crore-cyber-fraud-pune-auto-driver-account-under-scanner-12510780": "2026-12-26",
+    "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-vs-nvidia-vs-broadcom-vs-amd-which-ai-chip-stock-to-buy-amid-santa-rally-experts-views-11798184828695.html": "2026-12-26",
+    "https://www.livemint.com/money/personal-finance/are-sbi-icici-and-hdfc-banks-open-or-closed-today-on-the-fourth-saturday-26-december-check-rbi-bank-holiday-schedule-11798245585104.html": "2026-12-26",
+    "https://www.livemint.com/money/personal-finance/buying-home-insurance-five-important-factors-to-consider-before-choosing-the-right-policy-for-your-needs-11798213385942.html": "2026-12-26"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2950,11 +2962,20 @@
   ],
   "deploy": {
     "last": "2026-12-26T01:03:34.741Z",
-    "pending": []
+    "pending": [
+      "sameer-rizvi-hits-17-sixes-in-a-list-a-innings-sets-record",
+      "kerala-rain-orange-alert-in-thiruvananthapuram-kollam",
+      "52-474-crore-green-ammonia-plant-moves-to-odisha-anbumani-s",
+      "weather-dense-fog-alert-for-delhi-ncr-from-28-to-30-december",
+      "punjab-weather-alert-heavy-rain-and-hailstorm-warning-till",
+      "ishan-kishan-s-82-helps-india-clinch-t20-series-against-sri",
+      "bank-of-maharashtra-cyberattack-92-crore-fraud-pune-auto",
+      "banks-closed-on-26-december-for-fourth-saturday-reopen-28"
+    ]
   },
   "daily": {
     "date": "2026-12-26",
-    "count": 37,
-    "reports": 36
+    "count": 45,
+    "reports": 44
   }
 }

@@ -8,10 +8,10 @@ official: [{"label": "India Meteorological Department (IMD)", "url": "https://ma
 steps: ["See your district's warning on mausam.imd.gov.in or the Mausam app.", "Yellow: be aware, orange: be prepared, red: take action (most severe).", "In dense fog, check your train or flight status before leaving; for trains call 139 or use NTES.", "Drive slowly with fog lights on; elderly people and children should stay warm in a cold wave."]
 faq: [{"q": "What do IMD's alert colours mean?", "a": "Yellow: watch the weather, orange: be prepared, red: take protective action at once."}, {"q": "Where can I see my district's alert?", "a": "District-wise warnings are on mausam.imd.gov.in and in the Mausam mobile app."}, {"q": "How do I check a train's status in fog?", "a": "Call 139 or check the latest timing on the railways' NTES app or website."}]
 order: 46
-updated: "2026-12-25"
-now: "Christmas Day, 25 December, began with rain in Punjab and Chandigarh. The IMD has forecast rain at many places in Punjab till 27 December, with heavy rain possible at some places on 26 and 27 December and hail possible on 25-26 December. A dense to very dense fog warning is in place for Punjab, Haryana and Chandigarh; Himachal Pradesh also has a heavy rain and snowfall forecast today."
-nowFacts: ["25 December: rain in Punjab and Chandigarh, light rain reported at several places","Rain forecast at many places in Punjab from 25 to 27 December","26-27 December: heavy rain possible at some places","25-26 December: hail possible at some places","Dense to very dense fog warning for Punjab, Haryana and Chandigarh; light rain possible on 28 December, dry weather expected from 29 December"]
-nowStory: "rain-in-punjab-and-chandigarh-on-christmas-day-imd-forecasts"
+updated: "2026-12-26"
+now: "On 26 December, rain and hailstorm are likely at some places in Punjab, Haryana and Chandigarh, with a heavy rain warning till 27 December. Delhi-NCR has a dense fog alert from 28 to 30 December, and cold will intensify from 27 December. Dense to very dense fog is likely in Punjab from 28 to 31 December; farmers should postpone irrigation, fertiliser and pesticide use."
+nowFacts: ["26-27 December: rain and hailstorm likely at some places in Punjab, Haryana and Chandigarh","Warning of thunder, lightning, hailstorm and moderate to heavy rain till 27 December; heavy rain likely at some places in north and east Punjab","Dense fog alert for Delhi-NCR from 28 to 30 December; cold likely to increase from 27 December","Rain likely at some places in Punjab on 28 December, and dense to very dense fog from 28 to 31 December","Farmers advised to postpone irrigation, fertiliser and pesticide use"]
+nowStory: "punjab-weather-alert-heavy-rain-and-hailstorm-warning-till"
 ---
 
 From December to January, **dense fog** and **cold waves** are common in north India. The IMD issues district-wise **yellow, orange and red** warnings.
