@@ -2898,7 +2898,21 @@
     "https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html": "2026-12-25",
     "https://www.livemint.com/market/big-short-investor-michael-burry-is-buying-broadcom-betting-it-will-thrive-as-nvidias-ai-dominance-fades-11798211420574.html": "2026-12-25",
     "https://www.livemint.com/money/canara-bank-e-passbook-app-to-discontinue-from-this-date-what-it-means-for-customers-and-how-to-check-your-state-11798215494991.html": "2026-12-25",
-    "https://www.livemint.com/money/personal-finance/fraud-prevention-rbi-brings-10-digital-payment-circulars-under-one-regulatory-framework-fastag-upi-qr-codes-covered-11798213898650.html": "2026-12-25"
+    "https://www.livemint.com/money/personal-finance/fraud-prevention-rbi-brings-10-digital-payment-circulars-under-one-regulatory-framework-fastag-upi-qr-codes-covered-11798213898650.html": "2026-12-25",
+    "https://www.icc-cricket.com/tournaments/world-test-championship/news/embrace-the-moment-australia-batter-ready-for-boxing-day-test": "2026-12-26",
+    "https://www.cricinfo.com/story/aus-vs-nz-3rd-test-2026-27-mcg-could-be-a-defining-test-for-new-zealand-and-australia-1568204": "2026-12-26",
+    "https://www.indiatv.in/sports/cricket/new-zealand-defeats-australia-in-thrilling-test-wtc-2025-27-points-table-shaken-up-race-to-the-final-interesting-2026-12-21-1260823": "2026-12-26",
+    "https://www.aajtak.in/india/news/story/pakistani-father-three-sons-arrested-igi-airport-fake-indian-passports-ntc-pvzs-dskc-2731158-2026-12-25": "2026-12-26",
+    "https://english.mathrubhumi.com/news/kerala/kerala-lottery-result-today-december-25-2026-suvarna-keralam-sk-83-winning-numbers-full-list-yv2belu7": "2026-12-26",
+    "https://www.cricinfo.com/story/pat-cummins-josh-hazlewood-todd-murphy-in-australia-xi-for-boxing-day-test-1568269": "2026-12-26",
+    "https://www.jagran.com/himachal-pradesh/kangra-paridhi-ranks-3rd-in-kangra-scholarship-exam-himachal-40480766.html": "2026-12-26",
+    "https://www.ndtv.com/india-news/samajwadi-congress-face-off-over-mohabbat-ki-dukaan-on-up-seat-sharing-12511360": "2026-12-26",
+    "https://sports.ndtv.com/us/mma/khabib-nurmagomedovs-reported-divorce-takes-a-new-turn-as-ali-abdelaziz-breaks-his-silence-12512534": "2026-12-26",
+    "https://sports.ndtv.com/us/nba/nepotism-at-its-finest-bronny-james-faces-fresh-criticism-ahead-of-christmas-day-clash-against-his-father-12513318": "2026-12-26",
+    "https://www.livemint.com/money/personal-finance/big-relief-for-employers-and-trusts-epfo-extends-provident-fund-amnesty-scheme-by-6-months-check-new-last-date-11798209924196.html": "2026-12-26",
+    "https://www.hindustantimes.com/technology/gifting-a-smartwatch-to-parents-why-battery-life-and-android-iphone-compatibility-matter-more-than-flashy-features-101798015322918.html": "2026-12-26",
+    "https://www.hindustantimes.com/technology/new-year-new-desk-setup-the-pc-accessories-to-check-in-amazon-s-year-end-flash-deals-101798022988682.html": "2026-12-26",
+    "https://www.hindustantimes.com/technology/iqoo-16-vs-xiaomi-18-pro-heres-what-makes-these-january-flagships-worth-watching-101798015483874.html": "2026-12-26"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2921,12 +2935,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-25T19:32:51.476Z",
+    "last": "2026-12-26T00:03:33.527Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-26",
-    "count": 20,
-    "reports": 20
+    "count": 27,
+    "reports": 26
   }
 }
