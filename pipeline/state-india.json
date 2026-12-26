@@ -2919,7 +2919,14 @@
     "https://www.cricbuzz.com/cricket-news/141387/it-was-a-big-momentum-shift-steve-smith-on-the-double-wicket-over-after-tea": "2026-12-26",
     "https://www.smh.com.au/sport/cricket/contract-clash-why-ponting-believes-4m-deals-for-cummins-head-hurt-their-teammates-20261224-p61o74.html": "2026-12-26",
     "https://www.bbc.com/sport/cricket/articles/cqdr1vr5eyk3o": "2026-12-26",
-    "https://www.livemint.com/market/foreign-investors-fpi-stock-exchanges-equity-primary-market-ipo-11798179539536.html": "2026-12-26"
+    "https://www.livemint.com/market/foreign-investors-fpi-stock-exchanges-equity-primary-market-ipo-11798179539536.html": "2026-12-26",
+    "https://www.eenadu.net/telugu-news/movies/chiranjeevi-and-kamal-haasan-committed-a-movie-near-future-megaverse-episode-2/0209/126235968": "2026-12-26",
+    "https://www.expresskerala.com/news/count-us-out-is-turkey-caught-in-the-american-f-35-trap-why-is-irans-path-different.html": "2026-12-26",
+    "https://www.thehindu.com/news/national/kerala/devaswom-minister-visits-sabarimala-amid-bjp-protests-pilgrim-woes-draws-flak/article71857401.ece": "2026-12-26",
+    "https://navbharatlive.com/chhattisgarh/chhattisgarh-weather-update-temperature-rise-aid23": "2026-12-26",
+    "https://navbharatlive.com/sports/cricket/what-is-boxing-day-test-history-tradition-aus-vs-nz-sa-vs-eng-2026-rdu99": "2026-12-26",
+    "https://www.gsmarena.com/nothing_phone_4c_to_launch_next_week_design_teased-news-76049.php": "2026-12-26",
+    "https://www.eenadu.net/telugu-news/india/no-spot-bookings-at-sabarimala/0799/126235837": "2026-12-26"
   },
   "telegramOffset": 0,
   "sources": [
@@ -2942,17 +2949,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-26T00:03:33.527Z",
-    "pending": [
-      "sheikh-hasina-return-awami-league-names-28-december",
-      "travis-head-contract-ponting-s-remark-on-4m-deals-cummins",
-      "jack-clayton-perth-test-drawn-australia-s-top-scorer-in-both",
-      "fpi-sell-off-2-trillion-sold-on-exchanges-93-882-crore"
-    ]
+    "last": "2026-12-26T01:03:34.741Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-26",
-    "count": 31,
-    "reports": 30
+    "count": 37,
+    "reports": 36
   }
 }
