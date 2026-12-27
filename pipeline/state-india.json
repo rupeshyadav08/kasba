@@ -2995,7 +2995,19 @@
     "https://www.livemint.com/market/stock-market-news/stock-split-sunil-singhanias-abakkus-portfolio-stock-to-split-into-5-shares-up-40-in-1-yr-check-record-date-ratio-11798291556714.html": "2026-12-27",
     "https://www.livemint.com/market/commodities/gold-vs-silver-in-2027-which-precious-metal-could-outperform-as-interest-rates-stay-high-and-growth-slows-11798288601262.html": "2026-12-27",
     "https://www.livemint.com/money/swiggys-17-platform-fee-costs-it-1-3-lakh-why-odisha-consumer-court-penalised-food-delivery-giant-11798304830589.html": "2026-12-27",
-    "https://www.livemint.com/money/paid-your-loan-but-still-getting-recovery-calls-rbi-study-flags-five-banking-failures-affecting-customers-11798298036163.html": "2026-12-27"
+    "https://www.livemint.com/money/paid-your-loan-but-still-getting-recovery-calls-rbi-study-flags-five-banking-failures-affecting-customers-11798298036163.html": "2026-12-27",
+    "https://www.cricketwinner.com/cricket-news/michael-rae-superb-catch-jake-weatherald-aus-vs-nz-3rd-test/": "2026-12-27",
+    "https://inshorts.com/hi/news/rjd-%E0%A4%B8--%E0%A4%B8%E0%A4%A6-%E0%A4%95--%E0%A4%A6-%E0%A4%B5---1-%E0%A4%AE%E0%A4%88-%E0%A4%B8--%E0%A4%AC-%E0%A4%B9-%E0%A4%B0-%E0%A4%AE---%E0%A4%96-%E0%A4%B2-%E0%A4%97--%E0%A4%B6%E0%A4%B0-%E0%A4%AC-1798301255434": "2026-12-27",
+    "https://www.cricbuzz.com/cricket-news/141426/when-joe-root-morphed-into-pat-cummins": "2026-12-27",
+    "https://www.cricinfo.com/story/aus-v-nz-3rd-test-2026-27-matt-renshaw-unlikely-but-alex-carey-pat-cummins-josh-hazlewood-train-well-1568191": "2026-12-27",
+    "https://www.rediff.com/cricket/report/border-gavaskar-trophy-ind-aus-testswhy-ricky-ponting-wants-cameron-green-to-open-for-australia-in-india-tests/20261226.htm": "2026-12-27",
+    "https://tamil.economictimes.com/news/general/government-one-pensioner-one-portal-scheme-timeline/articleshow/137053017.cms": "2026-12-27",
+    "https://www.indiatv.in/sports/cricket/kyle-jamieson-becomes-joint-fastest-new-zealand-bowler-to-100-test-wickets-equals-richard-hadlee-record-2026-12-26-1261676": "2026-12-27",
+    "https://www.cricbuzz.com/player-match-performance/match/151239/player/8497/batting": "2026-12-27",
+    "https://www.livemint.com/money/extra-time-to-repay-gold-loans-lenders-approach-rbi-for-2-year-extension-as-falling-prices-trigger-margin-calls-11798297007484.html": "2026-12-27",
+    "https://www.hindustantimes.com/technology/your-phone-cannot-run-on-hope-during-a-long-journey-so-explore-these-5-magnetic-power-banks-with-10-000mah-and-more-101798307259578.html": "2026-12-27",
+    "https://www.hindustantimes.com/technology/keeping-a-digital-tyre-inflator-in-your-car-makes-sense-but-choosing-the-right-one-takes-some-thought-101798103157194.html": "2026-12-27",
+    "https://www.hindustantimes.com/technology/neck-massager-with-heat-vs-cordless-massage-gun-which-one-is-actually-worth-buying-for-desk-job-stiffness-101798006143148.html": "2026-12-27"
   },
   "telegramOffset": 0,
   "sources": [
@@ -3019,11 +3031,19 @@
   ],
   "deploy": {
     "last": "2026-12-27T00:06:20.201Z",
-    "pending": []
+    "pending": [
+      "michael-rae-s-superb-catch-dismisses-jake-weatherald-in-aus",
+      "alex-carey-trains-ahead-of-boxing-day-test-renshaw-doubtful",
+      "ricky-ponting-suggests-cameron-green-open-for-australia-in",
+      "pension-one-pensioner-one-portal-scheme-announced-83-crore",
+      "kyle-jamieson-joint-fastest-new-zealand-bowler-to-100-test",
+      "kyle-jamieson-reaches-100-test-wickets-equals-hadlee-s",
+      "gold-loans-lenders-ask-rbi-for-up-to-2-year-repayment"
+    ]
   },
   "daily": {
     "date": "2026-12-27",
-    "count": 21,
-    "reports": 20
+    "count": 28,
+    "reports": 27
   }
 }
