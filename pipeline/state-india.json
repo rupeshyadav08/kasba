@@ -3065,7 +3065,8 @@
     "https://www.onmanorama.com/news/kerala/2026/12/26/karunya-kr-781-lottery-results-kerala-1-crore-first-prize-list-winners-live.html": "2026-12-27",
     "https://www.hindustantimes.com/entertainment/bollywood/cbfc-chairman-shashi-shekhar-vempati-clarifies-board-members-dont-watch-all-films-after-criticism-for-clearing-king-durga-sequence-shah-rukh-khan-101798364110227.html": "2026-12-27",
     "https://theprint.in/india/nta-to-hold-re-exam-for-kashmir-csir-ugc-net-candidates-stranded-by-snow/3137604/": "2026-12-27",
-    "https://www.livemint.com/market/stock-market-news/yes-bank-fundraising-plan-board-to-meet-soon-to-explore-preferential-allotment-other-routes-to-raise-funds-11798380224632.html": "2026-12-27"
+    "https://www.livemint.com/market/stock-market-news/yes-bank-fundraising-plan-board-to-meet-soon-to-explore-preferential-allotment-other-routes-to-raise-funds-11798380224632.html": "2026-12-27",
+    "https://www.livemint.com/money/japans-smfg-set-to-acquire-controlling-stake-in-yes-bank-in-74-000-crore-deal-board-meeting-on-december-30-11798383376446.html": "2026-12-27"
   },
   "telegramOffset": 0,
   "sources": [
@@ -3089,11 +3090,13 @@
   ],
   "deploy": {
     "last": "2026-12-27T15:02:15.245Z",
-    "pending": []
+    "pending": [
+      "yes-bank-smfg-set-to-take-controlling-stake-in-74-000-crore"
+    ]
   },
   "daily": {
     "date": "2026-12-27",
-    "count": 68,
-    "reports": 66
+    "count": 69,
+    "reports": 67
   }
 }
