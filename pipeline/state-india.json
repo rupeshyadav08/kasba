@@ -3028,7 +3028,17 @@
     "https://timesofindia.indiatimes.com/weather/us/dallas-weather-today-sunny-skies-22c-high-and-winds-reaching-48-kph/articleshow/137061530.cms": "2026-12-27",
     "https://inshorts.com/hi/news/%E0%A4%B5-%E0%A4%A6-%E0%A4%B6--%E0%A4%AE-%E0%A4%A6-%E0%A4%B0--%E0%A4%AD-%E0%A4%A1-%E0%A4%B0-1-17-%E0%A4%85%E0%A4%B0%E0%A4%AC-%E0%A4%A1-%E0%A4%B2%E0%A4%B0-%E0%A4%98%E0%A4%9F%E0%A4%95%E0%A4%B0-700-87-%E0%A4%85%E0%A4%B0%E0%A4%AC-%E0%A4%A1-%E0%A4%B2%E0%A4%B0-1798266218939": "2026-12-27",
     "https://as.com/futbol/primera/ahora-estoy-comodo-donde-me-quieren-y-me-valoran-luego-f202612-n/": "2026-12-27",
-    "https://www.livemint.com/market/stock-market-news/us-markets-nvidia-stock-has-fallen-27-in-2026-but-wall-street-sees-69-upside-why-are-40-analysts-still-bullish-11798333713768.html": "2026-12-27"
+    "https://www.livemint.com/market/stock-market-news/us-markets-nvidia-stock-has-fallen-27-in-2026-but-wall-street-sees-69-upside-why-are-40-analysts-still-bullish-11798333713768.html": "2026-12-27",
+    "https://erithazhal.com/news/58724?lang=en": "2026-12-27",
+    "https://www.eenadu.net/telugu-news/telangana/general/1899/126236507": "2026-12-27",
+    "https://www.amarujala.com/entertainment/vishal-dadlani-confirms-exit-from-indian-idol-17-shares-update-on-social-media-2026-12-26": "2026-12-27",
+    "https://www.alquds.co.uk/%D9%86%D8%AC%D8%A7%D8%AD%D8%A7%D8%AA-%D9%88%D8%A7%D8%AE%D9%81%D8%A7%D9%82%D8%A7%D8%AA-%D9%81%D9%88%D8%B1%D9%85%D9%88%D9%84%D8%A7-1-%D9%85%D9%86-%D8%A3%D9%86%D8%AA%D9%88%D9%86%D9%8A%D9%84%D9%8A/": "2026-12-27",
+    "https://www.newindianexpress.com/india/2026/Dec/26/bittu-bajrangi-announces-rs-25-lakh-bounty-on-shah-rukh-khans-head-over-king-scene": "2026-12-27",
+    "https://dailypioneer.com/ranchi/twinkle-sabharwal-shines-at-international-beauty-pageant-in-sri-lanka": "2026-12-27",
+    "https://www.ntnews.com/cinema/mahesh-babu-and-namrata-shirodkar-join-family-for-siddharth-galla-and-hyein-kims-wedding-celebrations-2592274": "2026-12-27",
+    "https://www.hindustantimes.com/entertainment/bollywood/janhvi-kapoor-playful-christmas-wish-has-the-best-reaction-from-shikhar-pahariya-orry-101798304415674.html": "2026-12-27",
+    "https://www.hindustantimes.com/entertainment/bollywood/taapsee-pannu-says-she-has-been-made-to-feel-apologetic-by-film-industry-about-her-confidence-says-being-decisive-is-seen-as-intimidating-101798277281306.html": "2026-12-27",
+    "https://www.livemint.com/money/personal-finance/gold-rate-in-bengaluru-today-27-december-check-24k-22k-and-18k-prices-per-10-grams-plus-weekly-trend-for-gold-buyers-11798334523268.html": "2026-12-27"
   },
   "telegramOffset": 0,
   "sources": [
@@ -3051,18 +3061,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-27T01:33:24.078Z",
-    "pending": [
-      "j-k-snowfall-40-flights-16-trains-cancelled-at-srinagar",
-      "dehradun-weather-rain-and-snowfall-alert-for-dec-27-28-in",
-      "forex-reserves-fall-by-1-17-billion-rbi-releases-data",
-      "roberto-ferna-ndez-arsenal-tracking-espanyol-striker-reports",
-      "nvidia-stock-falls-27-in-2026-but-40-analysts-rate-it-strong"
-    ]
+    "last": "2026-12-27T02:33:46.245Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-27",
-    "count": 41,
-    "reports": 40
+    "count": 50,
+    "reports": 49
   }
 }
