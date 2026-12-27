@@ -3050,7 +3050,15 @@
     "https://www.stratfordtoday.ca/good-morning/good-morning-stratford-heres-todays-weather-13156429": "2026-12-27",
     "https://www.nzc.nz/super-smash-squad-news-round-one/": "2026-12-27",
     "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-gokaldas-exports-natco-pharma-engineers-india-adani-power-11798338198064.html": "2026-12-27",
-    "https://www.livemint.com/money/bank-holidays-this-week-sbi-hdfc-bank-icici-wil-be-closed-on-these-days-from-28-december-to-3-january-check-details-11798338604257.html": "2026-12-27"
+    "https://www.livemint.com/money/bank-holidays-this-week-sbi-hdfc-bank-icici-wil-be-closed-on-these-days-from-28-december-to-3-january-check-details-11798338604257.html": "2026-12-27",
+    "https://www.divyabhaskar.co.in/national/news/cyber-attack-indian-banks-audit-security-risk-2026-140102064.html": "2026-12-27",
+    "https://www.bbc.com/news/articles/c6dj1vp210eeo": "2026-12-27",
+    "https://newsonair.gov.in/hi/naval-ship-ins-ikshak-conducted-joint-training-and-community-outreach-activities-in-mozambique/": "2026-12-27",
+    "https://www.metrovaartha.com/entertainment/actress-honey-rose-opens-up-marriage-love-body-shaming-and-others": "2026-12-27",
+    "https://www.eenadu.net/telugu-article/sunday-magazine/horoscope-weekly-telugu-from-27th-december-2026-to-2nd-january-2027/19/326001577": "2026-12-27",
+    "https://www.thehindu.com/news/cities/Delhi/delhi-wakes-up-to-foggy-christmas-morning-air-quality-very-poor/article71855760.ece": "2026-12-27",
+    "https://www.ap7am.com/tn/891603/iaf-officer-who-defied-orders-during-operation-sindoor-denied-bail": "2026-12-27",
+    "https://www.bbc.com/tamil/articles/cr7886v8qgx4o": "2026-12-27"
   },
   "telegramOffset": 0,
   "sources": [
@@ -3080,12 +3088,18 @@
       "mamitha-baiju-special-title-card-for-irandu-vaanam-show-in",
       "niti-aayog-asks-cement-makers-to-look-for-critical-minerals",
       "mumbai-temperature-4-c-below-normal-colder-nights-ahead",
-      "bank-holidays-sbi-hdfc-bank-branches-shut-on-these-days-from"
+      "bank-holidays-sbi-hdfc-bank-branches-shut-on-these-days-from",
+      "bank-cyber-attacks-6-major-banks-hit-in-12-days-says-divya",
+      "harry-potter-tv-series-first-two-episodes-out-on-hbo-max",
+      "ins-ikshak-reaches-mozambique-s-port-nacala-holds-joint",
+      "delhi-ncr-weather-fog-very-poor-air-and-rain-likely-this",
+      "operation-sindoor-iaf-officer-who-defied-orders-denied-bail",
+      "india-sri-lanka-bridge-why-a-fresh-debate-has-begun"
     ]
   },
   "daily": {
     "date": "2026-12-27",
-    "count": 56,
-    "reports": 55
+    "count": 61,
+    "reports": 60
   }
 }

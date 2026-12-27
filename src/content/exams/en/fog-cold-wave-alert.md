@@ -9,9 +9,9 @@ steps: ["See your district's warning on mausam.imd.gov.in or the Mausam app.", "
 faq: [{"q": "What do IMD's alert colours mean?", "a": "Yellow: watch the weather, orange: be prepared, red: take protective action at once."}, {"q": "Where can I see my district's alert?", "a": "District-wise warnings are on mausam.imd.gov.in and in the Mausam mobile app."}, {"q": "How do I check a train's status in fog?", "a": "Call 139 or check the latest timing on the railways' NTES app or website."}]
 order: 46
 updated: "2026-12-27"
-now: "Today, 27 December, a snowfall alert is in place for Jammu and Kashmir, Himachal and Uttarakhand, while rain and dense fog are likely in Delhi-NCR, Punjab, Haryana and UP. This may affect traffic and cold is likely to increase. Delhi-NCR has a dense fog alert from 28 to 30 December and dense to very dense fog is likely in Punjab from 28 to 31 December; farmers should postpone irrigation, fertiliser and pesticide use."
-nowFacts: ["27 December: snowfall alert for Jammu and Kashmir, Himachal and Uttarakhand","27 December: rain and dense fog likely in Delhi-NCR, Punjab, Haryana and UP; traffic may be affected","Dense fog alert for Delhi-NCR from 28 to 30 December","Dense to very dense fog likely in Punjab from 28 to 31 December; farmers advised to postpone irrigation, fertiliser and pesticide use","Cold likely to increase"]
-nowStory: "weather-alert-snowfall-in-hills-rain-and-dense-fog-in-plains"
+now: "Delhi woke up to a foggy morning on 27 December with air quality rated 'very poor'. Dense fog disrupted Delhi airport for a second day, cancelling 70 domestic flights and delaying several others. Rain is likely this weekend and the temperature may drop by 7 degrees Celsius; Delhi-NCR has a dense fog alert from 28 to 30 December."
+nowFacts: ["27 December: foggy morning in Delhi, air quality 'very poor'","27 December: dense fog at Delhi airport cancelled 70 domestic flights; several flights delayed","Rain likely this weekend; temperature may drop by 7 degrees Celsius","Dense fog alert for Delhi-NCR from 28 to 30 December","Dense to very dense fog likely in Punjab from 28 to 31 December; farmers advised to postpone irrigation, fertiliser and pesticide use"]
+nowStory: "delhi-ncr-weather-fog-very-poor-air-and-rain-likely-this"
 ---
 
 From December to January, **dense fog** and **cold waves** are common in north India. The IMD issues district-wise **yellow, orange and red** warnings.
