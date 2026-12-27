@@ -3081,25 +3081,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-27T02:33:46.245Z",
-    "pending": [
-      "anurag-thakur-visits-purana-qila-with-wife-shefali-shares",
-      "malavika-mohanan-agrees-to-play-a-5-year-old-s-mother-in",
-      "mamitha-baiju-special-title-card-for-irandu-vaanam-show-in",
-      "niti-aayog-asks-cement-makers-to-look-for-critical-minerals",
-      "mumbai-temperature-4-c-below-normal-colder-nights-ahead",
-      "bank-holidays-sbi-hdfc-bank-branches-shut-on-these-days-from",
-      "bank-cyber-attacks-6-major-banks-hit-in-12-days-says-divya",
-      "harry-potter-tv-series-first-two-episodes-out-on-hbo-max",
-      "ins-ikshak-reaches-mozambique-s-port-nacala-holds-joint",
-      "delhi-ncr-weather-fog-very-poor-air-and-rain-likely-this",
-      "operation-sindoor-iaf-officer-who-defied-orders-denied-bail",
-      "india-sri-lanka-bridge-why-a-fresh-debate-has-begun"
-    ]
+    "last": "2026-12-27T04:01:55.408Z",
+    "pending": []
   },
   "daily": {
     "date": "2026-12-27",
-    "count": 61,
-    "reports": 60
+    "count": 62,
+    "reports": 61
   }
 }
