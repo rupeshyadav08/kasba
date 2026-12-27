@@ -5467,7 +5467,8 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355609": "2026-12-27",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355618": "2026-12-27",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355608": "2026-12-27",
-    "https://nta.ac.in/Download/Notice/Notice_20261027133408.pdf": "2026-12-27"
+    "https://nta.ac.in/Download/Notice/Notice_20261027133408.pdf": "2026-12-27",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355655": "2026-12-27"
   },
   "telegramOffset": 406796360,
   "deploy": {
@@ -5491,7 +5492,7 @@
   ],
   "daily": {
     "date": "2026-12-27",
-    "count": 63,
-    "reports": 62
+    "count": 64,
+    "reports": 63
   }
 }
