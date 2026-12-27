@@ -9,9 +9,9 @@ steps: ["See official squad and schedule notices on the BCCI website bcci.tv.", 
 faq: [{"q": "Where is Team India announced?", "a": "BCCI announces squads and changes through press releases on bcci.tv. Kasba's story appears on this page as soon as it does."}, {"q": "Where do I buy match tickets?", "a": "Only on the official ticket platform named by BCCI or the match organiser; do not pay on any other link."}, {"q": "Will I get live scores here?", "a": "No. This page is based on official BCCI and ICC notices: squads, schedules, rankings and decisions."}]
 order: 48
 updated: "2026-12-27"
-now: "BCCI has announced India's squad for the three-match ODI series against Zimbabwe in January 2027. Shreyas Iyer is captain and Ishan Kishan vice-captain; the matches are on 3 January (Kolkata), 6 January (Hyderabad) and 9 January (Mumbai). Earlier, India beat Sri Lanka by 30 runs in Cuttack to win the T20 series 2-0."
-nowFacts: ["Three ODIs vs Zimbabwe: 3 January Kolkata, 6 January Hyderabad, 9 January Mumbai","Captain: Shreyas Iyer; vice-captain: Ishan Kishan","For the 3rd ODI, Harsh Dubey and Anshul Kamboj replace Kuldeep Yadav and Mohd Siraj","India beat Sri Lanka by 30 runs to win the T20 series 2-0 (Cuttack)","Ishan Kishan: 82 off 54 balls; 1,343 runs in 2026, passing Rizwan's 1,326"]
-nowStory: "india-vs-zimbabwe-odi-squad-shreyas-iyer-to-lead-three"
+now: "India Women have taken a 1-0 lead in the T20I series in South Africa after winning the first match (27 December 2026), with Shafali Verma and Richa Ghosh powering the win. Earlier, BCCI announced India's squad for the three-match ODI series against Zimbabwe in January 2027 — Shreyas Iyer is captain and Ishan Kishan vice-captain; the matches are on 3 January (Kolkata), 6 January (Hyderabad) and 9 January (Mumbai)."
+nowFacts: ["Women's T20I series: India lead 1-0 (first match, 27 December 2026)","Shafali Verma and Richa Ghosh powered the first T20I win","Three ODIs vs Zimbabwe: 3 January Kolkata, 6 January Hyderabad, 9 January Mumbai","Captain: Shreyas Iyer; vice-captain: Ishan Kishan","For the 3rd ODI, Harsh Dubey and Anshul Kamboj replace Kuldeep Yadav and Mohd Siraj"]
+nowStory: "sa-w-vs-ind-w-shafali-verma-and-richa-ghosh-give-india-1-0"
 ---
 
 This page covers official notices on **India's men's, women's and Under-19 cricket teams**: squad announcements, player changes, series and tournament schedules, ICC rankings and disciplinary decisions.
