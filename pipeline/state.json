@@ -5460,7 +5460,14 @@
     "https://www.sci.gov.in/press-release-supreme-court-constitutes-standing-committee-on-judicial-well-being-on-world-mental-health-day/": "2026-12-26",
     "https://www.sci.gov.in/press-release-supreme-court-to-host-national-consultation-on-ten-years-of-juvenile-justice-act-2015-on-october-10-11-2026/": "2026-12-26",
     "https://www.sci.gov.in/press-release-eastern-zone-regional-conference-on-adr-vs-adjudication-in-family-disputes-challenges-and-way-forward/": "2026-12-26",
-    "https://www.bcci.tv/news/article/indias-squad-for-zimbabwe-odi-series-is-announced": "2026-12-26"
+    "https://www.bcci.tv/news/article/indias-squad-for-zimbabwe-odi-series-is-announced": "2026-12-26",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355617": "2026-12-27",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355635": "2026-12-27",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355605": "2026-12-27",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355609": "2026-12-27",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355618": "2026-12-27",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355608": "2026-12-27",
+    "https://nta.ac.in/Download/Notice/Notice_20261027133408.pdf": "2026-12-27"
   },
   "telegramOffset": 406796360,
   "deploy": {
@@ -5484,7 +5491,7 @@
   ],
   "daily": {
     "date": "2026-12-27",
-    "count": 36,
-    "reports": 35
+    "count": 63,
+    "reports": 62
   }
 }
