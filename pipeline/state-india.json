@@ -3038,7 +3038,19 @@
     "https://www.ntnews.com/cinema/mahesh-babu-and-namrata-shirodkar-join-family-for-siddharth-galla-and-hyein-kims-wedding-celebrations-2592274": "2026-12-27",
     "https://www.hindustantimes.com/entertainment/bollywood/janhvi-kapoor-playful-christmas-wish-has-the-best-reaction-from-shikhar-pahariya-orry-101798304415674.html": "2026-12-27",
     "https://www.hindustantimes.com/entertainment/bollywood/taapsee-pannu-says-she-has-been-made-to-feel-apologetic-by-film-industry-about-her-confidence-says-being-decisive-is-seen-as-intimidating-101798277281306.html": "2026-12-27",
-    "https://www.livemint.com/money/personal-finance/gold-rate-in-bengaluru-today-27-december-check-24k-22k-and-18k-prices-per-10-grams-plus-weekly-trend-for-gold-buyers-11798334523268.html": "2026-12-27"
+    "https://www.livemint.com/money/personal-finance/gold-rate-in-bengaluru-today-27-december-check-24k-22k-and-18k-prices-per-10-grams-plus-weekly-trend-for-gold-buyers-11798334523268.html": "2026-12-27",
+    "https://www.eenadu.net/telugu-news/movies/general/0209/126233499": "2026-12-27",
+    "https://www.aajtak.in/travel/story/anurag-thakur-visits-purana-qila-with-wife-shefali-shares-india-biennale-glimpses-photos-winter-must-visit-one-day-trip-for-family-tvisx-dskc-2731484-2026-12-26": "2026-12-27",
+    "https://www.vavel.com/en-us/nba/2026/12/26/1285184-pistons-vs-bulls-live-score-updates-stats-and-nba-regular-season-play-by-play.html": "2026-12-27",
+    "https://www.nakkheeran.in/cinema/the-condition-set-by-malavika-mohanan-for-the-director-the-sharp-prompt-reply-from-thiagarajan-kumararaja-12951113": "2026-12-27",
+    "https://www.manoramaonline.com/movies/movie-news/2026/12/26/mamitha-baiju-hyderabad-title-card-irandu-vaanam.html": "2026-12-27",
+    "https://propnewstime.com/latestnewsstories/NDM3MTg=/niti-aayog-asks-cement-makers-to-look-for-critical-minerals-in-limestone-mining-waste": "2026-12-27",
+    "https://www.ndtvprofit.com/india/coimbatore-horror-birthday-cake-gifts-found-near-beheaded-body-of-24-year-old-techie-boyfriend-on-the-run-12508445": "2026-12-27",
+    "https://www.ndtvprofit.com/india/mumbais-day-temperature-drops-4-c-below-normal-beating-pune-bengaluru-colder-nights-ahead-12515434": "2026-12-27",
+    "https://www.stratfordtoday.ca/good-morning/good-morning-stratford-heres-todays-weather-13156429": "2026-12-27",
+    "https://www.nzc.nz/super-smash-squad-news-round-one/": "2026-12-27",
+    "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-gokaldas-exports-natco-pharma-engineers-india-adani-power-11798338198064.html": "2026-12-27",
+    "https://www.livemint.com/money/bank-holidays-this-week-sbi-hdfc-bank-icici-wil-be-closed-on-these-days-from-28-december-to-3-january-check-details-11798338604257.html": "2026-12-27"
   },
   "telegramOffset": 0,
   "sources": [
@@ -3062,11 +3074,18 @@
   ],
   "deploy": {
     "last": "2026-12-27T02:33:46.245Z",
-    "pending": []
+    "pending": [
+      "anurag-thakur-visits-purana-qila-with-wife-shefali-shares",
+      "malavika-mohanan-agrees-to-play-a-5-year-old-s-mother-in",
+      "mamitha-baiju-special-title-card-for-irandu-vaanam-show-in",
+      "niti-aayog-asks-cement-makers-to-look-for-critical-minerals",
+      "mumbai-temperature-4-c-below-normal-colder-nights-ahead",
+      "bank-holidays-sbi-hdfc-bank-branches-shut-on-these-days-from"
+    ]
   },
   "daily": {
     "date": "2026-12-27",
-    "count": 50,
-    "reports": 49
+    "count": 56,
+    "reports": 55
   }
 }
