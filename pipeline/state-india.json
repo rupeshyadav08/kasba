@@ -3059,7 +3059,8 @@
     "https://www.thehindu.com/news/cities/Delhi/delhi-wakes-up-to-foggy-christmas-morning-air-quality-very-poor/article71855760.ece": "2026-12-27",
     "https://www.ap7am.com/tn/891603/iaf-officer-who-defied-orders-during-operation-sindoor-denied-bail": "2026-12-27",
     "https://www.bbc.com/tamil/articles/cr7886v8qgx4o": "2026-12-27",
-    "https://www.hindustantimes.com/entertainment/bollywood/mumbai-police-beefs-up-security-at-salman-khan-galaxy-apartments-as-superstar-rings-in-61st-birthday-101798349200588.html": "2026-12-27"
+    "https://www.hindustantimes.com/entertainment/bollywood/mumbai-police-beefs-up-security-at-salman-khan-galaxy-apartments-as-superstar-rings-in-61st-birthday-101798349200588.html": "2026-12-27",
+    "https://www.adda247.com/exams/bank/ibps-clerk-mains-exam-analysis-1st-shift-27th-december-2026/": "2026-12-27"
   },
   "telegramOffset": 0,
   "sources": [
@@ -3083,11 +3084,13 @@
   ],
   "deploy": {
     "last": "2026-12-27T07:02:24.004Z",
-    "pending": []
+    "pending": [
+      "ibps-clerk-mains-2026-first-shift-held-on-27-december"
+    ]
   },
   "daily": {
     "date": "2026-12-27",
-    "count": 63,
-    "reports": 62
+    "count": 64,
+    "reports": 63
   }
 }
