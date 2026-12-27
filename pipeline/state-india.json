@@ -3019,7 +3019,16 @@
     "https://www.indiatv.in/madhya-pradesh/cm-mohan-yadav-transferred-1700-crore-rupees-to-82-lakh-farmers-under-mukhyamantri-kisan-kalyan-yojana-2026-12-26-1261689": "2026-12-27",
     "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-t20i-1548868/match-report": "2026-12-27",
     "https://www.bbc.com/news/articles/cmy5530nvexxo": "2026-12-27",
-    "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-27-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797944516503.html": "2026-12-27"
+    "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-27-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797944516503.html": "2026-12-27",
+    "https://www.icc-cricket.com/tournaments/world-test-championship/news/latham-nears-100-tests-as-new-zealand-eye-history": "2026-12-27",
+    "https://www.telegraphindia.com/india/srinagar-airport-cancels-many-flights-for-second-consecutive-day-due-to-snowfall-many-trains-cancelled/cid/2196172": "2026-12-27",
+    "https://bangaloremirror.indiatimes.com/bangalore/civic/doppler-radars-to-give-bengaluru-clearer-picture-of-unpredictable-weather/articleshow/137073312.cms": "2026-12-27",
+    "https://timesofindia.indiatimes.com/city/dehradun/rain-snow-likely-in-uttarakhand-over-next-2-days-districts-put-on-alert/articleshow/137067831.cms": "2026-12-27",
+    "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/": "2026-12-27",
+    "https://timesofindia.indiatimes.com/weather/us/dallas-weather-today-sunny-skies-22c-high-and-winds-reaching-48-kph/articleshow/137061530.cms": "2026-12-27",
+    "https://inshorts.com/hi/news/%E0%A4%B5-%E0%A4%A6-%E0%A4%B6--%E0%A4%AE-%E0%A4%A6-%E0%A4%B0--%E0%A4%AD-%E0%A4%A1-%E0%A4%B0-1-17-%E0%A4%85%E0%A4%B0%E0%A4%AC-%E0%A4%A1-%E0%A4%B2%E0%A4%B0-%E0%A4%98%E0%A4%9F%E0%A4%95%E0%A4%B0-700-87-%E0%A4%85%E0%A4%B0%E0%A4%AC-%E0%A4%A1-%E0%A4%B2%E0%A4%B0-1798266218939": "2026-12-27",
+    "https://as.com/futbol/primera/ahora-estoy-comodo-donde-me-quieren-y-me-valoran-luego-f202612-n/": "2026-12-27",
+    "https://www.livemint.com/market/stock-market-news/us-markets-nvidia-stock-has-fallen-27-in-2026-but-wall-street-sees-69-upside-why-are-40-analysts-still-bullish-11798333713768.html": "2026-12-27"
   },
   "telegramOffset": 0,
   "sources": [
@@ -3043,11 +3052,17 @@
   ],
   "deploy": {
     "last": "2026-12-27T01:33:24.078Z",
-    "pending": []
+    "pending": [
+      "j-k-snowfall-40-flights-16-trains-cancelled-at-srinagar",
+      "dehradun-weather-rain-and-snowfall-alert-for-dec-27-28-in",
+      "forex-reserves-fall-by-1-17-billion-rbi-releases-data",
+      "roberto-ferna-ndez-arsenal-tracking-espanyol-striker-reports",
+      "nvidia-stock-falls-27-in-2026-but-40-analysts-rate-it-strong"
+    ]
   },
   "daily": {
     "date": "2026-12-27",
-    "count": 36,
-    "reports": 35
+    "count": 41,
+    "reports": 40
   }
 }
