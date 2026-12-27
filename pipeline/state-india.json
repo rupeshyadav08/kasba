@@ -3058,7 +3058,8 @@
     "https://www.eenadu.net/telugu-article/sunday-magazine/horoscope-weekly-telugu-from-27th-december-2026-to-2nd-january-2027/19/326001577": "2026-12-27",
     "https://www.thehindu.com/news/cities/Delhi/delhi-wakes-up-to-foggy-christmas-morning-air-quality-very-poor/article71855760.ece": "2026-12-27",
     "https://www.ap7am.com/tn/891603/iaf-officer-who-defied-orders-during-operation-sindoor-denied-bail": "2026-12-27",
-    "https://www.bbc.com/tamil/articles/cr7886v8qgx4o": "2026-12-27"
+    "https://www.bbc.com/tamil/articles/cr7886v8qgx4o": "2026-12-27",
+    "https://www.hindustantimes.com/entertainment/bollywood/mumbai-police-beefs-up-security-at-salman-khan-galaxy-apartments-as-superstar-rings-in-61st-birthday-101798349200588.html": "2026-12-27"
   },
   "telegramOffset": 0,
   "sources": [
@@ -3081,12 +3082,12 @@
     "ht-tech"
   ],
   "deploy": {
-    "last": "2026-12-27T04:01:55.408Z",
+    "last": "2026-12-27T07:02:24.004Z",
     "pending": []
   },
   "daily": {
     "date": "2026-12-27",
-    "count": 62,
-    "reports": 61
+    "count": 63,
+    "reports": 62
   }
 }
