@@ -8,10 +8,10 @@ official: [{"label": "India Meteorological Department (IMD)", "url": "https://ma
 steps: ["See your district's warning on mausam.imd.gov.in or the Mausam app.", "Yellow: be aware, orange: be prepared, red: take action (most severe).", "In dense fog, check your train or flight status before leaving; for trains call 139 or use NTES.", "Drive slowly with fog lights on; elderly people and children should stay warm in a cold wave."]
 faq: [{"q": "What do IMD's alert colours mean?", "a": "Yellow: watch the weather, orange: be prepared, red: take protective action at once."}, {"q": "Where can I see my district's alert?", "a": "District-wise warnings are on mausam.imd.gov.in and in the Mausam mobile app."}, {"q": "How do I check a train's status in fog?", "a": "Call 139 or check the latest timing on the railways' NTES app or website."}]
 order: 46
-updated: "2026-12-27"
-now: "Delhi woke up to a foggy morning on 27 December with air quality rated 'very poor'. Dense fog disrupted Delhi airport for a second day, cancelling 70 domestic flights and delaying several others. Rain is likely this weekend and the temperature may drop by 7 degrees Celsius; Delhi-NCR has a dense fog alert from 28 to 30 December."
-nowFacts: ["27 December: foggy morning in Delhi, air quality 'very poor'","27 December: dense fog at Delhi airport cancelled 70 domestic flights; several flights delayed","Rain likely this weekend; temperature may drop by 7 degrees Celsius","Dense fog alert for Delhi-NCR from 28 to 30 December","Dense to very dense fog likely in Punjab from 28 to 31 December; farmers advised to postpone irrigation, fertiliser and pesticide use"]
-nowStory: "delhi-ncr-weather-fog-very-poor-air-and-rain-likely-this"
+updated: "2026-12-28"
+now: "On 28 December, Ludhiana has an orange alert for dense fog till 29 December, followed by a yellow alert until 31 December. Sunday's rain brought the day temperature down to 16°C, 2.7°C below normal. Delhi-NCR has a dense fog alert from 28 to 30 December, and Punjab may see dense to very dense fog from 28 to 31 December."
+nowFacts: ["Ludhiana: orange alert for dense fog till 29 December, then yellow alert till 31 December","Ludhiana's Sunday day temperature was 16°C, 2.7°C below normal","Ludhiana recorded 10 mm of rain till Sunday evening","Dense fog alert for Delhi-NCR from 28 to 30 December","Dense to very dense fog likely in Punjab from 28 to 31 December; farmers advised to postpone irrigation, fertiliser and pesticide use"]
+nowStory: "ludhiana-weather-orange-alert-for-dense-fog-till-december-29"
 ---
 
 From December to January, **dense fog** and **cold waves** are common in north India. The IMD issues district-wise **yellow, orange and red** warnings.
