@@ -22,7 +22,10 @@ const writeJson = (p, v) => writeFileSync(here(p), JSON.stringify(v, null, 2) + 
 
 const config = readJson('config.json');
 const india = process.env.PIPELINE_MODE === 'india';
-const sources = readJson('sources.json').filter((s) => Boolean(s.india) === india);
+// While config.pauseReportStories is true, news rewritten from other outlets (kind "trend" and
+// "report") is not read at all; official sources carry on.
+const isPaused = (s) => config.pauseReportStories === true && (s.kind === 'trend' || s.kind === 'report');
+const sources = readJson('sources.json').filter((s) => Boolean(s.india) === india && !isPaused(s));
 const stateFile = india ? 'state-india.json' : 'state.json';
 const state = existsSync(here(stateFile)) ? readJson(stateFile) : { seen: {}, telegramOffset: 0 };
 const dryRun = process.env.DRY_RUN === 'true';
@@ -237,7 +240,9 @@ async function draftNew() {
   // Exam, job and result items go first: readers click them far more than general trending news
   // (Search Console, 8 Dec: 0.9% against 0.3%), so they should not be the ones the caps cut.
   const EXAM = /\b(exam|result|answer key|admit card|cut-?off|recruitment|vacanc|notification|merit list|syllabus|counselling|scholarship|board|uppsc|upsssc|ssc|upsc|nta|neet|jee|cuet|ctet|ibps|sbi po|rrb|bpsc|police|bharti|naukri)\b|परीक्षा|रिजल्ट|परिणाम|भर्ती|एडमिट कार्ड|आंसर की/i;
-  const examFirst = (list) => [...list.filter((i) => EXAM.test(i.title)), ...list.filter((i) => !EXAM.test(i.title))];
+  const SCHEME = /\b(scheme|yojana|pension|subsidy|instalment|ration|aadhaar|last date|deadline)\b|योजना|पेंशन|सब्सिडी|किस्त|राशन|आधार|आख़िरी तारीख|अंतिम तिथि/i;
+  const isPriority = (i) => EXAM.test(i.title) || SCHEME.test(i.title);
+  const examFirst = (list) => [...list.filter((i) => EXAM.test(i.title)), ...list.filter((i) => !EXAM.test(i.title) && isPriority(i)), ...list.filter((i) => !isPriority(i))];
   items = [...manual, ...examFirst(items)].slice(0, config.maxItemsCheckedPerRun);
   const provider = config.provider;
   const model = config.models[provider];
@@ -252,13 +257,21 @@ async function draftNew() {
   const reportsToday = readdirSync(enDir).filter((f) => { const t = readFileSync(new URL(f, enDir), 'utf8'); return t.includes(`\npublished: ${today}`) && t.includes('\nstoryType: report'); }).length;
   state.daily = { date: today, count: publishedToday, reports: reportsToday };
   // A dry run tests sources, so it ignores the daily caps.
-  const dayCap = india && !dryRun ? config.indiaMaxStoriesPerDay : Infinity;
+  const dayCap = dryRun ? Infinity : config.maxStoriesPerDay ?? Infinity;
+  // Within the daily total, general notices stop earlier, so exam, job and scheme stories always have room.
+  const generalCap = dryRun ? Infinity : config.maxGeneralStoriesPerDay ?? Infinity;
   // News-report and trending stories have their own, lower cap, so official notices and exam news
   // always have room within the daily total. Exam and job reports are not counted against it.
   const reportCap = dryRun ? Infinity : config.maxReportStoriesPerDay ?? Infinity;
   for (const it of items) {
     if (drafted >= config.maxDraftsPerRun) break;
     if (state.daily.count >= dayCap && it.sourceId !== 'editor') { summary.skipped.push(`daily cap of ${dayCap} stories reached`); break; }
+    if (state.daily.count >= generalCap && it.sourceId !== 'editor' && !isPriority(it)) {
+      // Dropped, not kept for tomorrow: a waiting pile of old notices would use up the next day's room.
+      state.seen[it.link] = new Date().toISOString().slice(0, 10);
+      summary.skipped.push(`${it.sourceId}: general stories stop at ${generalCap} a day (${it.title})`);
+      continue;
+    }
     const isReport = it.kind === 'trend' || it.kind === 'report';
     if (isReport && !EXAM.test(it.title) && state.daily.reports >= reportCap) { summary.skipped.push(`${it.sourceId}: daily cap of ${reportCap} news-report stories reached (${it.title})`); continue; }
     state.seen[it.link] = new Date().toISOString().slice(0, 10);
