@@ -3107,7 +3107,20 @@
     "https://www.hindustantimes.com/entertainment/music/a-stampede-ahead-of-french-rapper-tiakola-s-concert-in-cameroon-kills-at-least-21-people-101798416312612.html": "2026-12-28",
     "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-28-december-11798375621644.html": "2026-12-28",
     "https://www.livemint.com/market/mark-to-market/cybersecurity-growth-indian-it-firms-revenue-opportunities-11798350912838.html": "2026-12-28",
-    "https://www.livemint.com/market/stock-market-news/fpi-inflows-india-stock-market-earnings-growth-mirae-asset-neelesh-surana-11798347806634.html": "2026-12-28"
+    "https://www.livemint.com/market/stock-market-news/fpi-inflows-india-stock-market-earnings-growth-mirae-asset-neelesh-surana-11798347806634.html": "2026-12-28",
+    "https://www.indiatv.in/india/national/imd-weather-forecast-heavy-rainfall-alert-in-jammu-kashmir-himachal-uttarakhand-up-haryana-punjab-and-others-2026-12-27-1261738": "2026-12-28",
+    "https://www.aajtak.in/religion/rashiphal/story/capricorn-tarot-daily-horoscope-today-28-december-2026-aaj-ka-makar-card-reading-prediction-hindi-monday-dskc-2732314-2026-12-28": "2026-12-28",
+    "https://www.jagranjosh.com/general-knowledge/pm-surya-ghar-yojana-2027-online-application-reopen-4-january-new-rules-subsidy-deadline-check-all-details-hindi-1820015213-2": "2026-12-28",
+    "https://ntvtelugu.com/movie-news/cinema-news/mythri-ranga-jeedimetla-standalone-dolby-cinema-nagarjuna-sukumar-launch-1049032.html": "2026-12-28",
+    "https://www.dinamani.com/all-editions/edition-trichy/tanjore/2026/Dec/26/it-is-essential-for-all-parties-to-unite-on-the-cauvery-issue-manickam-tagore": "2026-12-28",
+    "https://www.eenadu.net/telugu-news/movies/shah-rukh-khan-king-gets-legal-notice-over-maa-durga-fight-sequence/0201/126236068": "2026-12-28",
+    "https://www.eenadu.net/telugu-news/sports/tilak-varma-youngest-indian-to-2000-t20i-runs/0401/126236864": "2026-12-28",
+    "https://www.amarujala.com/delhi-ncr/gurgaon/the-city-remained-shrouded-in-fog-clouds-persisted-throughout-the-day-and-the-cold-intensified-gurgaon-news-c-24-1-gur1002-111733-2026-12-27": "2026-12-28",
+    "https://www.thehindu.com/news/cities/Delhi/delhi-records-very-poor-quality-with-312-aqi/article71861379.ece": "2026-12-28",
+    "https://www.hindustantimes.com/entertainment/bollywood/siddharth-anand-calls-shah-rukh-khan-unshakable-as-king-crosses-160-crore-reacts-to-post-on-paid-negativity-against-the-film-101798388103342.html": "2026-12-28",
+    "https://www.hindustantimes.com/entertainment/bollywood/imran-khan-says-his-12-year-old-daughter-imara-finds-him-very-uncool-lame-doesnt-want-him-around-her-friends-101798376782941.html": "2026-12-28",
+    "https://www.livemint.com/market/ipo/five-pe-vc-backed-firms-join-india-growing-ipo-pipeline-11798195135011.html": "2026-12-28",
+    "https://www.livemint.com/market/gold-slips-as-fed-rate-hike-bets-dampen-appeal-11798418388173.html": "2026-12-28"
   },
   "telegramOffset": 0,
   "sources": [
@@ -3131,11 +3144,20 @@
   ],
   "deploy": {
     "last": "2026-12-28T00:41:27.634Z",
-    "pending": []
+    "pending": [
+      "weather-rain-in-delhi-ncr-fog-in-up-and-bihar-over-11-000",
+      "solar-panels-new-pm-surya-ghar-yojana-rules-deadline-set",
+      "mythri-ranga-dolby-cinema-in-hyderabad-opened-by-nagarjuna",
+      "manickam-tagore-on-cauvery-calls-for-all-parties-to-unite",
+      "tilak-varma-becomes-youngest-indian-to-reach-2000-t20i-runs",
+      "gurgaon-weather-dense-fog-delays-over-15-trains-and-20",
+      "delhi-ncr-weather-aqi-312-red-warning-for-dense-fog-in-up",
+      "gold-slips-as-fed-rate-hike-bets-dampen-appeal"
+    ]
   },
   "daily": {
     "date": "2026-12-28",
-    "count": 24,
-    "reports": 23
+    "count": 32,
+    "reports": 31
   }
 }
