@@ -110,7 +110,7 @@ const jsonLd = [
         {L.share}
       </a>
       {calendar && <a class="act" href={calendar} rel="noopener" target="_blank">📅 {L.addCalendar}: {dateFmt(d.lang, d.deadline!.date)}</a>}
-      <span class="act m-date"><time datetime={d.published.toISOString()}>{dateFmt(d.lang, d.published)}</time></span>
+      <span class="act m-date">{d.updated && `${L.updated}: `}<time datetime={(d.updated ?? d.published).toISOString()}>{dateFmt(d.lang, d.updated ?? d.published)}</time></span>
       <span class="act time">
         <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
         {minutes} {L.minRead}
@@ -285,6 +285,12 @@ const jsonLd = [
   .body { font-family: var(--serif); font-size: 1.2rem; line-height: 1.8; color: var(--text-soft); }
   .body :global(p) { margin: 0 0 1.5em; }
   .body :global(h2) { font-family: var(--display); font-weight: 400; color: var(--text); font-size: 1.7rem; line-height: 1.2; margin: 2.25rem 0 0.75rem; }
+  .body :global(table) { border-collapse: collapse; width: 100%; margin: 0 0 1.25rem; font-family: var(--sans); font-size: 1rem; line-height: 1.5; }
+  .body :global(th), .body :global(td) { border-bottom: 1px solid var(--line); padding: 0.55rem 0.6rem 0.55rem 0; text-align: left; vertical-align: top; }
+  .body :global(th) { color: var(--text); font-weight: 600; }
+  .body :global(a) { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+  .body :global(ul), .body :global(ol) { margin: 0 0 1.25rem; padding-left: 1.4rem; }
+  .body :global(li) { margin-bottom: 0.4rem; }
   .qa { background: var(--card); border-radius: var(--r-tile); padding: 1rem 1.2rem; margin-bottom: var(--gap); }
   .qa h3 { margin: 0; font-size: 1.1rem; font-weight: 600; }
   .qa p { margin: 0.3rem 0 0; color: var(--text-soft); }

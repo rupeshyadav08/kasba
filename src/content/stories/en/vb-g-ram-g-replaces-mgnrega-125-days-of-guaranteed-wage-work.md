@@ -3,27 +3,27 @@ lang: en
 storyId: vb-g-ram-g-replaces-mgnrega-125-days-of-guaranteed-wage-work
 title: "VB-G RAM G replaces MGNREGA: 125 days of guaranteed wage work every year"
 summary: "The government has replaced Mahatma Gandhi NREGA with the new Viksit Bharat - Rozgar aur Aajivika Guarantee Mission (Rural), or VB-G RAM G, in force from 1 July 2026. It affects rural households whose adult members come forward for unskilled manual work."
-searchTitle: "VB-G RAM G replaces MGNREGA: 125 days of work"
-searchDescription: "VB-G RAM G replaced MGNREGA from 1 July 2026. Rural households get 125 days of guaranteed wage work every year."
+searchTitle: "VB-G RAM G: how to ask for 125 days of work, job card, wages"
+searchDescription: "VB-G RAM G replaced MGNREGA: how to ask for work, whether the old job card works, the allowance if no work comes in 15 days, and wage rules."
 meaning: "If you live in a village and want wage work, it will now come under VB-G RAM G instead of NREGA. The law guarantees 125 days of wage employment in every financial year. Attendance is recorded through e-KYC and face or biometric authentication, and wages are paid through DBT. The village plan is prepared with Gram Sabha participation."
 keyFacts:
-  - "The VB-G RAM G Act, 2025 came into force on 1 July 2026."
-  - "Legal guarantee of 125 days of wage employment in every financial year."
-  - "10.88 crore active workers in 2026-27, as of 24 September 2026."
-  - "Women's participation at 61.65 percent in 2026-27."
-  - "Average wage rate of Rs 300-450 per day."
-  - "Rs 93,841 crore interim allocation for states and union territories for 2026-27."
+  - "VB-G RAM G replaced MGNREGA from 1 July 2026"
+  - "Legal guarantee of 125 days of work a year for each rural household"
+  - "Work within 15 days of asking, or an unemployment allowance"
+  - "An old job card with e-KYC is valid until the new card is issued"
+  - "Wages weekly, or within 15 days of the muster roll closing"
+  - "66.33 crore person-days of work from 1 July to 11 December 2026"
 faq:
-  - q: "What is VB-G RAM G?"
-    a: "It is the new law that guarantees rural employment and livelihood support. The VB-G RAM G Act, 2025 came into force on 1 July 2026 and replaced Mahatma Gandhi NREGA."
-  - q: "How many days of work does VB-G RAM G give?"
-    a: "There is a legal guarantee of 125 days of wage employment in every financial year. It covers rural households whose adult members come forward for unskilled manual work."
-  - q: "Will my old NREGA job card still work?"
-    a: "The notice says the shift from NREGA to VB-G RAM G happened without disruption. It states that 15.17 crore rural employment guarantee cards have been issued in total."
-  - q: "How are wages paid?"
-    a: "Wages are paid through Direct Benefit Transfer (DBT). In 2026-27, 3.76 crore DBT transactions were recorded."
-  - q: "What kind of work is allowed under VB-G RAM G?"
-    a: "The framework lists 318 types of permissible works across four areas. These are water security, basic rural infrastructure, livelihood-linked infrastructure and protection from adverse weather events."
+  - q: "How do I ask for work under VB-G RAM G?"
+    a: "At the gram panchayat, by speaking to them, by filling in Form 6, or digitally. Take a receipt, because the 15 days are counted from that date."
+  - q: "Is my old NREGA job card valid?"
+    a: "Yes, if your e-KYC is done. It works until you get the new Gramin Rozgar Guarantee Card."
+  - q: "What do I get if no work comes in 15 days?"
+    a: "The state pays an unemployment allowance: at least a quarter of the wage rate for the first 30 days of the year, and at least half after that."
+  - q: "What if wages are late?"
+    a: "After 15 days from the muster roll closing, you should get 0.05% of the unpaid wages for each day of delay."
+  - q: "Is work available all year?"
+    a: "No. The state will notify a period during sowing and harvest when work under this scheme stops, so that farms have labour."
 source:
   name: "PIB"
   title: "विकसित भारत- जी राम जी"
@@ -35,7 +35,28 @@ image:
   credit: "Kasba"
 author: "Kasba Desk"
 published: 2026-10-24T17:19:16+05:30
+updated: 2026-12-28T22:00:00+05:30
 ---
+
+## How to ask for work
+
+1. **Check your job card:** an old NREGA card with e-KYC still works. If you have none, register at the gram panchayat with the names, ages and address of your household.
+2. **Ask for work:** speak to the gram panchayat, fill in Form 6, or apply digitally.
+3. **Take a receipt:** make sure it has the date.
+4. **Count 15 days:** if no work comes by then, ask for the unemployment allowance.
+
+## Your rights at a glance
+
+| Point | Rule |
+|---|---|
+| Work | 125 days a year for each rural household |
+| Distance | Preferably within 5 km; 10% extra wage if farther |
+| Unemployment allowance | At least ¼ of the wage for the first 30 days, then at least ½ |
+| Wages | Weekly, or within 15 days of the muster roll closing |
+| Delay compensation | 0.05% of the unpaid wages per day |
+| Worksite | Drinking water, shade, a rest area and first aid |
+
+These rules come from the [government's FAQ](https://www.pib.gov.in/FaqDetails.aspx?ModuleId=4&NoteId=158511&lang=1&reg=3). To complain, see the [complaint rules](/en/story/vb-g-ram-g-complaint-rules-2026-probe-in-7-working-days-redr).
 
 ## What has changed
 
@@ -51,7 +72,7 @@ A central part of the law is the Viksit Gram Panchayat Plan (VGPP). These plans 
 
 ## What work is prioritised
 
-The framework focuses on four areas: water security, basic rural infrastructure, livelihood-linked infrastructure and protection from adverse weather events. It lists 318 types of permissible works across these four areas. The plans are linked at block, district, state and national levels.
+The framework focuses on four areas: water security, basic rural infrastructure, livelihood-linked infrastructure and protection from adverse weather events. It allows 375 types of work, in a [list notified on 5 October 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350162&reg=48&lang=2). The plans are linked at block, district, state and national levels.
 
 ## How work and money are tracked
 

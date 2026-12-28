@@ -105,6 +105,13 @@ const jsonLd = [
   .small { font-size: 0.875rem; margin-top: 0.5rem; }
   .list { display: grid; gap: 0.5rem; }
   .body :global(p) { margin: 0 0 0.75rem; line-height: 1.8; }
+  .body :global(table) { border-collapse: collapse; width: 100%; margin: 0 0 1.25rem; font-family: var(--sans); font-size: 1rem; line-height: 1.5; }
+  .body :global(th), .body :global(td) { border-bottom: 1px solid var(--line); padding: 0.55rem 0.6rem 0.55rem 0; text-align: left; vertical-align: top; }
+  .body :global(th) { color: var(--text); font-weight: 600; }
+  .body :global(a) { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+  .body :global(ul), .body :global(ol) { margin: 0 0 1.25rem; padding-left: 1.4rem; }
+  .body :global(li) { margin-bottom: 0.4rem; }
+  .body :global(h3) { margin: 1.25rem 0 0.5rem; font-size: 1.1rem; }
   .steps { margin: 0; padding-left: 1.25rem; display: grid; gap: 0.4rem; line-height: 1.7; }
   .links { margin: 0; padding-left: 1.25rem; display: grid; gap: 0.4rem; }
   .links a { color: var(--accent); font-weight: 600; }

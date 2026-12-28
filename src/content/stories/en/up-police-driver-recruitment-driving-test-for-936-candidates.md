@@ -12,16 +12,16 @@ keyFacts:
   - "Candidates must reach the venue by 8 am in the prescribed uniform on the test day."
   - "Admit cards will be provided through the department head/office head."
 faq:
-  - q: "When is the UP Police Driver driving test?"
-    a: "From December 7, 2026 to December 30, 2026, excluding Sundays and gazetted holidays."
-  - q: "Where will the driving test be held?"
-    a: "At the ground of State Disaster Response Force (SDRF), Noornagar Bhadarsa, Tehsil Sarojini Nagar, Lucknow."
-  - q: "What does the driving test include?"
-    a: "It has three parts: a garaging test, a road driving test and a parallel parking test."
-  - q: "How will I get my admit card?"
-    a: "Admit cards will be provided through your department head or office head, and will mention the test date and time."
-  - q: "What should I keep in mind on the test day?"
-    a: "Reach the test ground by 8 am in the prescribed uniform so that there is no delay."
+  - q: "Till when is the UP Police Driver driving test?"
+    a: "From 7 to 30 December 2026, except Sundays and gazetted holidays."
+  - q: "If I fail the garaging test, can I take the next one?"
+    a: "No. A candidate who touches the garage walls or boundaries is declared unfit and is out of the selection."
+  - q: "What do I have to do in the parallel parking test?"
+    a: "Park the vehicle in a 45-foot gap between two light vehicles, without looking back while parking."
+  - q: "Where is the test and when should I arrive?"
+    a: "At the SDRF ground, Noornagar Bhadarsa, Tehsil Sarojini Nagar, Lucknow. Arrive by 8 am in the prescribed uniform."
+  - q: "Can the general public apply for this?"
+    a: "No. This test is only for constables of Civil Police, Armed Police and PAC who were found eligible for the driver post."
 source:
   name: "UP Police Recruitment Board (UPPRPB)"
   title: "आरक्षी नागरिक पुलिस, आरक्षी सशस्त्र पुलिस एवं आरक्षी पी०ए०सी० से आरक्षी चालक के पद पर चयन हेतु चालन दक्षता परीक्षा के सम्बन्ध में अभ्यर्थियों हेतु आवश्यक सूचना"
@@ -36,7 +36,22 @@ image:
   credit: "Pixabay (analogicus)"
 author: "Kasba Desk"
 published: 2026-11-20T18:05:43+05:30
+updated: 2026-12-28T22:00:00+05:30
+searchTitle: "UP Police Driver test 2026: the 3 stages and what fails you"
+searchDescription: "UP Police driver test in Lucknow till 30 December 2026. The rules for the garaging, road and parallel parking tests in simple words."
 ---
+
+## The three tests at a glance
+
+You take the next test only if you pass the one before it.
+
+| No. | Test | What you do | You are out if |
+|---|---|---|---|
+| 1 | Garaging | Park the vehicle in a garage | You touch a wall or boundary |
+| 2 | Road driving | Drive at the set speed and follow traffic rules | You do not drive correctly and safely |
+| 3 | Parallel parking | Park in a 45-foot gap between two vehicles | Not spelled out in the notice |
+
+Tests run till 30 December 2026. The next notice will be on the [Board's website](https://uppbpb.gov.in/). For other recruitments, see [all UP Police notices](/en/exam/up-police).
 
 ## What has happened
 
@@ -57,7 +72,3 @@ Third, the parallel parking test: candidates who pass the garaging and road driv
 ## What candidates should do
 
 Appearing in the test is compulsory. The test date and time will be given in the admit card, which candidates will receive through their department head or office head. On the test day, candidates must reach the test ground by 8 am in the prescribed uniform so that there is no delay.
-
-## Why this notice was issued
-
-The board said this notice is being given for the convenience of candidates, for practice ahead of the test. The board does not recognise this notice for any other use.

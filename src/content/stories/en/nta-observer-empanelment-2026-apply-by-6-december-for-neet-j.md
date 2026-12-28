@@ -1,29 +1,29 @@
 ---
 lang: en
 storyId: nta-observer-empanelment-2026-apply-by-6-december-for-neet-j
-title: "NTA Observer Empanelment 2026: Apply by 6 December for NEET, JEE exam duty"
-summary: "The National Testing Agency (NTA) on 7 November 2026 invited online applications to empanel observers at its exam centres. The opening is for serving and retired teachers of government institutions, government officers, and retired Armed Forces and CAPF personnel."
-searchTitle: "NTA Observer 2026: apply by 6 December"
-searchDescription: "NTA invites applications for exam-centre observers. Open to serving and retired government teachers, officers, and retired Armed Forces and CAPF personnel."
-meaning: "If you teach or taught at a government school, college, polytechnic, Kendriya Vidyalaya or Navodaya Vidyalaya, or served as a government officer, you can join this pool. Once selected, you may be posted at centres for exams such as NEET (UG), JEE (Main), UGC-NET and CUET, with ₹3,000 for the briefing day and ₹4,000 for the exam day. Apply on observermanagement.nta.gov.in by 6 December 2026. Students and parents have nothing to do here."
+title: "NTA Observer Empanelment 2026: last date extended to 29 December, up to ₹4,000 a day"
+summary: "NTA has extended the last date for exam centre observers from 6 December to 29 December 2026. Serving and retired teachers of government institutions, retired government officers, and retired Armed Forces or CAPF personnel can apply."
+searchTitle: "NTA Observer 2026: apply by 29 December, up to ₹4,000"
+searchDescription: "NTA observer applications are now open till 29 December 2026. Who can apply, how much it pays and which papers you need."
+meaning: "If you missed the first date, you can now apply on observermanagement.nta.gov.in till 29 December 2026. If selected, you get up to ₹3,000 for the briefing day and up to ₹4,000 for the exam day. Students have nothing to do."
 keyFacts:
-  - "Last date to apply: 6 December 2026"
-  - "Applications only online at observermanagement.nta.gov.in"
+  - "New last date: 29 December 2026 (earlier 6 December)"
+  - "Apply only at observermanagement.nta.gov.in"
   - "Briefing day: ₹2,000 + ₹1,000 conveyance = ₹3,000"
   - "Exam day: ₹3,000 + ₹1,000 conveyance = ₹4,000"
-  - "Category A and B contracts run for 2 years"
-  - "Retired teachers must be between 60 and 65 years old"
+  - "This fixed conveyance is only for duty in the same city"
+  - "Retired teachers must be 60 to 65 years old"
 faq:
-  - q: "What is the last date to apply for NTA Observer empanelment?"
-    a: "6 December 2026. Applications opened on 7 November 2026 on the portal observermanagement.nta.gov.in."
-  - q: "Who can apply to become an NTA Observer?"
-    a: "Serving or retired teachers and professors of government universities, government colleges, polytechnics, KVs/Navodaya Vidyalayas and other government schools, government officers, and retired Armed Forces/CAPF officers. Applicants must have no pending disciplinary or vigilance proceeding and must be willing to travel outside their headquarters."
-  - q: "How much does an observer get paid?"
-    a: "₹3,000 for the briefing meeting a day before the exam and ₹4,000 on the exam day. This includes a fixed ₹1,000 conveyance, which applies only to same-city deployment."
+  - q: "What is the last date to apply for NTA Observer?"
+    a: "29 December 2026. It was 6 December, and NTA extended it in a notice dated 9 December."
+  - q: "How much is an NTA Observer paid?"
+    a: "₹3,000 for the briefing day and ₹4,000 for the exam day. Both include ₹1,000 conveyance, which is for duty in the same city."
+  - q: "Who can apply?"
+    a: "Serving or retired teachers of government schools, colleges and universities, retired officers above Pay Level 8, and retired Armed Forces or CAPF personnel of Subedar Major rank or above."
   - q: "Can serving teachers apply?"
-    a: "Yes, serving teachers and professors can apply under Category C. They need an NOC from their employer and satisfactory service, and no upper age limit applies while they are in service."
-  - q: "What does an observer have to do on duty?"
-    a: "Attend the briefing meeting a day before the exam, report to the centre well before the notified time, and oversee the exam. This includes checking candidate identity, the seating plan, distribution and collection of test material, CCTV and power backup, and reporting any irregularity directly to NTA."
+    a: "Yes, with an NOC from their department. There is no upper age limit while they are in service."
+  - q: "What is the difference between an observer and an invigilator?"
+    a: "An observer watches over the whole centre and reports straight to NTA. An invigilator is on duty in a room or lab. Each has its own form on a separate portal."
 source:
   name: "NTA"
   title: "Inviting Online Application for Empanelment of Observers for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen and Paper Test (PPT) mode-reg"
@@ -31,19 +31,26 @@ source:
   date: 2026-11-07
 category: jobs-exams
 deadline:
-  date: 2026-12-06
-  label: "Last date to apply: 6 December 2026"
+  date: 2026-12-29
+  label: "Extended last date to apply: 29 December 2026"
 image:
   src: "/img/s/nta-observer-empanelment-2026-apply-by-6-december-for-neet-j.webp"
   credit: "Pixabay (F1Digitals)"
 author: "Kasba Desk"
 autoPublished: true
 published: 2026-11-07T19:53:47+05:30
+updated: 2026-12-28T22:00:00+05:30
 ---
+
+## Last date extended
+
+In a [notice dated 9 December 2026](/en/story/nta-observer-and-exam-centre-empanelment-2026-last-date), NTA moved the last date to 29 December 2026. All other terms stay the same.
+
+If you would rather do room duty, see the [invigilator form](/en/story/nta-invigilator-empanelment-2026-apply-by-29-december-for). Its last date is also 29 December.
 
 ## What has happened
 
-The National Testing Agency (NTA) issued a notice on 7 November 2026 inviting online applications to empanel observers at its examination centres. The last date to apply is 6 December 2026, and applications are accepted only on the portal observermanagement.nta.gov.in.
+The National Testing Agency (NTA) issued a notice on 7 November 2026 inviting online applications to empanel observers at its examination centres. The last date was first 6 December 2026 and is now 29 December, and applications are accepted only on the portal observermanagement.nta.gov.in.
 
 NTA conducts national-level entrance and eligibility exams such as NEET (UG), JEE (Main), UGC-NET, CSIR-NET and CUET (UG and PG) at several thousand centres across the country and, increasingly, overseas. On each exam day, NTA posts an independent observer at every centre, separate from the City Coordinator and Centre Superintendent, who reports directly to NTA.
 
