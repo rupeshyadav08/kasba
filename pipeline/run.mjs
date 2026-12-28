@@ -22,7 +22,10 @@ const writeJson = (p, v) => writeFileSync(here(p), JSON.stringify(v, null, 2) + 
 
 const config = readJson('config.json');
 const india = process.env.PIPELINE_MODE === 'india';
-const sources = readJson('sources.json').filter((s) => Boolean(s.india) === india);
+// While config.pauseReportStories is true, news rewritten from other outlets (kind "trend" and
+// "report") is not read at all; official sources carry on.
+const isPaused = (s) => config.pauseReportStories === true && (s.kind === 'trend' || s.kind === 'report');
+const sources = readJson('sources.json').filter((s) => Boolean(s.india) === india && !isPaused(s));
 const stateFile = india ? 'state-india.json' : 'state.json';
 const state = existsSync(here(stateFile)) ? readJson(stateFile) : { seen: {}, telegramOffset: 0 };
 const dryRun = process.env.DRY_RUN === 'true';

@@ -14,6 +14,7 @@
   "indiaDeployEveryMinutes": 60,
   "indiaMaxStoriesPerDay": 80,
   "maxReportStoriesPerDay": 60,
+  "pauseReportStories": true,
   "firstRunPerSource": 3,
   "author": { "hi": "कस्बा डेस्क", "en": "Kasba Desk" }
 }
