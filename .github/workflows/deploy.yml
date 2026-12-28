@@ -22,8 +22,11 @@ concurrency:
 jobs:
   deploy:
     runs-on: [self-hosted, kasba-india]
-    timeout-minutes: 25
+    # Builds usually take 6-8 minutes but have taken 17 on this small server; 40 leaves room.
+    timeout-minutes: 40
     env:
+      # Story thumbnails made by earlier builds are kept here, so only new pictures are resized.
+      KASBA_THUMB_CACHE: /home/ubuntu/.cache/kasba-thumbs
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: 964a8b32063b5c257c315bea393fcc3d
     steps:
@@ -59,6 +62,18 @@ jobs:
           npx --yes wrangler@3.114.0 pages deploy dist --project-name kasba --branch main --commit-hash ${{ steps.check.outputs.sha }} --commit-dirty=true
           cp ~/.kasba-last-deploy ~/.kasba-prev-deploy 2>/dev/null || true
           echo ${{ steps.check.outputs.sha }} > ~/.kasba-last-deploy
+
+      # Search engines are told only now, once the new stories are live on the site. The pipelines
+      # used to wait 8 minutes and ping before this deploy had started, holding up the runner.
+      - name: Tell search engines (IndexNow)
+        if: steps.check.outputs.new == 'true' && env.CLOUDFLARE_API_TOKEN != ''
+        continue-on-error: true
+        run: |
+          prev=$(cat ~/.kasba-prev-deploy 2>/dev/null || true)
+          [ -n "$prev" ] && [ "$prev" != "${{ steps.check.outputs.sha }}" ] || { echo "No previous deploy to compare"; exit 0; }
+          git cat-file -e "$prev^{commit}" 2>/dev/null || git fetch --quiet --depth=500 origin main || true
+          ids=$(git diff --name-only --diff-filter=A "$prev" ${{ steps.check.outputs.sha }} -- src/content/stories/hi src/content/stories/en | grep '\.md$' | xargs -r -n1 basename | sed 's/\.md$//' | sort -u | tr '\n' ' ')
+          node pipeline/indexnow.mjs $ids
 
       # Stories that just went live are posted to the public Telegram channel, if one is set
       # (telegramChannel in pipeline/config.json, with the bot as a channel admin).

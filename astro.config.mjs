@@ -1,5 +1,6 @@
 // @ts-check
-import { mkdirSync, readdirSync, readFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, renameSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
@@ -31,8 +32,24 @@ const thumbs = {
       const to = fileURLToPath(new URL('img/t/', dir));
       mkdirSync(to, { recursive: true });
       const files = readdirSync(from).filter((n) => n.endsWith('.webp'));
-      await Promise.all(files.map((n) => sharp(from + n).resize(480, 270).webp({ quality: 60 }).toFile(to + n)));
-      logger.info(`${files.length} thumbnails`);
+      // On the deploy server KASBA_THUMB_CACHE keeps thumbnails from earlier builds, keyed by the
+      // picture's contents, so a build resizes only new or changed pictures.
+      const cache = process.env.KASBA_THUMB_CACHE;
+      if (cache) mkdirSync(cache, { recursive: true });
+      let made = 0;
+      await Promise.all(files.map(async (n, i) => {
+        if (!cache) return sharp(from + n).resize(480, 270).webp({ quality: 60 }).toFile(to + n);
+        const kept = `${cache}/${createHash('sha1').update(readFileSync(from + n)).digest('hex')}.webp`;
+        if (!existsSync(kept)) {
+          // Some pictures are identical, so each write gets its own temporary name.
+          const tmp = `${kept}.${process.pid}-${i}`;
+          await sharp(from + n).resize(480, 270).webp({ quality: 60 }).toFile(tmp);
+          renameSync(tmp, kept);
+          made++;
+        }
+        copyFileSync(kept, to + n);
+      }));
+      logger.info(cache ? `${files.length} thumbnails (${made} new)` : `${files.length} thumbnails`);
     },
   },
 };
