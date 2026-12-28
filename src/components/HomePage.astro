@@ -4,6 +4,7 @@ import Base from '../layouts/Base.astro';
 import StoryCard from './StoryCard.astro';
 import SectionBlock from './SectionBlock.astro';
 import LocalHeadlines from './LocalHeadlines.astro';
+import AlertsBox from './AlertsBox.astro';
 import { upcomingDeadlines } from '../lib/deadlines';
 import { examPath } from '../lib/exams';
 import { activeLive, livePath } from '../lib/live';
@@ -101,6 +102,8 @@ const jsonLd = [
         </div>
       </section>
     )}
+
+    <AlertsBox lang={lang} />
 
     <nav class="guides" aria-labelledby="guides-h">
       <header>

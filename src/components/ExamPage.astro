@@ -5,6 +5,7 @@ import type { CollectionEntry } from 'astro:content';
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import DeadlineList from './DeadlineList.astro';
+import AlertsBox from './AlertsBox.astro';
 import StoryCard from './StoryCard.astro';
 import { org } from '../lib/site';
 import { dateFmt, t } from '../lib/i18n';
@@ -53,6 +54,7 @@ const jsonLd = [
       </section>
     )}
     <p class="muted">{hi ? 'अपडेट' : 'Updated'}: <time datetime={lastUpdate.toISOString()}>{dateFmt(lang, lastUpdate)}</time>. {hi ? 'नई आधिकारिक सूचना आते ही यह पेज अपने-आप अपडेट होता है।' : 'This page updates itself as new official notices arrive.'}</p>
+    <AlertsBox lang={lang} />
 
     <section aria-labelledby="latest-h">
       <h2 id="latest-h" class="serif">{hi ? 'ताज़ा अपडेट' : 'Latest updates'}</h2>
