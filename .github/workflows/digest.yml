@@ -1,0 +1,29 @@
+name: WhatsApp digest
+
+# Every evening the editor gets one ready-to-copy Hindi message on Telegram with the day's most
+# useful stories, for Kasba's WhatsApp channel (pipeline/digest.mjs). WhatsApp channels can't be
+# posted to by a program, so nothing reaches readers until the editor pastes it there.
+on:
+  schedule:
+    - cron: '0 14 * * *' # about 7:30 pm India time
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Only print the digest in the log'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node pipeline/digest.mjs
+        env:
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

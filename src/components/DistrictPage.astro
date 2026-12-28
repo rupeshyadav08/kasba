@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import StoryCard from './StoryCard.astro';
 import LocalHeadlines from './LocalHeadlines.astro';
+import AlertsBox from './AlertsBox.astro';
 import { t, type Lang } from '../lib/i18n';
 import { districtBySlug, districtPath, stateByCode, statePath } from '../lib/places';
 interface Props { lang: Lang; slug: string }
@@ -44,6 +45,7 @@ const jsonLd = [{
       <section aria-labelledby="na-h"><h2 id="na-h">{L.nationNews}</h2><div class="grid">{nation.map((s) => <StoryCard story={s} size="compact" />)}</div></section>
     )}
     <p><a class="all" href={statePath(lang, st.code)}>{L.allDistricts} ›</a></p>
+    <AlertsBox lang={lang} />
   </main>
 </Base>
 <style>
