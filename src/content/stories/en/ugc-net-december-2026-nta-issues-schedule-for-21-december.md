@@ -1,33 +1,33 @@
 ---
 lang: en
 storyId: ugc-net-december-2026-nta-issues-schedule-for-21-december
-title: "UGC-NET December 2026: NTA issues schedule for 21 December papers, Rajasthani re-exam too"
-summary: "NTA issued the subject-wise schedule on 18 December 2026 for the UGC-NET December 2026 papers to be held on 21 December. It covers candidates whose exam falls on that day, including the re-exam for Rajasthani (code 43) candidates whose paper was held on 16 December."
-searchTitle: "UGC-NET 21 December 2026: paper schedule out"
-searchDescription: "Which subjects are on 21 December, Shift I and Shift II timings, and the old admit card rule for the Rajasthani re-exam."
-meaning: "If your UGC-NET December 2026 paper is on 21 December, check your subject and shift in this schedule. Rajasthani (code 43) candidates whose paper was on 16 December must appear for the re-exam on 21 December and carry their old admit card to the centre allotted for 16 December. Everyone must reach the centre at the prescribed reporting time with the admit card and a valid original photo identity document."
+title: "UGC-NET December 2026: answer key out, objections till 11:50 pm on 29 December"
+summary: "NTA released the provisional answer key for UGC-NET December 2026 on 27 December 2026. Candidates who took the exam on 14 to 18 and 21 December can object till 11:50 pm on 29 December."
+searchTitle: "UGC-NET December 2026 answer key: object by 29 December"
+searchDescription: "The UGC-NET December 2026 provisional answer key is out. Object by 11:50 pm on 29 December for ₹200 a question. All the steps are here."
+meaning: "Match your answers with the key. Pay ₹200 to object only if you think the key is wrong and you have solid proof. If your objection is right, you get the money back and every candidate in that subject benefits. Not everyone has to raise the same objection."
 keyFacts:
-  - "UGC-NET December 2026 is being held on 14, 15, 16, 17, 18 and 21 December 2026 across the country in CBT mode."
-  - "On 21 December 2026 (Monday), Shift I is 09:00 AM to 12:00 Noon and Shift II is 03:00 PM to 06:00 PM."
-  - "The Rajasthani (Subject Code 43) re-exam will be held on 21 December 2026 after a technical issue in the display of the Hindi version of Paper-I during the 16 December (Shift II) exam."
-  - "Rajasthani candidates must carry their old admit card to the centre allotted for 16 December."
-  - "Joint CSIR-UGC NET is also scheduled on 19 December 2026, which is why the 21 December schedule was issued separately."
+  - "Provisional answer key released: 27 December 2026"
+  - "Last date for objections and fee: 29 December 2026, 11:50 pm"
+  - "Fee: ₹200 per question, refunded if the objection is accepted"
+  - "Covers the exams of 14 to 18 December and 21 December 2026, in 87 subjects"
+  - "Objections only online at ugcnet.nta.nic.in"
 faq:
-  - q: "Which subjects have UGC-NET December 2026 papers on 21 December?"
-    a: "The 21 December 2026 list includes Economics (01), Sociology (05), Anthropology (07), Sanskrit (25), Assamese (36), Gujarati (37), Rajasthani (43), Adult/Continuing Education (46), Archaeology (67), Politics including International Relations and Area Studies (90), Human Rights and Duties (92), Tourism Administration and Management (93), Bodo (94), Yoga (100), Hindu Studies (102), Environmental Sciences (89), Oriya (23), Social Medicine & Community Health (81), Forestry (106) and Statistics (107). Check the NTA schedule for which shift your subject falls in."
-  - q: "What are the Shift I and Shift II timings on 21 December?"
-    a: "Shift I runs from 09:00 AM to 12:00 Noon and Shift II from 03:00 PM to 06:00 PM. Candidates must report at the centre at the prescribed reporting time."
-  - q: "Why is the Rajasthani re-exam being held and when?"
-    a: "There was a technical issue in the display of the Hindi version of Paper-I (General Paper on Teaching and Research Aptitude) during the 16 December 2026 (Shift II) exam. NTA has therefore scheduled the re-exam for all registered Rajasthani (code 43) candidates on 21 December 2026."
-  - q: "Which admit card should Rajasthani candidates carry for the re-exam?"
-    a: "They must carry their old admit card, the one for 16 December, to the centre allotted for that date. A valid original photo identity document is also required."
-  - q: "Where can candidates get updates or ask queries about UGC-NET?"
-    a: "Check the official NTA websites nta.gov.in and ugcnet.nta.nic.in for updates. For queries, call 011-40759000 or 011-69227700, or email ugcnet@nta.ac.in."
+  - q: "Till when can I object to the UGC-NET December 2026 answer key?"
+    a: "Till 11:50 pm on 29 December 2026. The fee must be paid by then too."
+  - q: "How much is the objection fee and is it refunded?"
+    a: "₹200 per question. If the objection is accepted, the full fee for that question is refunded. Otherwise it is not."
+  - q: "Is there negative marking in UGC-NET?"
+    a: "No. Each correct answer gets 2 marks and nothing is cut for a wrong one."
+  - q: "How many marks are needed to qualify in UGC-NET?"
+    a: "At least 40% in both papers together for General and EWS, and 35% for SC, ST, OBC-NCL, PwD and third gender. Final selection depends on the subject cut-off."
+  - q: "When will the UGC-NET December 2026 result come?"
+    a: "NTA has not given a result date in this notice. A final answer key will come before the result."
 source:
   name: "NTA"
-  title: "Schedule of UGC-NET December 2026 Examination to be held on 21 December 2026-reg."
-  url: "https://nta.ac.in/Download/Notice/Notice_20261218185711.pdf"
-  date: 2026-12-18
+  title: "Display of provisional answer key(s) and question paper with recorded responses for inviting challenges to the provisional answer key(s) of UGC-NET December 2026 Exam"
+  url: "https://nta.ac.in/Download/Notice/Notice_20261227162701.pdf"
+  date: 2026-12-27
 category: jobs-exams
 image:
   src: "/img/s/ugc-net-december-2026-nta-issues-schedule-for-21-december.webp"
@@ -35,24 +35,32 @@ image:
 author: "Kasba Desk"
 autoPublished: true
 published: 2026-12-18T19:03:51+05:30
+updated: 2026-12-28T22:00:00+05:30
+deadline:
+  date: 2026-12-29
+  label: "Last date for UGC-NET answer key objections and fee (11:50 pm)"
 ---
 
-## Which papers are on 21 December
+## How to object
 
-NTA has issued the subject-wise schedule for the UGC-NET December 2026 papers to be held on 21 December (Monday). Shift I is from 09:00 AM to 12:00 Noon and Shift II from 03:00 PM to 06:00 PM. The schedule lists subjects such as Economics (01), Sociology (05), Anthropology (07), Sanskrit (25), Assamese (36), Gujarati (37), Rajasthani (43), Adult/Continuing Education (46), Archaeology (67), Politics including International Relations and Area Studies (90), Human Rights and Duties (92), Tourism Administration and Management (93), Bodo (94), Yoga (100), Hindu Studies (102), Environmental Sciences (89), Oriya (23), Social Medicine & Community Health (81), Forestry (106) and Statistics (107). Check the NTA schedule for your subject and shift.
+1. Open [ugcnet.nta.nic.in](https://ugcnet.nta.nic.in/) and go to "Challenge(s) regarding Answer Key".
+2. Log in. See your answers under "View Question Paper".
+3. Open "View/Challenge Answer Key" and find your question by its Question ID.
+4. Tick the option you think is right and save your claim.
+5. Upload all your proof as a single PDF.
+6. Pay ₹200 per question. Without the fee, the objection is not recorded.
 
-## Why the 21 December schedule was issued separately
+If you get stuck, call 011-40759000 or 011-69227700, or write to ugcnet@nta.ac.in. These rules are from [NTA's notice of 27 December](https://nta.ac.in/Download/Notice/Notice_20261227162701.pdf).
 
-UGC-NET December 2026 is being held on 14, 15, 16, 17, 18 and 21 December 2026 across the country in Computer Based Test (CBT) mode. Joint CSIR-UGC NET is also scheduled on 19 December 2026, so the 21 December schedule was given separately to avoid any confusion among candidates.
+## How to work out your marks
 
-## Why the Rajasthani re-exam is being held
+| Paper | Questions | Total marks |
+|---|---|---|
+| Paper I | 50 | 100 |
+| Paper II | 100 | 200 |
 
-During the Rajasthani (Subject Code 43) exam on 16 December 2026 (Shift II), there was a technical issue in the display of the Hindi version of Paper-I (General Paper on Teaching and Research Aptitude). NTA has therefore decided to re-conduct the exam for all registered Rajasthani candidates on 21 December 2026. Candidates have already been informed of this.
+Count your correct answers and multiply by 2. Nothing is cut for wrong or blank answers. 120 marks out of 300 is 40%.
 
-## What Rajasthani candidates must carry
+## What happens next
 
-Rajasthani candidates must go to the centre allotted for 16 December and bring their old admit card. All other examination-day instructions remain unchanged.
-
-## What all candidates should do
-
-All candidates must report to their centres at the prescribed reporting time and carry their admit card along with a valid original photo identity document. Candidates should regularly check the official NTA websites, nta.gov.in and ugcnet.nta.nic.in, for the latest updates. For queries, call 011-40759000 or 011-69227700, or email ugcnet@nta.ac.in.
+Subject experts will check the objections. Then the final answer key comes out and the result is based on it. NTA does not reply to each objection separately, and it takes no complaints about the final key.

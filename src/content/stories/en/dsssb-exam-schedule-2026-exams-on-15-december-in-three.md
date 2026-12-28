@@ -1,29 +1,28 @@
 ---
 lang: en
 storyId: dsssb-exam-schedule-2026-exams-on-15-december-in-three
-title: "DSSSB Exam Schedule 2026: Exams on 15 December in three shifts, e-admit card released"
-summary: "DSSSB issued an exam schedule on 23 November 2026, according to which exams will be held on 15 December 2026 in three shifts. It covers candidates who applied for Technical Assistant (Hindi), Assistant Archivist Grade-1 and Electrical Overseer Sub Inspector posts."
-searchTitle: "DSSSB exam 15 December 2026: posts, shifts, admit card"
-searchDescription: "DSSSB holds exams on 15 December 2026 in three shifts and the e-admit card is out. Which posts are covered and the shift timings."
-meaning: "If you applied for these posts, you need to download your e-admit card for the 15 December 2026 exam. Keep an eye on messages on your registered mobile number and on the DSSSB website. If no message arrives on your phone, it does not give you any right to an extension of the download date or a re-examination."
+title: "DSSSB 15 December 2026 exam: where to see the answer key and result"
+summary: "DSSSB scheduled the Technical Assistant (Hindi), Assistant Archivist Grade-1 and Electrical Overseer exams for 15 December 2026 in three shifts. The Board has since issued answer key notices on 18 and 22 December and a tentative result schedule for exams from December to February."
+searchTitle: "DSSSB 15 December exam: answer key and result date"
+searchDescription: "After the DSSSB exam of 15 December 2026: answer key notices, the tentative result schedule and how to see your marks."
+meaning: "If you took this exam, look for your post code in the answer key notices. If it is not there, your key will come in a separate notice. The Board's tentative schedule PDF shows when the result may come."
 keyFacts:
-  - "Exam date: 15 December 2026"
-  - "Shift I: 09:00 AM to 11:00 AM"
-  - "Shift II: 01:00 PM to 03:00 PM"
-  - "Shift III: 05:00 PM to 07:00 PM"
-  - "Posts: Technical Assistant (Hindi), Assistant Archivist Grade-1, Electrical Overseer Sub Inspector"
-  - "e-admit card must be downloaded"
+  - "Exam date: 15 December 2026, three shifts"
+  - "Posts: Technical Assistant (Hindi), Assistant Archivist Grade-1, Electrical Overseer"
+  - "18 December: notice on draft answer keys for various exams"
+  - "22 December: notice on final answer keys for various exams"
+  - "11 December: tentative result schedule for exams from December 2026 to February 2027"
 faq:
-  - q: "When will the DSSSB exam be held?"
-    a: "On 15 December 2026. The exam will be held in three shifts — 09:00 AM to 11:00 AM, 01:00 PM to 03:00 PM and 05:00 PM to 07:00 PM."
-  - q: "Which posts is the exam for?"
-    a: "The exam is for Technical Assistant (Hindi), Assistant Archivist Grade-1 and Electrical Overseer Sub Inspector posts. These posts are linked to Delhi Archives and the Labour Department."
-  - q: "How will I get the e-admit card?"
-    a: "The e-admit card will be available on the DSSSB website and the postal department portal. The board has advised candidates to download it."
-  - q: "What if I do not get a message on my mobile?"
-    a: "Keep checking the DSSSB website and the postal portal regularly. The board has clearly said that not receiving a mobile message does not give any right to an extension of the exam date or a re-examination."
-  - q: "Where will the exam be held?"
-    a: "The notice does not give this information. Exam centre details will be given in the e-admit card."
+  - q: "Where is the answer key for the DSSSB exam of 15 December 2026?"
+    a: "On dsssb.delhi.gov.in. The Board issued notices on draft keys on 18 December and final keys on 22 December. Each covers several exams, so match your post code."
+  - q: "When will the result come?"
+    a: "On 11 December 2026 the Board issued a tentative result schedule for exams from December to February. Check the date for your post in that PDF."
+  - q: "Which posts had exams on 15 December?"
+    a: "Technical Assistant (Hindi) in Shift I, Assistant Archivist Grade-1 in Shift II and Electrical Overseer in Shift III, as scheduled."
+  - q: "How do I see my marks?"
+    a: "DSSSB puts marks in your account on the OARS portal. Log in with the registration you used to apply."
+  - q: "What is the DSSSB phone number?"
+    a: "011-22378380. The address is FC-18, Institutional Area, Karkardooma, Delhi-110092."
 source:
   name: "DSSSB (Delhi Subordinate Services Selection Board)"
   title: "EXAMINATION SCHEDULE"
@@ -37,28 +36,22 @@ image:
 author: "Kasba Desk"
 autoPublished: true
 published: 2026-11-23T15:32:08+05:30
+updated: 2026-12-28T22:00:00+05:30
 ---
 
-## What has happened
+## What to check after the exam
 
-The Delhi Subordinate Services Selection Board (DSSSB) issued an examination schedule on 23 November 2026. According to it, exams will be held on 15 December 2026 in three shifts. The exam is for Technical Assistant (Hindi), Assistant Archivist Grade-1 and Electrical Overseer Sub Inspector posts.
+- **Answer key:** the notices on [draft keys, 18 December](https://dsssb.delhi.gov.in/dsssb/notice-display-draft-answer-keys-online-computer-based-examination-various-examinations-3) and [final keys, 22 December](https://dsssb.delhi.gov.in/dsssb/display-final-answer-keys-online-computer-based-examination-various-examinations-3). Each covers several exams, so match your post code.
+- **Likely result date:** [the Board's schedule, December 2026 to February 2027](https://dsssb.delhi.gov.in/dsssb/tentative-schedule-declaration-results-dsssb-examinations-december-2026-feb-2027).
+- **Result:** [DSSSB's Latest Result page](https://dsssb.delhi.gov.in/doit/dsssb/latest-result). Marks appear in your OARS account.
+- **Other exams:** [all recent DSSSB notices](/en/exam/dsssb).
 
-## Who is affected
+## Which post was in which shift
 
-This information is for candidates who have applied for these posts. The notice says these posts are linked to Delhi Archives and the Labour Department. People who did not apply for these posts are not affected.
+| Shift | Time | Post | Department |
+|---|---|---|---|
+| I | 9 am to 11 am | Technical Assistant (Hindi) | Delhi Archives |
+| II | 1 pm to 3 pm | Assistant Archivist Grade-1 | Delhi Archives |
+| III | 5 pm to 7 pm | Electrical Overseer | Labour Department |
 
-## Exam timings
 
-The exam will be held in three shifts. The first shift is from 09:00 AM to 11:00 AM, the second from 01:00 PM to 03:00 PM and the third from 05:00 PM to 07:00 PM. Which shift a candidate's exam is in will be known from the e-admit card.
-
-## About the e-admit card
-
-The board has said that the e-admit card will be issued and candidates must download it. The board has advised candidates to keep checking the DSSSB website and the postal department portal regularly. The board has also said it will send a system-generated message to all candidates.
-
-## If no message arrives on the mobile
-
-The notice clearly states that if a candidate does not receive any information on their registered mobile number for any reason, it does not give them any right to an extension of the e-admit card download date or a re-examination. Candidates are therefore advised to keep checking the website themselves.
-
-## Where to get information
-
-For exam-related information, visit the DSSSB website https://dsssb.delhi.gov.in. The board's address is FC-18, Institutional Area, Karkardooma, Delhi-110092 and the phone number given is 011-22378380.

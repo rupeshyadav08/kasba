@@ -11,16 +11,16 @@ keyFacts:
   - "Lokpals will attend at least three social audit public hearings or Gram Sabhas every month"
   - "A dedicated digital platform will be set up for Lokpals"
 faq:
-  - q: "Where can I complain if my job card was not made?"
-    a: "To the Lokpal appointed at the district level. According to the guidelines, Lokpals will settle complaints related to job cards."
-  - q: "What can I do if my wages came late?"
-    a: "You can file a complaint with the Lokpal. Complaints about wage payment and delay compensation are both listed in the Lokpal's scope."
-  - q: "Can complaints be filed online?"
-    a: "The guidelines provide for a dedicated digital platform for Lokpals, on which complaints can be registered and tracked online."
-  - q: "Will Lokpals hear complaints about women and weaker sections?"
-    a: "Yes. The guidelines include matters of discrimination, harassment and violation of workers' rights, including the rights of women and weaker sections."
-  - q: "How often will Lokpals visit villages?"
-    a: "According to the guidelines, Lokpals will attend at least three social audit public hearings or Gram Sabhas every month."
+  - q: "Where do I complain if my job card was not made?"
+    a: "First to the grievance officer at the gram panchayat or block, and also to the district Lokpal. Job card complaints are within the Lokpal's scope."
+  - q: "How much compensation do I get for late wages?"
+    a: "0.05% of the unpaid wages for each day of delay, starting 15 days after the muster roll closes."
+  - q: "How soon should a complaint be settled?"
+    a: "Under the 2026 complaint rules, the inquiry should take 7 working days and the settlement 15 days. If it is not settled, it goes to a higher officer."
+  - q: "Will a complaint on plain paper be accepted?"
+    a: "The rules say a complaint cannot be refused because of its language, format or how it was given. You can also complain by phone or helpline."
+  - q: "Do Lokpals visit villages?"
+    a: "Yes. A Lokpal has to attend at least three social audit hearings or Gram Sabhas every month, and you can raise your problem there."
 source:
   name: "PIB"
   title: "ग्रामीण विकास मंत्रालय ने विकसित भारत- जी राम जी अधिनियम अंतर्गत पारदर्शिता एवं जवाबदेही को सुदृढ़ करने के लिए लोकपाल संबंधी दिशानिर्देश जारी किए"
@@ -33,7 +33,28 @@ image:
 author: "Kasba Desk"
 autoPublished: true
 published: 2026-11-18T13:02:17+05:30
+updated: 2026-12-28T22:00:00+05:30
+searchTitle: "Job card or wage complaint: where to go, Lokpal, 15 days"
+searchDescription: "No job card or late wages? Who to complain to, what the receipt must show, how many days it should take and when to go to the Lokpal."
 ---
+
+## How to complain
+
+1. **Collect your papers:** job card number, dates of work, name of the worksite and a copy of your passbook.
+2. **Give the complaint:** to the grievance officer at the gram panchayat, block or district, in person, by speed post, by phone or online.
+3. **Take a receipt:** it should show the complaint number, the date and the officer's post.
+4. **Count 15 days:** [the rules](/en/story/vb-g-ram-g-complaint-rules-2026-probe-in-7-working-days-redr) say it should be settled by then.
+5. **Not settled? Go to the Lokpal:** complain to the district Lokpal, or speak up at their public hearing or the Gram Sabha.
+
+## What you can ask for
+
+| Problem | Your right |
+|---|---|
+| No work within 15 days | Unemployment allowance |
+| No wages within 15 days | Compensation of 0.05% of the unpaid wages per day |
+| No water, shade or first aid at the worksite | These must be provided |
+
+These rights come from the [government's information](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259691&reg=3&lang=1). Read about [the whole scheme here](/en/exam/vb-g-ram-g).
 
 The Rural Development Ministry has issued guidelines for Lokpals and appellate authorities to strengthen transparency and accountability in the implementation of the Viksit Bharat – Employment and Livelihood Mission (Rural) under the VB-Jee Ram Ji Act, 2025. The guidelines were issued on 18 November 2026.
 
@@ -50,7 +71,3 @@ A key feature of the guidelines is a dedicated digital platform for Lokpals. It 
 ## Role in social audits
 
 The guidelines also strengthen the role of social audits. Lokpals will attend at least three social audit public hearings or Gram Sabhas every month, so that citizens' concerns can be heard directly and followed up properly. The findings of social audits and community feedback, along with individual complaints, are described as helping identify gaps and take corrective action.
-
-## Who benefits
-
-The direct benefit will go to rural workers, who will now have a defined channel at the district level for complaints. According to the ministry, the aim is to keep the scheme's implementation transparent, responsive and accountable.

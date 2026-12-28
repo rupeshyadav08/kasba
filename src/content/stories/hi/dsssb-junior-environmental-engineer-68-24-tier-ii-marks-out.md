@@ -1,7 +1,7 @@
 ---
 lang: hi
 storyId: dsssb-junior-environmental-engineer-68-24-tier-ii-marks-out
-title: "DSSSB Junior Environmental Engineer 68/24: Tier-II मार्क्स जारी, 26 अभ्यर्थियों को 20 नवंबर तक e-dossier अपलोड करना है"
+title: "DSSSB Junior Environmental Engineer 68/24: e-dossier की तारीख निकली, अब अंतिम रिज़ल्ट का इंतज़ार"
 summary: "DSSSB ने 3 नवंबर 2026 को Junior Environmental Engineer (Post Code 68/24) के Tier-II एग्ज़ाम के मार्क्स जारी किए और 26 अभ्यर्थियों को e-dossier अपलोड करने के लिए कहा है। यह उन्हीं 26 अभ्यर्थियों से जुड़ी सूचना है जो कट-ऑफ मार्क्स के बराबर या उससे ज़्यादा अंक लाए हैं।"
 meaning: "अगर आपने Delhi Pollution Control Committee में Junior Environmental Engineer के पद के लिए Tier-II एग्ज़ाम दिया था, तो अपने OARS अकाउंट में मार्क्स देख सकते हैं। जिन 26 अभ्यर्थियों का नाम शॉर्टलिस्ट में है, उन्हें 6 से 20 नवंबर 2026 के बीच e-dossier मॉड्यूल पर अपने दस्तावेज़ अपलोड करने हैं। समय पर अपलोड न करने पर उम्मीदवारी रद्द हो जाएगी और आगे मौका नहीं मिलेगा।"
 keyFacts:
@@ -28,16 +28,24 @@ source:
   date: 2026-11-03
 category: jobs-exams
 state: delhi
-deadline:
-  date: 2026-11-20
-  label: "e-dossier अपलोड करने की अंतिम तारीख"
 image:
   src: "/img/s/dsssb-junior-environmental-engineer-68-24-tier-ii-marks-out.webp"
   credit: "Kasba"
 author: "कस्बा डेस्क"
 autoPublished: true
 published: 2026-11-03T20:18:10+05:30
+updated: 2026-12-28T22:00:00+05:30
+searchTitle: "DSSSB JEE 68/24: 26 उम्मीदवार, 11 पद, अब आगे क्या"
+searchDescription: "DSSSB Junior Environmental Engineer 68/24 में 11 पदों के लिए 26 शॉर्टलिस्ट हुए। e-dossier 20 नवंबर को बंद हुआ। अब आगे क्या होगा, देखें।"
 ---
+
+## अभी की स्थिति
+
+- **e-dossier:** 6 से 20 नवंबर 2026 तक था, अब बंद है।
+- **मुक़ाबला:** 11 पदों के लिए 26 उम्मीदवार शॉर्टलिस्ट हैं, यानी सबका चयन नहीं होगा।
+- **अंतिम रिज़ल्ट:** 28 दिसंबर 2026 को देखने पर [DSSSB के Latest Result पेज](https://dsssb.delhi.gov.in/doit/dsssb/latest-result) पर 68/24 की कोई नई सूचना नहीं थी।
+
+शॉर्टलिस्ट हैं तो मूल प्रमाण-पत्र तैयार रखें और उसी पेज पर पोस्ट कोड 68/24 खोजते रहें। DSSSB की बाकी सूचनाएँ [यहाँ](/exam/dsssb) हैं।
 
 ## क्या हुआ है
 

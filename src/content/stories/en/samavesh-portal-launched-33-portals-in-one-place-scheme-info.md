@@ -4,7 +4,7 @@ storyId: samavesh-portal-launched-33-portals-in-one-place-scheme-info
 title: "Samavesh portal launched: 33 portals in one place, scheme info in 22 languages"
 summary: "The Ministry of Social Justice and Empowerment launched the 'Samavesh' portal and a new e-Anudaan portal on 25 November 2026. Citizens can now find the ministry's schemes in one place and get help from a chatbot in 22 Indian languages."
 searchTitle: "Samavesh portal: what it is and how to use it"
-searchDescription: "Samavesh brings 33 Social Justice Ministry portals together, with scheme info and a chatbot in 22 languages. Website link and what you can do there."
+searchDescription: "The Samavesh portal link, which schemes it covers, how to ask its chatbot in your own language and which scheme fits your need."
 meaning: "If you look for information on schemes like senior citizen welfare, National Overseas Scholarship, the Sambal helpline, PM-AJAY, SMILE or transgender welfare, it will now be on one website. You can ask the chatbot in your own language which scheme applies to you. The notice gives the portal address, so you can check it there."
 keyFacts:
   - "The 'Samavesh' portal was launched on 25 November 2026"
@@ -36,7 +36,24 @@ image:
 author: "Kasba Desk"
 autoPublished: true
 published: 2026-11-25T23:45:13+05:30
+updated: 2026-12-28T22:00:00+05:30
 ---
+
+## What to use it for
+
+The [Samavesh portal](https://www.dosje.gov.in/samavesh-citizen-portals/) is one door to the Social Justice Ministry's schemes. Start from what you need:
+
+| You need | Look for |
+|---|---|
+| Shelter or care for an elderly person | Senior Citizens Welfare |
+| A scholarship to study abroad | National Overseas Scholarship |
+| Help to quit drugs or alcohol | Nasha Mukt Bharat Abhiyaan (helpline 14446) |
+| A transgender ID card or shelter | SMILE |
+| Skills and jobs for Scheduled Castes | PM-AJAY |
+
+If you do not know the scheme's name, ask the "Samajik Sahayak" chatbot in your own language. Organisations that seek grants have a separate [e-Anudaan portal](https://eanudaan.dosje.gov.in/).
+
+**Related stories:** [help for senior citizens](/en/story/samavesh-portal-senior-citizens-welfare-info-now-in-one), [education loans for SC students](/en/story/nsfdc-education-loan-sc-students-can-get-up-to-40-lakh-at-6), [the SMILE scheme](/en/story/smile-scheme-2026-transgender-id-cards-garima-greh-shelters).
 
 ## What has been launched
 
@@ -55,7 +72,3 @@ The main feature of 'Samavesh' is an AI chatbot called 'Samajik Sahayak'. Throug
 ## Who benefits
 
 The direct benefit goes to people who look for information on the ministry's schemes, especially those from deprived and marginalised sections. NGOs and institutions will have less paperwork in grant applications. Separately, a memorandum was signed with the National Skill Development Corporation for skill development and employment support for beneficiaries under PM-AJAY.
-
-## Where to look
-
-The 'Samavesh' portal is at https://www.dosje.gov.in/samavesh-citizen-portals/ and the new e-Anudaan portal at https://eanudaan.dosje.gov.in/.

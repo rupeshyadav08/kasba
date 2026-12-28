@@ -4,7 +4,7 @@ storyId: nda-2026-final-result-out-upsc-declares-nda-na-exam-i-result
 title: "NDA 2026 final result out: UPSC declares NDA & NA Exam (I) result, 617 candidates qualify"
 summary: "The Union Public Service Commission (UPSC) declared the final result of the National Defence Academy and Naval Academy Examination (I), 2026 on 5 November 2026, with 617 candidates listed in order of merit. The result is for admission to the Army, Navy and Air Force wings of the NDA's 157th course and the Naval Academy's 119th course."
 searchTitle: "NDA 2026 (I) final result out: 617 qualify"
-searchDescription: "UPSC declared the final result of NDA and NA Exam (I) 2026 on 5 November 2026. 617 candidates are listed in order of merit."
+searchDescription: "617 candidates qualify in NDA & NA (I) 2026. Where to see marks, where to send certificates, and the NDA (II) 2026 written result list."
 meaning: "If you appeared for the NDA/NA Exam (I) 2026 and attended the SSB interview, check your roll number in the list on the UPSC website. Successful candidates should note that their candidature is provisional and their date of birth and educational certificates must go to the Army Headquarters address given, not to UPSC. People who did not appear for this exam are not directly affected."
 keyFacts:
   - "617 candidates declared successful"
@@ -35,7 +35,15 @@ image:
 author: "Kasba Desk"
 autoPublished: true
 published: 2026-11-05T21:20:46+05:30
+updated: 2026-12-28T22:00:00+05:30
 ---
+
+## What to do after the result
+
+- **Your name is on the list:** send your date of birth and education certificates to Army Headquarters, not to UPSC. The address is below.
+- **To see your marks:** they were due on the [UPSC website](https://www.upsc.gov.in/) 15 days after the final result, which is around 20 November 2026.
+- **Your address has changed:** tell Army Headquarters straight away.
+- **You took NDA (II) 2026:** its [written result list](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10141_20261009_21285101.pdf) came out in October 2026.
 
 ## What has been announced
 

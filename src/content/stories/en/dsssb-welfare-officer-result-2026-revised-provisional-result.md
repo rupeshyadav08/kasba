@@ -37,7 +37,24 @@ image:
 author: "Kasba Desk"
 autoPublished: true
 published: 2026-12-11T17:32:18+05:30
+updated: 2026-12-28T22:00:00+05:30
 ---
+
+## The numbers at a glance
+
+| Department | Total posts | Provisionally selected | Withheld |
+|---|---|---|---|
+| Women & Child Development | 43 | 27 | 15 |
+| Social Welfare | 37 | 36 | 1 |
+| **Total** | **80** | **63** | **16** |
+
+## How to find your roll number
+
+1. Open the [PDF of result notice 1077](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/revised_801_23_0.pdf).
+2. Search for your roll number with "Find" on a phone or Ctrl+F on a computer. If nothing shows, read through the list too, because search does not work in a scanned PDF.
+3. Do not use notice 1074 of 9 November. Notice 1077 has replaced it.
+
+**If you are on the list:** keep your original education, age, experience and reservation certificates ready, because the department will check them. See new notices on the [DSSSB page](/en/exam/dsssb).
 
 ## What has happened
 
