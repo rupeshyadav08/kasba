@@ -8,10 +8,10 @@ official: [{"label": "Unique Identification Authority of India (UIDAI)", "url": 
 steps: ["Open the myAadhaar portal myaadhaar.uidai.gov.in.", "Log in with your Aadhaar number and the OTP sent to your Aadhaar-linked mobile.", "Choose address update or document update and upload the new proof.", "To change your mobile number, photo or biometrics, visit the nearest Aadhaar Seva Kendra."]
 faq: [{"q": "What can be changed online in Aadhaar?", "a": "Address, and identity and address documents, can be updated online. Mobile number, photo and biometrics need a visit to an Aadhaar centre."}, {"q": "What must be done for children's Aadhaar?", "a": "A child's biometrics must be updated at age 5 and again at age 15."}, {"q": "Where can I call for Aadhaar help?", "a": "The UIDAI helpline 1947."}]
 order: 59
-updated: "2026-12-18"
-now: "UIDAI has deactivated more than 3 crore Aadhaar numbers of deceased persons. An authorised family member can report a death on the My Aadhaar portal without visiting a centre. Adding or updating an email through the Aadhaar app is free till 31 December 2026."
-nowFacts: ["More than 3 crore Aadhaar numbers of deceased persons have been deactivated.","Report a family member's death on the My Aadhaar portal; no centre visit needed.","The report needs the deceased's Aadhaar number and death registration number.","An Aadhaar number is never reissued to another person.","Adding/updating an email through the Aadhaar app is free till 31 December 2026."]
-nowStory: "aadhaar-over-3-crore-numbers-of-dead-persons-deactivated"
+updated: "2026-12-28"
+now: "Students' Aadhaar will now be updated in schools, with the first phase running till 30 December. Updating children's Aadhaar is free, with time till 30 September 2027. Adding or updating an email through the Aadhaar app is also free till 31 December 2026."
+nowFacts: ["Students' Aadhaar will be updated in schools; first phase till 30 December.","Updating children's Aadhaar is free; time till 30 September 2027.","Teachers must complete children's mandatory Aadhaar biometric update by March.","Adding/updating an email through the Aadhaar app is free till 31 December 2026.","Report a family member's death on the My Aadhaar portal; no centre visit needed."]
+nowStory: "aadhaar-of-students-to-be-updated-in-schools-first-phase"
 ---
 
 Aadhaar is issued by the **Unique Identification Authority of India (UIDAI)**. Banks, ration, pensions and most government schemes need a working Aadhaar and a linked mobile number.
