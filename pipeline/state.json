@@ -5452,11 +5452,21 @@
     "https://nta.ac.in/Download/Notice/Notice_20261228203515.pdf": "2026-12-28",
     "https://www.bcci.tv/news/article/ben-langley-appointed-as-head-of-sports-science-and-medicine-at-bcci-centre-of-excellence": "2026-12-28",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356291": "2026-12-28",
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356301": "2026-12-29"
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356301": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356317": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356318": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356312": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356310": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356315": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356309": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356325": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356327": "2026-12-29",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272": "2026-12-29",
+    "https://nta.ac.in/Download/Notice/Notice_20261028220547.pdf": "2026-12-29"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-28T13:35:34.870Z",
+    "last": "2026-12-29T07:53:53.615Z",
     "pending": []
   },
   "sources": [
@@ -5476,7 +5486,7 @@
   ],
   "daily": {
     "date": "2026-12-29",
-    "count": 0,
+    "count": 3,
     "reports": 0
   }
 }
