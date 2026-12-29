@@ -3174,7 +3174,8 @@
     "https://www.hindustantimes.com/entertainment/telugu-cinema/police-say-arrests-have-been-made-in-janhvi-kapoor-jr-ntr-chuttamalle-song-ai-deepfake-case-101798464854258.html": "2026-12-28",
     "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/result_upload_1.pdf": "2026-12-29",
     "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/28-24.pdf": "2026-12-29",
-    "https://uppbpb.gov.in/FilesUploaded/Notice/20261229144451055ff155cc2-f390-4990-b4d8-2365cea39fc2.pdf": "2026-12-29"
+    "https://uppbpb.gov.in/FilesUploaded/Notice/20261229144451055ff155cc2-f390-4990-b4d8-2365cea39fc2.pdf": "2026-12-29",
+    "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/website_upload_post_code_13_26.pdf": "2026-12-29"
   },
   "telegramOffset": 0,
   "sources": [
@@ -3198,11 +3199,13 @@
   ],
   "deploy": {
     "last": "2026-12-29T09:36:28.770Z",
-    "pending": []
+    "pending": [
+      "dsssb-katib-calligrapher-13-26-marks-out-2-shortlisted"
+    ]
   },
   "daily": {
     "date": "2026-12-29",
-    "count": 5,
+    "count": 6,
     "reports": 0
   }
 }
