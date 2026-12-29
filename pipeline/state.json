@@ -5506,11 +5506,36 @@
     "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-in-the-matter-of-kotak-india-venture-fund-ii_106520.html": "2026-12-29",
     "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-summary-settlement-applications-in-the-matter-of-altacura-ai-absolute-return-fund-llp_106516.html": "2026-12-29",
     "https://nta.ac.in/Download/Notice/Notice_20261229184409.pdf": "2026-12-29",
-    "https://www.bcci.tv/news/article/india-u19-squad-for-t20-series-against-south-africa-announced": "2026-12-29"
+    "https://www.bcci.tv/news/article/india-u19-squad-for-t20-series-against-south-africa-announced": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356779": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356780": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356757": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356695": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356775": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356773": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356747": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356730": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356729": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356727": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356726": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356732": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356723": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356722": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356697": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356728": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356760": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356690": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356698": "2026-12-29",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283": "2026-12-29",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282": "2026-12-29",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281": "2026-12-29",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64280": "2026-12-29",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64279": "2026-12-29",
+    "https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html": "2026-12-29"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-29T13:33:24.150Z",
+    "last": "2026-12-29T15:59:46.106Z",
     "pending": []
   },
   "sources": [
@@ -5530,7 +5555,7 @@
   ],
   "daily": {
     "date": "2026-12-29",
-    "count": 9,
+    "count": 10,
     "reports": 0
   }
 }
