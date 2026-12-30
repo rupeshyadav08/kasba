@@ -5488,11 +5488,37 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356903": "2026-12-30",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356943": "2026-12-30",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356945": "2026-12-30",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284": "2026-12-30"
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284": "2026-12-30",
+    "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-regulations-2019-last-amended-on-december-29-2026-_106543.html": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357161": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357280": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357235": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357198": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357246": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357242": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357212": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357208": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357201": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357195": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357189": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357185": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357176": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357170": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357164": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357261": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357263": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357096": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357137": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357073": "2026-12-30",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288": "2026-12-30",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-wealth-factor-proprietor-mr-snehil-sharma_106538.html": "2026-12-30",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-accounts-and-mutual-fund-folios-issued-against-naresh-mitta-pan-aovpm1682h-under-rc-no-9332-of-2026-drawn-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106542.html": "2026-12-30",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-issued-against-naresh-mitta-pan-aovpm1682h-under-rc-no-9332-of-2026-drawn-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106540.html": "2026-12-30",
+    "https://www.bcci.tv/news/article/tommy-simsek-appointed-head-physiotherapist-of-indian-mens-cricket-team": "2026-12-30"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-30T09:31:40.867Z",
+    "last": "2026-12-30T13:35:27.922Z",
     "pending": []
   },
   "sources": [
@@ -5512,7 +5538,7 @@
   ],
   "daily": {
     "date": "2026-12-30",
-    "count": 2,
+    "count": 8,
     "reports": 0
   }
 }
