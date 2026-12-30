@@ -3178,7 +3178,8 @@
     "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/website_upload_post_code_13_26.pdf": "2026-12-29",
     "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/docs_0002.pdf": "2026-12-29",
     "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/10-26_1.pdf": "2026-12-29",
-    "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/49-25_1.pdf": "2026-12-30"
+    "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/49-25_1.pdf": "2026-12-30",
+    "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/54-24.pdf": "2026-12-30"
   },
   "telegramOffset": 0,
   "sources": [
@@ -3206,7 +3207,7 @@
   },
   "daily": {
     "date": "2026-12-30",
-    "count": 1,
+    "count": 2,
     "reports": 0
   }
 }
