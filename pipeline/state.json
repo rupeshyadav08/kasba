@@ -5477,11 +5477,22 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356865": "2026-12-30",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356860": "2026-12-30",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356870": "2026-12-30",
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356859": "2026-12-30"
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356859": "2026-12-30",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64287": "2026-12-30",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64286": "2026-12-30",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64285": "2026-12-30",
+    "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-third-amendment-regulations-2026_106531.html": "2026-12-30",
+    "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-second-amendment-regulations-2026_106533.html": "2026-12-30",
+    "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-regulations-2001-last-amended-on-december-29-2026-_106530.html": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356931": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356903": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356943": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356945": "2026-12-30",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284": "2026-12-30"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-30T07:32:58.321Z",
+    "last": "2026-12-30T09:31:40.867Z",
     "pending": []
   },
   "sources": [
@@ -5501,7 +5512,7 @@
   ],
   "daily": {
     "date": "2026-12-30",
-    "count": 1,
+    "count": 2,
     "reports": 0
   }
 }
