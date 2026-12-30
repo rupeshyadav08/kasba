@@ -5470,11 +5470,18 @@
     "https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html": "2026-12-29",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356811": "2026-12-29",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356810": "2026-12-29",
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356801": "2026-12-29"
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356801": "2026-12-29",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356884": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356888": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356876": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356865": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356860": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356870": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356859": "2026-12-30"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-29T15:59:46.106Z",
+    "last": "2026-12-30T07:32:58.321Z",
     "pending": []
   },
   "sources": [
@@ -5494,7 +5501,7 @@
   ],
   "daily": {
     "date": "2026-12-30",
-    "count": 0,
+    "count": 1,
     "reports": 0
   }
 }
