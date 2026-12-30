@@ -55,13 +55,17 @@ const thumbs = {
 };
 
 // Story pages carry the date they were last changed, so search engines re-read updated ones.
+// Stories hidden from Google (src/lib/search.ts) stay in the sitemap with the date they were
+// hidden, so Google comes back sooner and sees it.
+const HIDDEN_ON = new Date('2026-12-30T16:30:00Z');
 const storyDates = new Map();
 for (const lang of ['hi', 'en']) {
   const dir = `./src/content/stories/${lang}`;
   for (const f of readdirSync(dir).filter((n) => n.endsWith('.md'))) {
     const fm = readFileSync(`${dir}/${f}`, 'utf8').split('---')[1] ?? '';
     const when = fm.match(/^updated:\s*(\S+)/m)?.[1] ?? fm.match(/^published:\s*(\S+)/m)?.[1];
-    const d = when && new Date(when.replace(/^["']|["']$/g, ''));
+    let d = when && new Date(when.replace(/^["']|["']$/g, ''));
+    if (d && d < HIDDEN_ON && /^storyType: report$/m.test(fm) && !/^keepInGoogle: true$/m.test(fm)) d = HIDDEN_ON;
     if (d && !Number.isNaN(d.getTime())) storyDates.set(`${lang === 'hi' ? '' : '/en'}/story/${f.slice(0, -3)}`, d.toISOString());
   }
 }

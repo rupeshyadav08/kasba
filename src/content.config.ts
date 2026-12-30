@@ -29,6 +29,9 @@ const stories = defineCollection({
     // "record": a "what the record says" story from a court judgment or other official record.
     // "report": written from other outlets' news reports on a trending search (credited in `outlets`).
     storyType: z.enum(['notice', 'record', 'report']).default('notice'),
+    // "report" stories are hidden from Google (src/lib/search.ts). true keeps one visible, for a
+    // report since rebuilt from official sources.
+    keepInGoogle: z.boolean().default(false),
     outlets: z.array(z.object({ name: z.string(), url: z.url() })).default([]),
     category: z.enum(['schemes', 'jobs-exams', 'farming', 'money', 'weather', 'health', 'sports', 'entertainment', 'tech', 'nation']),
     // A state code (up, bihar, mp, delhi); districts use the slugs in src/lib/places.ts.

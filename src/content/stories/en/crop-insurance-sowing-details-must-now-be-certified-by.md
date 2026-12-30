@@ -30,6 +30,7 @@ source:
   date: 2026-12-12
 category: farming
 storyType: report
+keepInGoogle: true
 outlets:
   - name: "Dainik Bhaskar"
     url: "https://www.bhaskar.com/local/rajasthan/tonk/uniyara/news/changes-in-crop-insurance-sowing-details-will-now-have-to-be-certified-by-a-patwari-or-agriculture-officer-self-certified-declarations-are-not-valid-dbp-139951145.html"
