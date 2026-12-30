@@ -5526,11 +5526,36 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357317": "2026-12-30",
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106549.html": "2026-12-30",
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106547.html": "2026-12-30",
-    "https://nta.ac.in/Download/Notice/Notice_20261230203620.pdf": "2026-12-30"
+    "https://nta.ac.in/Download/Notice/Notice_20261230203620.pdf": "2026-12-30",
+    "https://nta.ac.in/Download/Notice/Notice_20261230211416.pdf": "2026-12-30",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/NOTICE_CHT2026_29122026.pdf": "2026-12-30",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_CHTE2026_28122026.pdf": "2026-12-30",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_18122026.pdf": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357471": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357461": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357475": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357449": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357440": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357419": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357439": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357429": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357464": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357430": "2026-12-30",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357454": "2026-12-30",
+    "https://nta.ac.in/Download/Notice/Notice_20261230211502.pdf": "2026-12-30",
+    "https://nta.ac.in/Download/Notice/Notice_20261230211240.pdf": "2026-12-30",
+    "https://nta.ac.in/Download/Notice/Notice_20261230211053.pdf": "2026-12-30",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_selectionposts2026_28122026.pdf": "2026-12-30",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/MTS2025_IV_24122026.pdf": "2026-12-30",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Addendum_StenoLDCE_26_24122026.pdf": "2026-12-30",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_CHTE_2025_23122026.pdf": "2026-12-30",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_dept_english_21122026.pdf": "2026-12-30",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/result_writeup_18122026.pdf": "2026-12-30",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/Results/MTS2025_LIST_4_18122026.pdf": "2026-12-30"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-30T13:35:27.922Z",
+    "last": "2026-12-30T20:33:33.772Z",
     "pending": []
   },
   "sources": [
@@ -5549,8 +5574,8 @@
     "cag"
   ],
   "daily": {
-    "date": "2026-12-30",
-    "count": 8,
+    "date": "2026-12-31",
+    "count": 3,
     "reports": 0
   }
 }
