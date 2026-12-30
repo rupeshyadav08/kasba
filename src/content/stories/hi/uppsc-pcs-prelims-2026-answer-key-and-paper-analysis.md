@@ -30,6 +30,7 @@ source:
   date: 2026-12-07
 category: jobs-exams
 storyType: report
+keepInGoogle: true
 outlets:
   - name: "Drishti IAS"
     url: "https://www.drishtiias.com/state-pcs/up-pcs-pre-2026-answer-key-gs"

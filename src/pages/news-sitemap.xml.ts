@@ -2,12 +2,13 @@
 import { getCollection } from 'astro:content';
 import type { APIContext } from 'astro';
 import { storyPath } from '../lib/i18n';
+import { hiddenFromGoogle } from '../lib/search';
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 export async function GET(context: APIContext) {
   const cutoff = Date.now() - 48 * 3600 * 1000;
-  const recent = (await getCollection('stories', ({ data }) => !data.sample && data.published.getTime() >= cutoff));
+  const recent = (await getCollection('stories', ({ data }) => !data.sample && data.published.getTime() >= cutoff)).filter((s) => !hiddenFromGoogle(s));
   const urls = recent.map((s) => `  <url>
     <loc>${new URL(storyPath(s.data.lang, s.data.storyId), context.site)}</loc>
     <news:news>

@@ -8,6 +8,7 @@ import { WHATSAPP_CHANNEL } from '../lib/social';
 import { districtBySlug, districtPath, stateByCode, statePath } from '../lib/places';
 import Base from '../layouts/Base.astro';
 import { org } from '../lib/site';
+import { hiddenFromGoogle } from '../lib/search';
 import { examPath, examStories, examsForStory } from '../lib/exams';
 import { calendarLink, categories, dateFmt, readMinutes, secColor, sectionPath, storyPath, t } from '../lib/i18n';
 interface Props { story: CollectionEntry<'stories'>; altPath?: string }
@@ -86,7 +87,7 @@ const jsonLd = [
   },
 ];
 ---
-<Base lang={d.lang} title={d.searchTitle ?? `${d.title} | Kasba`} description={d.searchDescription ?? d.summary} altPath={altPath} jsonLd={jsonLd} type="article" section={d.category} image={image} markdown={`${storyPath(d.lang, d.storyId)}.md`}>
+<Base noGoogle={hiddenFromGoogle(story)} lang={d.lang} title={d.searchTitle ?? `${d.title} | Kasba`} description={d.searchDescription ?? d.summary} altPath={altPath} jsonLd={jsonLd} type="article" section={d.category} image={image} markdown={`${storyPath(d.lang, d.storyId)}.md`}>
   <div class="layout" style={secColor(d.category)}>
   <main class="story">
     <nav aria-label="breadcrumb" class="crumbs"><a href={d.lang === 'hi' ? '/hi' : '/'}>{L.home}</a> › <a class="sec" href={sectionPath(d.lang, d.category)}>{categories[d.category][d.lang]}</a></nav>
