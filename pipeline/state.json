@@ -5495,11 +5495,32 @@
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64290": "2026-12-31",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64289": "2026-12-31",
     "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-amendment-regulations-2026_106553.html": "2026-12-31",
-    "https://www.cbse.gov.in/cbsenew/documents/Experience_Centre_Opening_Circular_30102026.pdf": "2026-12-31"
+    "https://www.cbse.gov.in/cbsenew/documents/Experience_Centre_Opening_Circular_30102026.pdf": "2026-12-31",
+    "https://www.cbse.gov.in/cbsenew/documents/Press_Release_CTET_22_13122026.pdf": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357518": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357519": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357611": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357621": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357631": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357622": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357597": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357612": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357596": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357576": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357523": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357525": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357520": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357522": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357521": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357526": "2026-12-31",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64295": "2026-12-31",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64294": "2026-12-31",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13819&Mode=0": "2026-12-31",
+    "https://www.cbse.gov.in/cbsenew/documents/Circular_01122026.pdf": "2026-12-31"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-30T20:33:33.772Z",
+    "last": "2026-12-31T09:37:38.043Z",
     "pending": []
   },
   "sources": [
@@ -5519,7 +5540,7 @@
   ],
   "daily": {
     "date": "2026-12-31",
-    "count": 3,
+    "count": 6,
     "reports": 0
   }
 }
