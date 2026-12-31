@@ -5569,11 +5569,23 @@
     "https://nta.ac.in/Download/Notice/Notice_20261231171806.pdf": "2026-12-31",
     "https://nta.ac.in/Download/Notice/Notice_20261231162503.pdf": "2026-12-31",
     "https://nta.ac.in/Download/Notice/Notice_20261231151433.pdf": "2026-12-31",
-    "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-the-matter-of-inspection-of-mr-sumit-kumar-waghmare_106596.html": "2026-12-31"
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-the-matter-of-inspection-of-mr-sumit-kumar-waghmare_106596.html": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357845": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357894": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357944": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357893": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357934": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357887": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357862": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357847": "2026-12-31",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357843": "2026-12-31",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13749&Mode=0": "2026-12-31",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13748&Mode=0": "2026-12-31",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13747&Mode=0": "2026-12-31"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-31T13:33:07.284Z",
+    "last": "2026-12-31T20:44:22.721Z",
     "pending": []
   },
   "sources": [
@@ -5592,8 +5604,8 @@
     "cag"
   ],
   "daily": {
-    "date": "2026-12-31",
-    "count": 8,
+    "date": "2027-01-01",
+    "count": 3,
     "reports": 0
   }
 }
