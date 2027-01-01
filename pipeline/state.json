@@ -5592,7 +5592,9 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358338": "2027-01-01",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358315": "2027-01-01",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358342": "2027-01-01",
-    "https://www.sebi.gov.in/media-and-notifications/press-releases/jan-2027/conviction-by-the-special-court-in-the-prosecution-cases_106615.html": "2027-01-01"
+    "https://www.sebi.gov.in/media-and-notifications/press-releases/jan-2027/conviction-by-the-special-court-in-the-prosecution-cases_106615.html": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358387": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358376": "2027-01-01"
   },
   "telegramOffset": 406796360,
   "deploy": {
@@ -5615,8 +5617,8 @@
     "cag"
   ],
   "daily": {
-    "date": "2027-01-01",
-    "count": 10,
+    "date": "2027-01-02",
+    "count": 0,
     "reports": 0
   }
 }
