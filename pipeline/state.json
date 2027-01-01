@@ -5550,11 +5550,17 @@
     "https://ssc.gov.in/api/attachment/uploads/masterData/Results/MTS2025_LIST_5_18122026.pdf": "2027-01-01",
     "https://nta.ac.in/Download/Notice/Notice_20261101103301.pdf": "2027-01-01",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357998": "2027-01-01",
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357999": "2027-01-01"
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357999": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358063": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358064": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358015": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358057": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358020": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358041": "2027-01-01"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2027-01-01T02:03:18.907Z",
+    "last": "2027-01-01T07:35:00.845Z",
     "pending": []
   },
   "sources": [
@@ -5574,7 +5580,7 @@
   ],
   "daily": {
     "date": "2027-01-01",
-    "count": 5,
+    "count": 8,
     "reports": 0
   }
 }
