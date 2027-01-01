@@ -5547,11 +5547,14 @@
     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_stenoldc2026_31122026.pdf": "2027-01-01",
     "https://ssc.gov.in/api/attachment/uploads/masterData/Results/MTS2025_LIST_1_18122026.pdf": "2027-01-01",
     "https://ssc.gov.in/api/attachment/uploads/masterData/Results/MTS2025_LIST_3_18122026.pdf": "2027-01-01",
-    "https://ssc.gov.in/api/attachment/uploads/masterData/Results/MTS2025_LIST_5_18122026.pdf": "2027-01-01"
+    "https://ssc.gov.in/api/attachment/uploads/masterData/Results/MTS2025_LIST_5_18122026.pdf": "2027-01-01",
+    "https://nta.ac.in/Download/Notice/Notice_20261101103301.pdf": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357998": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357999": "2027-01-01"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2026-12-31T20:44:22.721Z",
+    "last": "2027-01-01T02:03:18.907Z",
     "pending": []
   },
   "sources": [
@@ -5571,7 +5574,7 @@
   ],
   "daily": {
     "date": "2027-01-01",
-    "count": 3,
+    "count": 5,
     "reports": 0
   }
 }
