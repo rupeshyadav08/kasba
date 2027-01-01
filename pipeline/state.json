@@ -5561,11 +5561,34 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358086": "2027-01-01",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358133": "2027-01-01",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358097": "2027-01-01",
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358087": "2027-01-01"
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358087": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358144": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358309": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358306": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358275": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358284": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358276": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358292": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358279": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358307": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358247": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358184": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358211": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358182": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358195": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358193": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358282": "2027-01-01",
+    "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html": "2027-01-01",
+    "https://www.sebi.gov.in/enforcement/orders/jan-2027/settlement-order-in-the-matter-of-delay-in-intimation-change-by-fpi-qsf_106605.html": "2027-01-01",
+    "https://www.sebi.gov.in/enforcement/orders/jan-2027/adjudication-order-in-the-matter-of-thematic-inspection-of-finvasia-securities-private-limited_106603.html": "2027-01-01",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7215-of-2026-filed-by-dhiraj-pal_106600.html": "2027-01-01",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-30-2026-issued-under-rc-no-7754-of-2024-drawn-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106607.html": "2027-01-01",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7754-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106601.html": "2027-01-01",
+    "https://nta.ac.in/Download/Notice/Notice_20270101154558.pdf": "2027-01-01"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2027-01-01T09:55:58.431Z",
+    "last": "2027-01-01T13:32:18.537Z",
     "pending": []
   },
   "sources": [
@@ -5585,7 +5608,7 @@
   ],
   "daily": {
     "date": "2027-01-01",
-    "count": 9,
+    "count": 10,
     "reports": 0
   }
 }
