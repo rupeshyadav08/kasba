@@ -5556,11 +5556,16 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358015": "2027-01-01",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358057": "2027-01-01",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358020": "2027-01-01",
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358041": "2027-01-01"
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358041": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358138": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358086": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358133": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358097": "2027-01-01",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358087": "2027-01-01"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2027-01-01T07:35:00.845Z",
+    "last": "2027-01-01T09:55:58.431Z",
     "pending": []
   },
   "sources": [
@@ -5580,7 +5585,7 @@
   ],
   "daily": {
     "date": "2027-01-01",
-    "count": 8,
+    "count": 9,
     "reports": 0
   }
 }
