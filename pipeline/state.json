@@ -5524,11 +5524,19 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358411": "2027-01-02",
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358416": "2027-01-02",
     "https://www.cbse.gov.in/cbsenew/documents/LOC_Correction_2026_27_02112026.pdf": "2027-01-02",
-    "https://nta.ac.in/Download/Notice/Notice_20261102150155.pdf": "2027-01-02"
+    "https://nta.ac.in/Download/Notice/Notice_20261102150155.pdf": "2027-01-02",
+    "https://nta.ac.in/Download/Notice/Notice_20270102135904.pdf": "2027-01-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358443": "2027-01-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358458": "2027-01-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358454": "2027-01-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358457": "2027-01-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358474": "2027-01-02",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358453": "2027-01-02",
+    "https://nta.ac.in/Download/Notice/Notice_20270102133534.pdf": "2027-01-02"
   },
   "telegramOffset": 406796360,
   "deploy": {
-    "last": "2027-01-01T13:32:18.537Z",
+    "last": "2027-01-02T09:21:17.734Z",
     "pending": []
   },
   "sources": [
@@ -5548,7 +5556,7 @@
   ],
   "daily": {
     "date": "2027-01-02",
-    "count": 0,
+    "count": 2,
     "reports": 0
   }
 }
